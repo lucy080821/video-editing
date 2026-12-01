@@ -42,6 +42,18 @@ Cả hai lịch đều chạy ngay trong phiên này.
 3. Viết sao cho dễ copy: **mỗi câu là một đoạn riêng, cách nhau một dòng trống**, không để các câu dính liền nhau. Riêng các danh sách (mục lục có mốc thời gian, nguồn, khối liên kết) thì mỗi mục nằm trên một dòng.
 4. Gửi kèm file `seo_3_nen_tang.txt`, đồng thời dán từng phần vào một khối code riêng trong tin nhắn trả lời để bấm copy.
 
+## Quy tắc thêm (anh Tuấn chốt 1/12/2026, áp dụng từ 2/12/2026)
+
+1. **Mô tả không nhắc tên nền tảng khác.**
+   - Mô tả YouTube không được nhắc TikTok hay Facebook.
+   - Caption TikTok không được nhắc YouTube hay Facebook.
+   - Caption Facebook không được nhắc YouTube hay TikTok.
+   - Khi nhắc video đầy đủ, ghi "trên kênh Tiếng Anh Không Khó".
+   - Khối liên kết cuối mô tả YouTube của video dài chỉ giữ website: `🌐 Website học tiếng Anh Lucy Tutor: https://lucytutor.online`. Bỏ dòng Facebook và dòng TikTok.
+2. **Câu kết của mọi video (reel và video dài) luôn là "Học Tiếng Anh Không Khó, Chỉ Cần …".**
+   - Phần "…" là vài chữ ngắn gọn giúp nhớ bài. Ví dụ: "Học Tiếng Anh Không Khó, Chỉ Cần Sau decide là to V".
+   - Câu này là câu đọc cuối cùng, và cũng hiện thành chữ lớn ở cảnh cuối.
+
 ## Các quy tắc cũ vẫn giữ
 
 - Giọng đọc và model cố định: voice `ueSxRO0nLF1bj93J2hVt`, model `eleven_v3`. Khóa API nằm trong biến môi trường `EL_KEY` và `PX_KEY`; không in giá trị ra.
