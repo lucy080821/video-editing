@@ -1,0 +1,110 @@
+{
+"id": "2026-12-02",
+"title": "Cách học từ vựng tiếng Anh nhớ lâu: đừng chỉ đọc lại sổ từ vựng",
+"music_prompt": "Minimal electronic science documentary groove for a short explainer, soft analog synth arpeggio, light ticking percussion, warm sub bass, curious and focused, 100 BPM, no vocals, quiet background",
+"scenes": [
+{
+"t": "hook",
+"vo": "Cách học từ vựng tiếng Anh nhớ lâu! Đừng chỉ đọc đi đọc lại sổ từ vựng nữa nha!",
+"l1": "CÁCH HỌC TỪ VỰNG",
+"l2": "NHỚ LÂU",
+"bad": "Đọc đi đọc lại sổ",
+"bad_at": "Đừng chỉ đọc",
+"x_at": "sổ từ vựng nữa nha!"
+},
+{
+"t": "trap",
+"vo": "Đọc lại thấy quen quen, nên mình tưởng là đã nhớ. Nhưng quen mắt chưa phải là tự nhớ ra được. Cảm giác quen mắt rất dễ đánh lừa mình.",
+"a": "Thấy quen quen 👀",
+"a_at": "thấy quen quen",
+"b": "≠ Tự nhớ ra được 🧠",
+"b_at": "Nhưng quen mắt"
+},
+{
+"t": "lab",
+"vo": "Năm hai nghìn không trăm linh tám, trên tạp chí Science, Karpicke và Roediger cho sinh viên học bốn mươi cặp từ tiếng Swahili và tiếng Anh. Có nhóm chủ yếu học lại, có nhóm phải tự kiểm tra lại toàn bộ danh sách.",
+"pairs_at": "bốn mươi cặp từ",
+"src": "Karpicke & Roediger (2008), Science 319",
+"groups_at": "Có nhóm chủ yếu học lại"
+},
+{
+"t": "race",
+"vo": "Một tuần sau, những nhóm được tự kiểm tra lặp lại nhớ khoảng tám mươi phần trăm. Các nhóm kia chỉ khoảng ba mươi lăm phần trăm. Hơn gấp đôi!",
+"a": "Tự kiểm tra lặp lại",
+"av": 80,
+"a_at": "tám mươi phần trăm",
+"b": "Các nhóm kia",
+"bv": 35,
+"b_at": "ba mươi lăm phần trăm",
+"src": "Karpicke & Roediger (2008) · APA Monitor 2008",
+"x2_at": "Hơn gấp đôi!"
+},
+{
+"t": "method",
+"vo": "Cách làm: che nghĩa đi, nhìn từ tiếng Anh, tự nói nghĩa ra, rồi mới lật xem đáp án. Mỗi ngày chỉ cần năm đến tám cụm là đủ.",
+"steps": [
+{
+"k": "Che nghĩa",
+"at": "che nghĩa đi"
+},
+{
+"k": "Nhìn từ",
+"at": "nhìn từ tiếng Anh"
+},
+{
+"k": "Tự nói ra",
+"at": "tự nói nghĩa ra"
+},
+{
+"k": "Lật xem",
+"at": "rồi mới lật"
+}
+]
+},
+{
+"t": "card",
+"vo": "Ví dụ: a steep hill. Đừng nhìn mặt sau vội, tự đoán đi. Rồi lật: một con dốc đứng. Nhớ ra thì đánh dấu tick, quên thì để thẻ lên đầu xấp cho lần sau.",
+"front": "a steep hill",
+"ipa": "steep /stiːp/",
+"back": "một con dốc đứng",
+"front_at": "a steep hill",
+"think_at": "tự đoán đi",
+"flip_at": "Rồi lật",
+"tick_at": "Nhớ ra thì"
+},
+{
+"t": "spacing",
+"vo": "Và tự kiểm tra lại sau một ngày, ba ngày, một tuần, thay vì dồn hết vào một buổi. Phân tích gộp của Uchihara năm hai nghìn không trăm mười chín cũng nêu việc gặp lại có giãn cách là một yếu tố giúp học từ.",
+"days": [
+{
+"d": "1 ngày",
+"at": "sau một ngày"
+},
+{
+"d": "3 ngày",
+"at": "ba ngày"
+},
+{
+"d": "1 tuần",
+"at": "một tuần"
+}
+],
+"cram_at": "thay vì dồn hết",
+"src": "Uchihara, Webb & Yanagisawa (2019), Language Learning 69(3)"
+},
+{
+"t": "quiz",
+"vo": "Thử ngay: che nghĩa đi và nói xem, slippery nghĩa là gì? Bình luận đáp án nha!",
+"word": "slippery",
+"q_at": "slippery nghĩa là gì?",
+"cmt_at": "Bình luận"
+},
+{
+"t": "cta",
+"vo": "Video đầy đủ, Học từ vựng tiếng Anh qua bài đọc, đã có trên kênh, xem ngay nha! Học tiếng Anh không khó!",
+"title": "Học từ vựng tiếng Anh qua bài đọc: vì sao đọc nhiều vẫn quên từ?",
+"title_at": "Học từ vựng tiếng Anh qua bài đọc,",
+"end_at": "Học tiếng Anh không khó!"
+}
+]
+}
