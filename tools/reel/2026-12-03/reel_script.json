@@ -1,0 +1,115 @@
+{
+"id": "2026-12-03",
+"title": "Học từ vựng tiếng Anh theo cụm: đừng ghi từ lẻ rồi viết I do a promise",
+"music_prompt": "Light bossa nova cafe kitchen music for a short cooking-style explainer, nylon guitar, soft brushed drums, upright bass, gentle flute, warm and playful, 96 BPM, no vocals, quiet background",
+"scenes": [
+{
+"t": "hook",
+"vo": "Học từ vựng tiếng Anh theo cụm! Đừng ghi promise là lời hứa, rồi viết I do a promise nữa nha!",
+"l1": "HỌC TỪ VỰNG",
+"l2": "THEO CỤM",
+"bad": "I do a promise",
+"bad_at": "rồi viết",
+"x_at": "I do a promise"
+},
+{
+"t": "why",
+"vo": "Ghi từ lẻ, bạn chỉ biết nghĩa. Nhưng tiếng Anh dùng từ theo cặp quen thuộc, giống như món ăn cần đúng nguyên liệu đi kèm.",
+"single": "promise = lời hứa",
+"single_at": "Ghi từ lẻ",
+"pair_at": "theo cặp quen thuộc"
+},
+{
+"t": "recipe",
+"vo": "Với promise, người bản xứ nói make a promise, hứa. Keep a promise, giữ lời hứa. Còn break a promise là thất hứa.",
+"items": [
+{
+"v": "make",
+"n": "a promise",
+"m": "hứa",
+"at": "make a promise"
+},
+{
+"v": "keep",
+"n": "a promise",
+"m": "giữ lời hứa",
+"at": "Keep a promise"
+},
+{
+"v": "break",
+"n": "a promise",
+"m": "thất hứa",
+"at": "break a promise"
+}
+],
+"src": "Oxford Learner's Dictionaries · Cambridge Dictionary"
+},
+{
+"t": "fix",
+"vo": "Vậy câu đúng là: I made a promise to my mom. Chỉ đổi một động từ, câu đã tự nhiên hơn hẳn.",
+"wrong": "I did a promise to my mom.",
+"right": "I made a promise to my mom.",
+"right_at": "I made a promise",
+"note_at": "Chỉ đổi một động từ"
+},
+{
+"t": "card",
+"vo": "Cách ghi vào sổ: chép cả cụm, kèm câu gốc bạn đã đọc, và nghĩa tiếng Việt ở mặt sau.",
+"rows": [
+{
+"k": "Cụm",
+"v": "keep a promise",
+"at": "chép cả cụm"
+},
+{
+"k": "Câu gốc",
+"v": "She always keeps her promises.",
+"at": "kèm câu gốc"
+},
+{
+"k": "Mặt sau",
+"v": "giữ lời hứa",
+"at": "nghĩa tiếng Việt"
+}
+]
+},
+{
+"t": "more",
+"vo": "Thêm một cụm nữa: catch a cold, bị cảm lạnh. Đừng dịch từng chữ là bắt một cái lạnh nha!",
+"chunk": "catch a cold",
+"m": "bị cảm lạnh",
+"chunk_at": "catch a cold",
+"lit": "bắt một cái lạnh ❌",
+"lit_at": "Đừng dịch từng chữ"
+},
+{
+"t": "tip",
+"vo": "Mẹo: mỗi bài đọc chỉ nhặt năm đến tám cụm như vậy, rồi che nghĩa tự kiểm tra lại vào hôm sau.",
+"a": "5–8 cụm / bài",
+"a_at": "năm đến tám cụm",
+"b": "Hôm sau: che nghĩa, tự hỏi",
+"b_at": "che nghĩa"
+},
+{
+"t": "quiz",
+"vo": "Câu hỏi cho bạn: He promised to help, but he didn't come. Vậy anh ấy đã keep, make hay break his promise? Bình luận đáp án nha!",
+"q": "He promised to help, but he didn't come. He ___ his promise.",
+"q_at": "Câu hỏi cho bạn",
+"opts": [
+"kept",
+"made",
+"broke"
+],
+"opts_at": "keep, make hay break",
+"cmt_at": "Bình luận"
+},
+{
+"t": "cta",
+"vo": "Video đầy đủ, Học từ vựng tiếng Anh qua bài đọc, đã có trên kênh. Học Tiếng Anh Không Khó, Chỉ Cần Ghi Cả Cụm, Đừng Ghi Từ Lẻ!",
+"title": "Học từ vựng tiếng Anh qua bài đọc: vì sao đọc nhiều vẫn quên từ?",
+"title_at": "Học từ vựng tiếng Anh qua bài đọc,",
+"end": "Học Tiếng Anh Không Khó, Chỉ Cần Ghi Cả Cụm, Đừng Ghi Từ Lẻ!",
+"end_at": "Học Tiếng Anh Không Khó"
+}
+]
+}
