@@ -1,0 +1,99 @@
+{
+"id": "2026-12-04",
+"title": "Cách học từ vựng tiếng Anh hiệu quả: đừng gặp một lần rồi mong nhớ mãi",
+"music_prompt": "Energetic upbeat pop rock workout track for a short fitness-style explainer, punchy drums, hand claps, bright electric guitar riffs, motivating, 124 BPM, no vocals, quiet background",
+"scenes": [
+{
+"t": "hook",
+"vo": "Cách học từ vựng tiếng Anh hiệu quả! Đừng gặp một từ đúng một lần rồi mong nhớ mãi nữa nha!",
+"l1": "CÁCH HỌC TỪ VỰNG",
+"l2": "HIỆU QUẢ",
+"bad": "1 lần → nhớ mãi?",
+"bad_at": "Đừng gặp một từ",
+"x_at": "mong nhớ mãi"
+},
+{
+"t": "gym",
+"vo": "Nhớ từ giống như tập cơ. Tập một lần thì chưa thấy gì, phải lặp lại nhiều lần mới khỏe lên.",
+"a_at": "Tập một lần",
+"b_at": "phải lặp lại"
+},
+{
+"t": "study",
+"vo": "Nghiên cứu của Waring và Takaki năm hai nghìn không trăm linh ba cho thấy: sau ba tháng, những từ gặp ít hơn tám lần thì không ai còn nhớ nghĩa.",
+"big": "< 8 lần",
+"big_at": "ít hơn tám lần",
+"res": "→ sau 3 tháng: không ai nhớ nghĩa",
+"res_at": "không ai còn nhớ",
+"src": "Waring & Takaki (2003), Reading in a Foreign Language 15(2)"
+},
+{
+"t": "reps",
+"vo": "Còn Webb năm hai nghìn không trăm linh bảy thấy rằng: gặp từ đến khoảng mười lần thì mức nhớ mới tăng rõ rệt. Và muốn biết thật đầy đủ một từ, có khi cần nhiều hơn mười lần.",
+"to": 10,
+"count_at": "gặp từ đến",
+"hit_at": "tăng rõ rệt",
+"src": "Webb (2007), Applied Linguistics 28(1)"
+},
+{
+"t": "novel",
+"vo": "Một nghiên cứu khác dùng tiểu thuyết thật: với những từ gặp hơn mười lần, người đọc nhận ra nghĩa của khoảng tám mươi tư phần trăm. Nhưng tự nhớ lại nghĩa thì chỉ khoảng năm mươi lăm phần trăm.",
+"v": 84,
+"v_at": "tám mươi tư",
+"src": "Pellicer-Sánchez & Schmitt (2010), Reading in a Foreign Language 22(1)",
+"recall_at": "Nhưng tự nhớ lại nghĩa"
+},
+{
+"t": "topic",
+"vo": "Vậy làm sao gặp lại một từ nhiều lần? Đọc nhiều bài cùng một chủ đề. Ví dụ ba bài về thời tiết: dự báo mưa, cơn bão, nắng nóng. Từ forecast, dự báo, sẽ tự quay lại nhiều lần.",
+"word": "forecast",
+"ipa": "/ˈfɔːkɑːst/",
+"m": "dự báo",
+"cards_at": "ba bài về thời tiết",
+"word_at": "Từ forecast"
+},
+{
+"t": "plan",
+"vo": "Tuần này, chọn một chủ đề, đọc ba đến năm bài ngắn, và đếm xem từ mới quay lại mấy lần. Mỗi lần gặp lại, dừng một giây, tự hỏi nghĩa trước khi đọc tiếp.",
+"items": [
+{
+"k": "Chọn 1 chủ đề",
+"at": "chọn một chủ đề"
+},
+{
+"k": "Đọc 3–5 bài ngắn",
+"at": "đọc ba đến năm"
+},
+{
+"k": "Đếm số lần gặp lại",
+"at": "đếm xem"
+},
+{
+"k": "Gặp lại: dừng, tự hỏi nghĩa",
+"at": "Mỗi lần gặp lại"
+}
+]
+},
+{
+"t": "quiz",
+"vo": "Câu hỏi cho bạn: theo Webb, gặp một từ khoảng bao nhiêu lần thì nhớ tăng rõ rệt? Bình luận đáp án nha!",
+"opts": [
+"1 lần",
+"3 lần",
+"10 lần"
+],
+"q_at": "Câu hỏi cho bạn",
+"opts_at": "khoảng bao nhiêu lần",
+"cmt_at": "Bình luận"
+},
+{
+"t": "cta",
+"vo": "Video đầy đủ, Học từ vựng tiếng Anh qua bài đọc, đã có trên kênh. Học Tiếng Anh Không Khó, Chỉ Cần Gặp Lại Từ Mười Lần!",
+"title": "Học từ vựng tiếng Anh qua bài đọc: vì sao đọc nhiều vẫn quên từ?",
+"title_at": "Học từ vựng tiếng Anh qua bài đọc,",
+"end1": "Học Tiếng Anh Không Khó,",
+"end2": "Chỉ Cần Gặp Lại Từ 10 Lần!",
+"end_at": "Học Tiếng Anh Không Khó"
+}
+]
+}
