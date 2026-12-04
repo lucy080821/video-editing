@@ -6,7 +6,7 @@
  "scenes": [
   {
    "t": "story",
-   "vo": "Đây là Tý. Hôm nay, Tý ngồi trong lớp tiếng Anh của cô Mai. Cô đọc: I want to record a song. Bạn Tèo bên cạnh đọc: This is my first record. Tý gãi đầu: cùng một chữ record, sao cô nhấn vần hai, còn Tèo lại nhấn vần một? Ai đọc sai đây?",
+   "vo": "Đây là Tý. Hôm nay trong lớp tiếng Anh, cô Mai đọc: I want to record a song. Tèo bên cạnh đọc: This is my first record. Tý quay sang trái, rồi quay sang phải, như xem đá bóng. Cô nhấn vần hai, Tèo nhấn vần một. Ai sai đây? Để chắc ăn, Tý đọc to: RECORD, nhấn cả hai vần. Cả lớp im phăng phắc.",
    "place": "class",
    "caption": "THỨ HAI · LỚP HỌC",
    "chars": [
@@ -27,27 +27,48 @@
     {
      "who": "mai",
      "text": "I want to re-CORD a song.",
-     "at": "Cô đọc",
+     "at": "cô Mai đọc",
      "en": true
     },
     {
      "who": "teo",
      "text": "My first RE-cord!",
-     "at": "Bạn Tèo bên cạnh",
+     "at": "Tèo bên cạnh",
      "en": true
     },
     {
      "who": "ty",
-     "text": "Ai đọc sai đây???",
-     "at": "Ai đọc sai",
+     "text": "Ai sai đây???",
+     "at": "Ai sai đây",
      "en": false
+    },
+    {
+     "who": "ty",
+     "text": "RE-CORD!!!",
+     "at": "Tý đọc to",
+     "en": true
     }
    ],
    "moods": [
     {
      "who": "ty",
      "mood": "confused",
-     "at": "Tý gãi đầu"
+     "at": "Tý quay sang trái"
+    },
+    {
+     "who": "ty",
+     "mood": "proud",
+     "at": "Tý đọc to"
+    },
+    {
+     "who": "mai",
+     "mood": "shock",
+     "at": "Cả lớp im"
+    },
+    {
+     "who": "teo",
+     "mood": "shock",
+     "at": "Cả lớp im"
     }
    ]
   },
@@ -119,7 +140,7 @@
   },
   {
    "t": "story",
-   "vo": "Tối thứ Hai, Tý ra quán cà phê gặp Jack, một bạn du học sinh. Tý muốn gọi món tráng miệng, liền nói: Can I have a desert, please? Jack tròn mắt: A desert? Like the Sahara? Tý muốn ăn bánh, nhưng lại gọi nhầm cả một sa mạc.",
+   "vo": "Tối thứ Hai, Tý ra quán cà phê gặp Jack, bạn du học sinh làm thêm ở đó. Tý muốn gọi bánh, liền nói: Can I have a desert, please? Jack gãi đầu: A desert? Sorry, hết sa mạc Sahara rồi. Tý muốn ăn bánh, nhưng lại gọi nhầm cả một sa mạc.",
    "place": "cafe",
    "caption": "TỐI THỨ HAI · QUÁN CÀ PHÊ",
    "chars": [
@@ -142,16 +163,16 @@
     },
     {
      "who": "jack",
-     "text": "A DES-ert? Like the Sahara?",
-     "at": "Jack tròn mắt",
-     "en": true
+     "text": "Sorry, the Sahara is sold out! 🏜️",
+     "at": "Jack gãi đầu",
+     "en": false
     }
    ],
    "moods": [
     {
      "who": "jack",
-     "mood": "shock",
-     "at": "Jack tròn mắt"
+     "mood": "confused",
+     "at": "Jack gãi đầu"
     },
     {
      "who": "ty",
@@ -351,7 +372,7 @@
   },
   {
    "t": "story",
-   "vo": "Thứ Ba là sinh nhật Tèo. Tý đưa hộp quà và nói: This is a present for you! Chiều đó, cô Mai giao bài: Tomorrow, you will present your project. Cùng chữ present, nhưng lần này Tý để ý: món quà nhấn vần đầu, còn thuyết trình thì nhấn vần sau.",
+   "vo": "Thứ Ba là sinh nhật Tèo. Tý đưa hộp quà và nói: This is a present for you, nhưng lại nhấn vần sau. Tèo tưởng Tý sắp thuyết trình, liền đứng nghiêm, vỗ tay chờ nghe. Tý nhớ ra: món quà là danh từ, phải nhấn vần đầu. Tý nói lại: a present! Tèo mở quà ra: một cuốn từ điển.",
    "place": "home",
    "caption": "THỨ BA · SINH NHẬT TÈO",
    "chars": [
@@ -361,33 +382,55 @@
     },
     {
      "who": "teo",
-     "mood": "proud"
+     "mood": "happy"
     }
    ],
    "bubbles": [
     {
      "who": "ty",
-     "text": "A PRE-sent for you!",
+     "text": "A pre-SENT for you!",
      "at": "This is a present",
      "en": true
     },
     {
      "who": "teo",
-     "text": "Mai thuyết trình: pre-SENT nha!",
-     "at": "Chiều đó",
+     "text": "Mời bạn thuyết trình! 👏",
+     "at": "Tèo tưởng Tý",
+     "en": false
+    },
+    {
+     "who": "ty",
+     "text": "A PRE-sent! 🎁",
+     "at": "Tý nói lại",
      "en": true
+    },
+    {
+     "who": "teo",
+     "text": "…Một cuốn từ điển?!",
+     "at": "Tèo mở quà",
+     "en": false
     }
    ],
    "moods": [
     {
+     "who": "teo",
+     "mood": "proud",
+     "at": "đứng nghiêm"
+    },
+    {
      "who": "ty",
      "mood": "think",
-     "at": "lần này Tý để ý"
+     "at": "Tý nhớ ra"
     },
     {
      "who": "ty",
      "mood": "proud",
-     "at": "còn thuyết trình"
+     "at": "Tý nói lại"
+    },
+    {
+     "who": "teo",
+     "mood": "shock",
+     "at": "Tèo mở quà"
     }
    ]
   },
@@ -544,7 +587,7 @@
   },
   {
    "t": "story",
-   "vo": "Hôm sau, Tý tự tin áp quy tắc: hotel là danh từ, vậy nhấn đầu, HO tel. Cô Mai lắc đầu: không, phải là ho TEL. Tý ngã ngửa: hóa ra quy tắc cũng có ngoại lệ.",
+   "vo": "Hôm sau, Tý áp quy tắc rất tự tin: hotel là danh từ, vậy nhấn đầu, HO tel. Cô Mai lắc đầu: không, phải là ho TEL. Tý ôm đầu: quy tắc phản bội em rồi! Cô Mai cười: quy tắc chỉ là xu hướng thôi. Thế là Tý mở một cuốn sổ mới, tên là: sổ ngoại lệ.",
    "place": "class",
    "caption": "THỨ TƯ · LỚP HỌC",
    "chars": [
@@ -569,13 +612,35 @@
      "text": "Không, phải là ho-TEL.",
      "at": "Cô Mai lắc đầu",
      "en": true
+    },
+    {
+     "who": "ty",
+     "text": "Quy tắc phản bội em rồi!",
+     "at": "Tý ôm đầu",
+     "en": false
+    },
+    {
+     "who": "ty",
+     "text": "📒 SỔ NGOẠI LỆ",
+     "at": "Thế là Tý mở",
+     "en": false
     }
    ],
    "moods": [
     {
      "who": "ty",
      "mood": "shock",
-     "at": "Tý ngã ngửa"
+     "at": "Cô Mai lắc đầu"
+    },
+    {
+     "who": "ty",
+     "mood": "sad",
+     "at": "Tý ôm đầu"
+    },
+    {
+     "who": "ty",
+     "mood": "proud",
+     "at": "Thế là Tý mở"
     }
    ]
   },
@@ -616,13 +681,13 @@
   },
   {
    "t": "story",
-   "vo": "Thứ Tư, Tý ôn bài kinh tế. Tý đọc economy nhấn vần hai, rất chuẩn. Rồi đến economic, Tý cũng nhấn vần hai theo thói quen. Tèo phá lên cười: sai rồi, phải là eco NOM ic!",
+   "vo": "Tối thứ Tư, Tý ôn bài. Economy, nhấn vần hai, chuẩn. Rồi economic, Tý cũng nhấn vần hai. Tèo cười lăn ra đất. Tý bình tĩnh nhìn cái đuôi ic, lùi một bước, và đọc lại: eco NOM ic. Đến lượt Tèo đọc education, nhấn ngay vần đầu. Giờ thì Tý cười.",
    "place": "home",
    "caption": "TỐI THỨ TƯ · ÔN BÀI",
    "chars": [
     {
      "who": "ty",
-     "mood": "proud"
+     "mood": "happy"
     },
     {
      "who": "teo",
@@ -633,13 +698,25 @@
     {
      "who": "ty",
      "text": "e-CON-o-my ✓ … e-CON-o-mic?",
-     "at": "Tý đọc economy",
+     "at": "Economy, nhấn vần hai",
      "en": true
     },
     {
      "who": "teo",
-     "text": "Sai rồi! e-co-NOM-ic!",
-     "at": "Tèo phá lên cười",
+     "text": "Ha ha ha!",
+     "at": "Tèo cười lăn",
+     "en": false
+    },
+    {
+     "who": "ty",
+     "text": "Đuôi ic, lùi 1 bước: e-co-NOM-ic!",
+     "at": "Tý bình tĩnh",
+     "en": true
+    },
+    {
+     "who": "teo",
+     "text": "ED-u-ca-tion?",
+     "at": "Đến lượt Tèo",
      "en": true
     }
    ],
@@ -647,12 +724,32 @@
     {
      "who": "ty",
      "mood": "confused",
-     "at": "Rồi đến economic"
+     "at": "Rồi economic"
     },
     {
      "who": "teo",
      "mood": "proud",
-     "at": "Tèo phá lên cười"
+     "at": "Tèo cười lăn"
+    },
+    {
+     "who": "ty",
+     "mood": "think",
+     "at": "Tý bình tĩnh"
+    },
+    {
+     "who": "ty",
+     "mood": "proud",
+     "at": "và đọc lại"
+    },
+    {
+     "who": "teo",
+     "mood": "shock",
+     "at": "Giờ thì Tý cười"
+    },
+    {
+     "who": "ty",
+     "mood": "happy",
+     "at": "Giờ thì Tý cười"
     }
    ]
   },
@@ -795,7 +892,7 @@
   },
   {
    "t": "story",
-   "vo": "Thứ Năm, Tý tự giới thiệu với Jack: I'm Vietnamese, và nhấn vào vần đầu. Jack sửa nhẹ: Oh, you're Vietnamese! Nhấn vào mese ở cuối. Tý kể tiếp: bố mình là engineer, lần này Tý nhớ nhấn vào neer.",
+   "vo": "Thứ Năm, Tý kể với Jack: My dad is an engineer, nhưng nhấn vần đầu. Jack ngơ ngác: Your dad is an engine? Bố bạn là cái động cơ à? Tý nhớ lại: đuôi eer tự nhận trọng âm. Tý đọc lại: engineer, nhấn vào neer. Jack giơ ngón cái: Oh, and you're Vietnamese!",
    "place": "cafe",
    "caption": "THỨ NĂM · GẶP JACK",
    "chars": [
@@ -811,33 +908,49 @@
    "bubbles": [
     {
      "who": "ty",
-     "text": "I'm VIET-na-mese.",
-     "at": "Tý tự giới thiệu",
+     "text": "My dad is an EN-gi-neer.",
+     "at": "My dad is an engineer",
      "en": true
     },
     {
      "who": "jack",
-     "text": "Oh, you're Viet-na-MESE!",
-     "at": "Jack sửa nhẹ",
+     "text": "Your dad is an… ENGINE? 🚂",
+     "at": "Jack ngơ ngác",
      "en": true
     },
     {
      "who": "ty",
-     "text": "My dad is an en-gi-NEER.",
-     "at": "bố mình là engineer",
+     "text": "Đuôi eer: en-gi-NEER!",
+     "at": "Tý đọc lại",
+     "en": true
+    },
+    {
+     "who": "jack",
+     "text": "And you're Viet-na-MESE!",
+     "at": "Jack giơ ngón cái",
      "en": true
     }
    ],
    "moods": [
     {
-     "who": "ty",
+     "who": "jack",
      "mood": "confused",
-     "at": "Jack sửa nhẹ"
+     "at": "Jack ngơ ngác"
+    },
+    {
+     "who": "ty",
+     "mood": "think",
+     "at": "Tý nhớ lại"
     },
     {
      "who": "ty",
      "mood": "proud",
-     "at": "lần này Tý nhớ"
+     "at": "Tý đọc lại"
+    },
+    {
+     "who": "jack",
+     "mood": "proud",
+     "at": "Jack giơ ngón cái"
     }
    ]
   },
@@ -968,7 +1081,7 @@
   },
   {
    "t": "story",
-   "vo": "Thứ Sáu, Tý kể với Jack: ông nội mình có một cái green house, nhấn đều hai chữ. Jack tưởng tượng ra một ngôi nhà sơn màu xanh. Thật ra Tý muốn nói greenhouse, nhà kính trồng rau, phải nhấn vào green.",
+   "vo": "Thứ Sáu, Tý khoe với Jack: ông nội mình có một cái green house, trồng đầy cà chua. Nhưng Tý nhấn đều hai chữ. Jack hoảng hốt: ông bạn sơn nhà màu xanh, rồi trồng cà chua trong phòng khách à? Tý vội sửa: không, là greenhouse, nhà kính, nhấn vào green!",
    "place": "cafe",
    "caption": "THỨ SÁU · GẶP JACK",
    "chars": [
@@ -978,28 +1091,49 @@
     },
     {
      "who": "jack",
-     "mood": "think"
+     "mood": "happy"
     }
    ],
    "bubbles": [
     {
      "who": "ty",
-     "text": "My grandpa has a green HOUSE.",
+     "text": "My grandpa has a green HOUSE. 🍅",
      "at": "ông nội mình",
      "en": true
     },
     {
      "who": "jack",
-     "text": "A house painted green?",
-     "at": "Jack tưởng tượng",
+     "text": "Tomatoes… in the living room?!",
+     "at": "Jack hoảng hốt",
+     "en": false
+    },
+    {
+     "who": "ty",
+     "text": "GREEN-house! Nhà kính!",
+     "at": "Tý vội sửa",
      "en": true
     }
    ],
    "moods": [
     {
+     "who": "jack",
+     "mood": "shock",
+     "at": "Jack hoảng hốt"
+    },
+    {
      "who": "ty",
      "mood": "shock",
-     "at": "Thật ra Tý muốn nói"
+     "at": "Jack hoảng hốt"
+    },
+    {
+     "who": "ty",
+     "mood": "proud",
+     "at": "Tý vội sửa"
+    },
+    {
+     "who": "jack",
+     "mood": "happy",
+     "at": "Tý vội sửa"
     }
    ]
   },
@@ -1064,7 +1198,7 @@
   },
   {
    "t": "story",
-   "vo": "Thứ Bảy, Tý và Tèo cãi nhau về chữ increase: nhấn đầu hay nhấn sau? Cô Mai cười: đừng cãi nữa, mở từ điển ra mà xem dấu trọng âm.",
+   "vo": "Thứ Bảy, Tý và Tèo cãi nhau to về chữ increase. Tý bảo nhấn đầu, Tèo bảo nhấn sau. Cô Mai bảo: mở từ điển ra xem. Từ điển ghi: danh từ increase nhấn đầu, động từ increase nhấn sau. Vậy là cả hai cùng đúng, và cả hai cùng phải trực nhật vì cãi nhau to trong lớp.",
    "place": "class",
    "caption": "THỨ BẢY · LỚP HỌC",
    "chars": [
@@ -1085,19 +1219,31 @@
     {
      "who": "ty",
      "text": "IN-crease!",
-     "at": "Tý và Tèo cãi nhau",
+     "at": "Tý bảo nhấn đầu",
      "en": true
     },
     {
      "who": "teo",
      "text": "in-CREASE!",
-     "at": "nhấn đầu hay nhấn sau",
+     "at": "Tèo bảo nhấn sau",
      "en": true
     },
     {
      "who": "mai",
      "text": "Mở từ điển ra xem!",
-     "at": "Cô Mai cười",
+     "at": "Cô Mai bảo",
+     "en": false
+    },
+    {
+     "who": "mai",
+     "text": "(n) IN-crease · (v) in-CREASE",
+     "at": "Từ điển ghi",
+     "en": true
+    },
+    {
+     "who": "ty",
+     "text": "Cả hai cùng đúng! 🧹",
+     "at": "cả hai cùng đúng",
      "en": false
     }
    ],
@@ -1105,18 +1251,33 @@
     {
      "who": "ty",
      "mood": "think",
-     "at": "mở từ điển"
+     "at": "Từ điển ghi"
     },
     {
      "who": "teo",
      "mood": "think",
-     "at": "mở từ điển"
+     "at": "Từ điển ghi"
+    },
+    {
+     "who": "ty",
+     "mood": "proud",
+     "at": "cả hai cùng đúng"
+    },
+    {
+     "who": "teo",
+     "mood": "sad",
+     "at": "cùng phải trực nhật"
+    },
+    {
+     "who": "ty",
+     "mood": "sad",
+     "at": "cùng phải trực nhật"
     }
    ]
   },
   {
    "t": "points",
-   "vo": "Hãy nhớ ba điều. Một, các quy tắc chỉ là xu hướng, có ngoại lệ. Hai, cách đọc có thể khác giữa các vùng, ví dụ increase có người nhấn khác nhau. Ba, nguồn chắc chắn nhất là dấu trọng âm trong từ điển.",
+   "vo": "Hãy nhớ ba điều. Một, các quy tắc chỉ là xu hướng, có ngoại lệ. Hai, cách đọc có thể khác giữa các vùng, và một số từ đổi trọng âm theo loại từ, như increase của Tý. Ba, nguồn chắc chắn nhất là dấu trọng âm trong từ điển.",
    "heading": "3 điều cần nhớ",
    "items": [
     {
@@ -1195,7 +1356,7 @@
   },
   {
    "t": "story",
-   "vo": "Chủ Nhật, Tý ngồi vào bàn, viết ra quy trình năm bước để luyện trọng âm cho cả tuần sau.",
+   "vo": "Chủ Nhật, Tý ngồi vào bàn, viết ra quy trình năm bước luyện trọng âm. Tý thử ngay bước gõ nhịp, gõ bàn mạnh đến mức mẹ chạy ra mở cửa, tưởng có khách.",
    "place": "home",
    "caption": "CHỦ NHẬT · LẬP KẾ HOẠCH",
    "chars": [
@@ -1210,13 +1371,30 @@
      "text": "5 bước luyện trọng âm!",
      "at": "viết ra quy trình",
      "en": false
+    },
+    {
+     "who": "ty",
+     "text": "CỘC · cộc · cộc!",
+     "at": "gõ bàn mạnh",
+     "en": false
+    },
+    {
+     "who": "ty",
+     "text": "Không có khách đâu mẹ ơi!",
+     "at": "mẹ chạy ra",
+     "en": false
     }
    ],
    "moods": [
     {
      "who": "ty",
      "mood": "proud",
-     "at": "cho cả tuần sau"
+     "at": "Tý thử ngay"
+    },
+    {
+     "who": "ty",
+     "mood": "shock",
+     "at": "mẹ chạy ra"
     }
    ]
   },
@@ -1379,7 +1557,7 @@
   },
   {
    "t": "story",
-   "vo": "Một tuần sau, Tý quay lại quán cà phê và gọi món lần nữa: Can I have a dessert, please? Lần này Jack giơ ngón cái. Không còn sa mạc nào nữa!",
+   "vo": "Một tuần sau, Tý quay lại quán cà phê và gọi món: Can I have a dessert, please? Lần này Jack mang ra một miếng bánh thật, chứ không phải một đống cát. Jack giơ ngón cái: Perfect!",
    "place": "cafe",
    "caption": "MỘT TUẦN SAU",
    "chars": [
@@ -1398,6 +1576,12 @@
      "text": "A des-SERT, please!",
      "at": "Can I have a dessert",
      "en": true
+    },
+    {
+     "who": "jack",
+     "text": "Cake, not sand! 🍰",
+     "at": "mang ra một miếng bánh",
+     "en": false
     },
     {
      "who": "jack",
