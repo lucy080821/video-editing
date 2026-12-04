@@ -105,10 +105,10 @@ def srt(shift):
 (out / 'subtitles.srt').write_text(srt(13.0), encoding='utf-8')
 # chapters (with intro offset 13s)
 def mmss(t): t = int(t); return f'{t//60}:{t%60:02d}'
-ch = ['0:00 Intro kênh Tiếng Anh Không Khó', f'{mmss(13)} Học từ vựng tiếng Anh qua bài đọc: có nhớ lâu không?']
+ch = ['0:00 Intro kênh Tiếng Anh Không Khó', f"{mmss(13)} {sc.get('opening', 'Mở đầu')}"]
 for i, s in enumerate(scenes):
     if s['t'] == 'chapter':
-        title = s['title'] if not s.get('reward') else 'Phần thưởng: quy trình Đọc → Đoán → Kiểm tra → Ghi cụm → Ôn lại'
+        title = s['title']
         ch.append(f"{mmss(tl[i]['start'] + 13)} {title.replace('“','').replace('”','')}")
 (out / 'chapters.txt').write_text('\n'.join(ch) + '\n', encoding='utf-8')
 

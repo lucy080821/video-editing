@@ -251,5 +251,19 @@
    "hook": "chữ Oswald CÁCH HỌC TỪ VỰNG + HIỆU QUẢ nền xanh chanh slam, tạ nảy, câu '1 lần → nhớ mãi?' bị gạch + dấu KHÔNG ĐỦ! rung màn hình",
    "music": "pop rock tập luyện (trống, vỗ tay, guitar điện, 124 bpm)"
   }
+ },
+ {
+  "id": "2026-12-05",
+  "date": "2026-12-05",
+  "kind": "video",
+  "topic": "Cách đánh trọng âm tiếng Anh: quy tắc từ hai âm tiết, hậu tố, từ ghép và ngoại lệ hay sai",
+  "keyword": "cách đánh trọng âm tiếng anh",
+  "title": "Cách đánh trọng âm tiếng Anh: quy tắc dễ nhớ và những ngoại lệ hay sai",
+  "motherVideo": null,
+  "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Nhớ: Danh Từ Nhấn Đầu, Động Từ Nhấn Sau!",
+  "visual": {
+   "kit": "Chalkboard: bảng xanh phấn khung gỗ, hộp phấn, font Oswald, chấm trọng âm vàng trên âm tiết, thẻ cặp từ ≠, mũi tên dịch trọng âm, confetti cảnh cuối",
+   "music": "ElevenLabs Music, nhạc nâng 0.10→0.30 ở 9 khoảng ngắt"
+  }
  }
 ]
