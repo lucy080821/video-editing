@@ -1,0 +1,72 @@
+{
+ "saturday": "2026-12-05",
+ "sentAt": "2026-12-04T07:44+07:00",
+ "threadId": "1a23e82e856fc6c6",
+ "messageId": "1a23e82e856fc6c6",
+ "default": 1,
+ "topics": [
+  {
+   "n": 1,
+   "group": "phát âm",
+   "topic": "Quy tắc đánh trọng âm tiếng Anh",
+   "primaryKeyword": "cách đánh trọng âm tiếng anh",
+   "suggest": [
+    "cách đánh trọng âm tiếng anh dễ nhớ",
+    "quy tắc đánh trọng âm tiếng anh đầy đủ",
+    "quy tắc đánh trọng âm 2 âm tiết",
+    "quy tắc đánh trọng âm 3 âm tiết",
+    "cách đánh trọng âm tiếng anh thi vào 10"
+   ],
+   "title": "Cách đánh trọng âm tiếng Anh: quy tắc dễ nhớ và những ngoại lệ hay sai",
+   "outline": [
+    "Trọng âm là gì, record danh từ/động từ",
+    "Từ 2 âm tiết: danh/tính từ nhấn đầu, động từ nhấn sau (xu hướng + ngoại lệ)",
+    "Hậu tố kéo trọng âm -tion, -ic, -ity",
+    "Hậu tố không đổi trọng âm -ness, -ment, -ful, -er",
+    "Từ ghép, lỗi người Việt, tra dấu trọng âm IPA",
+    "Phần thưởng: tra–gõ nhịp–nói–ghi sổ, bài tập 10 từ kiểu thi vào 10, lịch 7 ngày"
+   ]
+  },
+  {
+   "n": 2,
+   "group": "ngữ pháp và giải đề",
+   "topic": "Phân biệt thì hiện tại hoàn thành và quá khứ đơn",
+   "primaryKeyword": "phân biệt hiện tại hoàn thành và quá khứ đơn",
+   "suggest": [
+    "thì hiện tại hoàn thành",
+    "thì hiện tại hoàn thành và quá khứ đơn",
+    "thì hiện tại hoàn thành dùng khi nào",
+    "cách phân biệt quá khứ đơn và hiện tại hoàn thành"
+   ],
+   "title": "Phân biệt hiện tại hoàn thành và quá khứ đơn: một câu hỏi là đủ",
+   "outline": [
+    "Mốc thời gian đã kết thúc hay không",
+    "Kết quả liên quan hiện tại; ever, never, already, yet",
+    "For/since; lỗi I have gone there yesterday",
+    "Giải câu đề thi có bẫy về thì",
+    "Phần thưởng: phiếu 3 câu hỏi, 10 câu luyện có đáp án, lịch 7 ngày"
+   ]
+  },
+  {
+   "n": 3,
+   "group": "mẹo thi",
+   "topic": "Cách làm bài đọc hiểu tiếng Anh khi không biết từ vựng",
+   "primaryKeyword": "cách làm bài đọc hiểu tiếng anh",
+   "suggest": [
+    "cách làm bài đọc hiểu tiếng anh khi không biết từ vựng",
+    "cách làm bài đọc hiểu tiếng anh thi vào 10",
+    "cách làm bài đọc hiểu tiếng anh thpt quốc gia",
+    "cách làm bài đọc hiểu tiếng anh hiệu quả"
+   ],
+   "title": "Cách làm bài đọc hiểu tiếng Anh khi không biết từ vựng",
+   "outline": [
+    "Đọc câu hỏi trước, gạch từ khóa",
+    "Nhận ra paraphrase",
+    "Đoán nghĩa từ lạ khi làm bài",
+    "Loại trừ đáp án và bẫy",
+    "Chia thời gian",
+    "Phần thưởng: quy trình, bài thử có đáp án, lịch 7 ngày"
+   ]
+  }
+ ]
+}
