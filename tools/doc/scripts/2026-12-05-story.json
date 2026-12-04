@@ -1,0 +1,1458 @@
+{
+ "id": "2026-12-05-story",
+ "series": "Tiếng Anh Không Khó",
+ "opening": "Chuyện của Tý: record hay record?",
+ "music_prompt": "Light quirky storytelling background music, pizzicato strings, marimba, soft upright bass, playful and warm, 98 BPM, no vocals, quiet under narration",
+ "scenes": [
+  {
+   "t": "story",
+   "vo": "Đây là Tý. Hôm nay, Tý ngồi trong lớp tiếng Anh của cô Mai. Cô đọc: I want to record a song. Bạn Tèo bên cạnh đọc: This is my first record. Tý gãi đầu: cùng một chữ record, sao cô nhấn vần hai, còn Tèo lại nhấn vần một? Ai đọc sai đây?",
+   "place": "class",
+   "caption": "THỨ HAI · LỚP HỌC",
+   "chars": [
+    {
+     "who": "ty",
+     "mood": "happy"
+    },
+    {
+     "who": "mai",
+     "mood": "happy"
+    },
+    {
+     "who": "teo",
+     "mood": "happy"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "mai",
+     "text": "I want to re-CORD a song.",
+     "at": "Cô đọc",
+     "en": true
+    },
+    {
+     "who": "teo",
+     "text": "My first RE-cord!",
+     "at": "Bạn Tèo bên cạnh",
+     "en": true
+    },
+    {
+     "who": "ty",
+     "text": "Ai đọc sai đây???",
+     "at": "Ai đọc sai",
+     "en": false
+    }
+   ],
+   "moods": [
+    {
+     "who": "ty",
+     "mood": "confused",
+     "at": "Tý gãi đầu"
+    }
+   ]
+  },
+  {
+   "t": "hook",
+   "vo": "Câu trả lời là: không ai sai cả! Đây chính là cách đánh trọng âm tiếng Anh, và nó đổi theo loại từ.",
+   "title": "CÁCH ĐÁNH TRỌNG ÂM",
+   "title2": "TIẾNG ANH",
+   "sub": "record ≠ record ?",
+   "sub_at": "không ai sai cả"
+  },
+  {
+   "t": "pairs",
+   "vo": "Record động từ, nghĩa là ghi âm, nhấn vần thứ hai. Record danh từ, nghĩa là bản thu âm, nhấn vần thứ nhất. Đặt sai trọng âm, người nghe có thể hiểu sai hoặc phải đoán.",
+   "items": [
+    {
+     "w": "re·CORD",
+     "ipa": "/rɪˈkɔːd/",
+     "pos": "động từ · ghi âm",
+     "s": 1,
+     "at": "Record động từ"
+    },
+    {
+     "w": "REC·ord",
+     "ipa": "/ˈrekɔːd/",
+     "pos": "danh từ · bản thu",
+     "s": 0,
+     "at": "Record danh từ"
+    }
+   ],
+   "warn": "Sai trọng âm → người nghe phải đoán",
+   "warn_at": "Đặt sai trọng âm"
+  },
+  {
+   "t": "promise",
+   "vo": "Trong video này, bạn sẽ theo chân Tý trong một tuần, gặp từng tình huống đọc sai, rồi rút ra quy tắc: từ hai âm tiết, các hậu tố, và từ ghép. Xem đến cuối, mình tặng bạn quy trình năm bước luyện trọng âm, bài tập kiểu đề thi có đáp án, và lịch luyện bảy ngày.",
+   "heading": "PHẦN THƯỞNG CUỐI VIDEO",
+   "items": [
+    {
+     "text": "Tra",
+     "at": "quy trình năm bước"
+    },
+    {
+     "text": "Đánh dấu",
+     "at": "luyện trọng âm"
+    },
+    {
+     "text": "Gõ nhịp",
+     "at": "bài tập kiểu đề thi"
+    },
+    {
+     "text": "Nói to",
+     "at": "có đáp án"
+    },
+    {
+     "text": "Nhóm quy tắc",
+     "at": "lịch luyện bảy ngày"
+    }
+   ],
+   "foot": "+ bài tập kiểu đề thi có đáp án · lịch 7 ngày",
+   "foot_at": "lịch luyện bảy ngày"
+  },
+  {
+   "t": "chapter",
+   "n": 1,
+   "vo": "Phần một. Trọng âm là gì, và vì sao quan trọng?",
+   "title": "Trọng âm là gì, vì sao quan trọng?",
+   "hl": "Trọng âm"
+  },
+  {
+   "t": "story",
+   "vo": "Tối thứ Hai, Tý ra quán cà phê gặp Jack, một bạn du học sinh. Tý muốn gọi món tráng miệng, liền nói: Can I have a desert, please? Jack tròn mắt: A desert? Like the Sahara? Tý muốn ăn bánh, nhưng lại gọi nhầm cả một sa mạc.",
+   "place": "cafe",
+   "caption": "TỐI THỨ HAI · QUÁN CÀ PHÊ",
+   "chars": [
+    {
+     "who": "ty",
+     "mood": "happy"
+    },
+    {
+     "who": "jack",
+     "mood": "happy",
+     "flip": false
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "ty",
+     "text": "Can I have a DES-ert, please?",
+     "at": "Can I have",
+     "en": true
+    },
+    {
+     "who": "jack",
+     "text": "A DES-ert? Like the Sahara?",
+     "at": "Jack tròn mắt",
+     "en": true
+    }
+   ],
+   "moods": [
+    {
+     "who": "jack",
+     "mood": "shock",
+     "at": "Jack tròn mắt"
+    },
+    {
+     "who": "ty",
+     "mood": "sad",
+     "at": "gọi nhầm cả một sa mạc"
+    }
+   ]
+  },
+  {
+   "t": "story",
+   "vo": "Vì sao vậy? Desert, sa mạc, nhấn vần đầu. Còn dessert, món tráng miệng, nhấn vần sau. Chỉ đổi chỗ nhấn, nghĩa đã khác hẳn.",
+   "place": "cafe",
+   "caption": "TỐI THỨ HAI · QUÁN CÀ PHÊ",
+   "chars": [
+    {
+     "who": "ty",
+     "mood": "think"
+    }
+   ],
+   "bubbles": [],
+   "moods": [
+    {
+     "who": "ty",
+     "mood": "shock",
+     "at": "nghĩa đã khác hẳn"
+    }
+   ],
+   "big": {
+    "title": "CHỈ ĐỔI CHỖ NHẤN",
+    "rows": [
+     {
+      "w": "DES·ert",
+      "m": "/ˈdezət/ · sa mạc",
+      "at": "Desert, sa mạc"
+     },
+     {
+      "w": "des·SERT",
+      "m": "/dɪˈzɜːt/ · món tráng miệng",
+      "at": "Còn dessert"
+     }
+    ]
+   },
+   "src": "Cambridge Dictionary · Oxford Learner's Dictionaries"
+  },
+  {
+   "t": "stress",
+   "vo": "Trong một từ nhiều âm tiết, luôn có một âm tiết được nhấn mạnh hơn. Âm tiết đó thường to hơn, dài hơn và cao giọng hơn. Ví dụ banana: ba, NA, na. Âm giữa được nhấn.",
+   "heading": "Âm tiết được nhấn",
+   "words": [
+    {
+     "syl": [
+      "ba",
+      "na",
+      "na"
+     ],
+     "s": 1,
+     "ipa": "/bəˈnɑːnə/",
+     "at": "Ví dụ banana"
+    }
+   ],
+   "props": [
+    {
+     "text": "to hơn",
+     "at": "to hơn"
+    },
+    {
+     "text": "dài hơn",
+     "at": "dài hơn"
+    },
+    {
+     "text": "cao giọng hơn",
+     "at": "cao giọng hơn"
+    }
+   ]
+  },
+  {
+   "t": "term",
+   "vo": "Trong phiên âm IPA, dấu phẩy nhỏ đặt trên cao, trước một âm tiết, cho biết âm tiết đó được nhấn. Ví dụ banana được ghi là bờ, dấu nhấn, na, nờ. Học cách nhìn dấu này là bước đầu tiên.",
+   "word": "ˈ  dấu trọng âm",
+   "ipa": "banana  /bəˈnɑːnə/",
+   "meaning": "Dấu ˈ đặt TRƯỚC âm tiết được nhấn",
+   "meaning_at": "dấu phẩy nhỏ đặt trên cao",
+   "note": "Nhìn dấu này mỗi lần tra từ",
+   "note_at": "Học cách nhìn"
+  },
+  {
+   "t": "stress",
+   "vo": "Còn các âm tiết không được nhấn thì đọc nhẹ và ngắn. Nguyên âm ở đó thường biến thành một âm ơ rất ngắn, gọi là schwa. Trong banana, âm đầu và âm cuối đọc nhẹ thành bờ và nờ, chỉ âm giữa đọc rõ là na. Vì vậy, nhấn sai một âm tiết thường kéo theo đọc sai cả nguyên âm.",
+   "heading": "Âm không nhấn → đọc nhẹ, thường là /ə/",
+   "words": [
+    {
+     "syl": [
+      "ba",
+      "na",
+      "na"
+     ],
+     "s": 1,
+     "ipa": "/bəˈnɑːnə/",
+     "at": "Trong banana"
+    },
+    {
+     "syl": [
+      "a",
+      "bout"
+     ],
+     "s": 1,
+     "ipa": "/əˈbaʊt/",
+     "at": "đọc nhẹ thành"
+    }
+   ],
+   "props": [
+    {
+     "text": "nhẹ",
+     "at": "đọc nhẹ và ngắn"
+    },
+    {
+     "text": "ngắn",
+     "at": "rất ngắn"
+    },
+    {
+     "text": "/ə/ schwa",
+     "at": "gọi là schwa"
+    }
+   ]
+  },
+  {
+   "t": "study",
+   "vo": "Trọng âm sai ảnh hưởng thế nào? Năm hai nghìn không trăm linh năm, John Field cho người bản xứ và người không bản xứ nghe những từ bị đổi trọng âm, rồi chép lại. Ở cả hai nhóm, mức nghe hiểu bị giảm, và mức giảm phụ thuộc vào hướng dịch trọng âm và việc nguyên âm có bị đổi theo hay không.",
+   "authors": "John Field",
+   "year": "2005",
+   "journal": "TESOL Quarterly, 39(3), 399–423",
+   "facts": [
+    {
+     "text": "Người bản xứ & không bản xứ nghe từ bị đổi trọng âm",
+     "at": "cho người bản xứ"
+    },
+    {
+     "text": "Cả hai nhóm: mức nghe hiểu giảm",
+     "at": "mức nghe hiểu bị giảm"
+    },
+    {
+     "text": "Tùy hướng dịch + nguyên âm có đổi không",
+     "at": "phụ thuộc vào hướng dịch"
+    }
+   ],
+   "icon": "brain"
+  },
+  {
+   "t": "fact",
+   "vo": "Với người Việt, có một thói quen cần để ý. Trong tiếng Việt, mỗi tiếng thường được đọc rõ với thanh điệu riêng, nên khi nói tiếng Anh, mình dễ đọc đều từng âm tiết như nhau. Muốn sửa, hãy cố tình làm một âm tiết to hơn và dài hơn hẳn, còn các âm khác lướt qua.",
+   "text": "Thói quen: đọc đều từng âm tiết",
+   "hl": "đọc đều",
+   "hl_at": "đọc đều từng âm tiết",
+   "chips": [
+    {
+     "text": "Tiếng Việt: mỗi tiếng rõ + thanh điệu",
+     "at": "mỗi tiếng thường được đọc rõ"
+    },
+    {
+     "text": "Sửa: 1 âm to & dài, còn lại lướt",
+     "at": "Muốn sửa"
+    }
+   ]
+  },
+  {
+   "t": "fact",
+   "vo": "Nhưng cũng có ý kiến khác. Nhà nghiên cứu Jennifer Jenkins, khi bàn về tiếng Anh dùng giữa người không bản xứ, không xếp trọng âm từ vào nhóm cốt lõi. Một số nghiên cứu sau đó phản biện, cho rằng trọng âm từ vẫn nên là phần cốt lõi. Đây là điểm còn tranh cãi. Nhưng như chuyện của Tý, sai trọng âm vẫn có thể gây hiểu lầm thật.",
+   "text": "Trọng âm từ: cốt lõi hay không?",
+   "hl": "còn tranh cãi",
+   "hl_at": "Đây là điểm còn tranh cãi",
+   "chips": [
+    {
+     "text": "Jenkins: không xếp vào lõi",
+     "at": "không xếp trọng âm từ"
+    },
+    {
+     "text": "McCrocklin: nên là lõi",
+     "at": "Một số nghiên cứu sau đó"
+    }
+   ],
+   "src": "Jenkins (2000) · McCrocklin, PSLLT"
+  },
+  {
+   "t": "apply",
+   "vo": "Áp dụng thế nào? Với kỳ thi ở Việt Nam, câu hỏi trọng âm vẫn xuất hiện thường xuyên, và khi nói, đặt đúng trọng âm giúp người nghe đỡ phải đoán. Vậy Tý học quy tắc nào trước? Bắt đầu với từ hai âm tiết.",
+   "text": "Từ hai âm tiết: học trước tiên",
+   "text_at": "Bắt đầu với từ hai âm tiết",
+   "pre": "Đề thi hay hỏi · nói dễ hiểu hơn",
+   "pre_at": "Với kỳ thi"
+  },
+  {
+   "t": "chapter",
+   "n": 2,
+   "vo": "Phần hai. Từ hai âm tiết: danh từ nhấn đầu, động từ nhấn sau.",
+   "title": "Từ hai âm tiết: danh từ nhấn đầu, động từ nhấn sau",
+   "hl": "danh từ nhấn đầu"
+  },
+  {
+   "t": "story",
+   "vo": "Thứ Ba là sinh nhật Tèo. Tý đưa hộp quà và nói: This is a present for you! Chiều đó, cô Mai giao bài: Tomorrow, you will present your project. Cùng chữ present, nhưng lần này Tý để ý: món quà nhấn vần đầu, còn thuyết trình thì nhấn vần sau.",
+   "place": "home",
+   "caption": "THỨ BA · SINH NHẬT TÈO",
+   "chars": [
+    {
+     "who": "ty",
+     "mood": "happy"
+    },
+    {
+     "who": "teo",
+     "mood": "proud"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "ty",
+     "text": "A PRE-sent for you!",
+     "at": "This is a present",
+     "en": true
+    },
+    {
+     "who": "teo",
+     "text": "Mai thuyết trình: pre-SENT nha!",
+     "at": "Chiều đó",
+     "en": true
+    }
+   ],
+   "moods": [
+    {
+     "who": "ty",
+     "mood": "think",
+     "at": "lần này Tý để ý"
+    },
+    {
+     "who": "ty",
+     "mood": "proud",
+     "at": "còn thuyết trình"
+    }
+   ]
+  },
+  {
+   "t": "stress",
+   "vo": "Phần lớn danh từ và tính từ hai âm tiết nhấn âm tiết đầu. Table, window, happy, yellow.",
+   "heading": "Danh từ · Tính từ → nhấn ĐẦU",
+   "words": [
+    {
+     "syl": [
+      "ta",
+      "ble"
+     ],
+     "s": 0,
+     "ipa": "/ˈteɪbl/",
+     "at": "Table"
+    },
+    {
+     "syl": [
+      "win",
+      "dow"
+     ],
+     "s": 0,
+     "ipa": "/ˈwɪndəʊ/",
+     "at": "window"
+    },
+    {
+     "syl": [
+      "hap",
+      "py"
+     ],
+     "s": 0,
+     "ipa": "/ˈhæpi/",
+     "at": "happy"
+    },
+    {
+     "syl": [
+      "yel",
+      "low"
+     ],
+     "s": 0,
+     "ipa": "/ˈjeləʊ/",
+     "at": "yellow"
+    }
+   ]
+  },
+  {
+   "t": "stress",
+   "vo": "Còn phần lớn động từ hai âm tiết nhấn âm tiết thứ hai. Begin, decide, relax, forget.",
+   "heading": "Động từ → nhấn SAU",
+   "words": [
+    {
+     "syl": [
+      "be",
+      "gin"
+     ],
+     "s": 1,
+     "ipa": "/bɪˈɡɪn/",
+     "at": "Begin"
+    },
+    {
+     "syl": [
+      "de",
+      "cide"
+     ],
+     "s": 1,
+     "ipa": "/dɪˈsaɪd/",
+     "at": "decide"
+    },
+    {
+     "syl": [
+      "re",
+      "lax"
+     ],
+     "s": 1,
+     "ipa": "/rɪˈlæks/",
+     "at": "relax"
+    },
+    {
+     "syl": [
+      "for",
+      "get"
+     ],
+     "s": 1,
+     "ipa": "/fəˈɡet/",
+     "at": "forget"
+    }
+   ]
+  },
+  {
+   "t": "stress",
+   "vo": "Thêm vài ví dụ để tai quen. Danh từ: doctor, student, mountain, đều nhấn đầu. Động từ: explain, invite, arrive, đều nhấn sau. Bạn thử đọc to theo mình: DOC tor, STU dent, ex PLAIN, in VITE.",
+   "heading": "Thêm ví dụ: danh từ vs động từ",
+   "words": [
+    {
+     "syl": [
+      "doc",
+      "tor"
+     ],
+     "s": 0,
+     "ipa": "/ˈdɒktə(r)/",
+     "at": "doctor"
+    },
+    {
+     "syl": [
+      "stu",
+      "dent"
+     ],
+     "s": 0,
+     "ipa": "/ˈstjuːdnt/",
+     "at": "student"
+    },
+    {
+     "syl": [
+      "ex",
+      "plain"
+     ],
+     "s": 1,
+     "ipa": "/ɪkˈspleɪn/",
+     "at": "explain"
+    },
+    {
+     "syl": [
+      "in",
+      "vite"
+     ],
+     "s": 1,
+     "ipa": "/ɪnˈvaɪt/",
+     "at": "invite"
+    }
+   ]
+  },
+  {
+   "t": "pairs",
+   "vo": "Quy tắc này giải thích các cặp từ như record ở đầu video. Present danh từ là món quà, nhấn đầu. Present động từ là trình bày, nhấn sau. Tương tự với permit và increase.",
+   "items": [
+    {
+     "w": "PRE·sent",
+     "ipa": "/ˈpreznt/",
+     "pos": "danh từ · món quà",
+     "s": 0,
+     "at": "Present danh từ"
+    },
+    {
+     "w": "pre·SENT",
+     "ipa": "/prɪˈzent/",
+     "pos": "động từ · trình bày",
+     "s": 1,
+     "at": "Present động từ"
+    }
+   ],
+   "warn": "permit · increase: cùng quy luật",
+   "warn_at": "Tương tự với permit"
+  },
+  {
+   "t": "story",
+   "vo": "Hôm sau, Tý tự tin áp quy tắc: hotel là danh từ, vậy nhấn đầu, HO tel. Cô Mai lắc đầu: không, phải là ho TEL. Tý ngã ngửa: hóa ra quy tắc cũng có ngoại lệ.",
+   "place": "class",
+   "caption": "THỨ TƯ · LỚP HỌC",
+   "chars": [
+    {
+     "who": "ty",
+     "mood": "proud"
+    },
+    {
+     "who": "mai",
+     "mood": "happy"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "ty",
+     "text": "HO-tel!",
+     "at": "hotel là danh từ",
+     "en": true
+    },
+    {
+     "who": "mai",
+     "text": "Không, phải là ho-TEL.",
+     "at": "Cô Mai lắc đầu",
+     "en": true
+    }
+   ],
+   "moods": [
+    {
+     "who": "ty",
+     "mood": "shock",
+     "at": "Tý ngã ngửa"
+    }
+   ]
+  },
+  {
+   "t": "wrongright",
+   "vo": "Đây là xu hướng, không phải luật tuyệt đối. Danh từ hotel lại nhấn âm sau. Động từ follow và cancel lại nhấn âm đầu.",
+   "wrong": "hotel → HO·tel ✗",
+   "wrong_at": "Danh từ hotel",
+   "right": "ho·TEL ✓ · FOL·low ✓ · CAN·cel ✓",
+   "right_at": "Động từ follow",
+   "stamp_at": "Đây là xu hướng"
+  },
+  {
+   "t": "points",
+   "vo": "Mẹo khi làm đề: nếu bốn từ đều có hai âm tiết, hãy xác định loại từ của từng từ trước. Từ khác loại với ba từ còn lại thường chính là đáp án. Nhưng vẫn phải để ý các ngoại lệ như hotel, follow hay cancel.",
+   "heading": "Mẹo làm đề trọng âm 2 âm tiết",
+   "items": [
+    {
+     "text": "Xác định loại từ của cả 4 từ",
+     "at": "xác định loại từ"
+    },
+    {
+     "text": "Từ khác loại → thường là đáp án",
+     "at": "Từ khác loại"
+    },
+    {
+     "text": "Coi chừng ngoại lệ: hotel, follow, cancel",
+     "at": "các ngoại lệ"
+    }
+   ]
+  },
+  {
+   "t": "chapter",
+   "n": 3,
+   "vo": "Phần ba. Hậu tố kéo trọng âm: tion, ic, ity.",
+   "title": "Hậu tố kéo trọng âm: -tion, -ic, -ity",
+   "hl": "-tion, -ic, -ity"
+  },
+  {
+   "t": "story",
+   "vo": "Thứ Tư, Tý ôn bài kinh tế. Tý đọc economy nhấn vần hai, rất chuẩn. Rồi đến economic, Tý cũng nhấn vần hai theo thói quen. Tèo phá lên cười: sai rồi, phải là eco NOM ic!",
+   "place": "home",
+   "caption": "TỐI THỨ TƯ · ÔN BÀI",
+   "chars": [
+    {
+     "who": "ty",
+     "mood": "proud"
+    },
+    {
+     "who": "teo",
+     "mood": "happy"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "ty",
+     "text": "e-CON-o-my ✓ … e-CON-o-mic?",
+     "at": "Tý đọc economy",
+     "en": true
+    },
+    {
+     "who": "teo",
+     "text": "Sai rồi! e-co-NOM-ic!",
+     "at": "Tèo phá lên cười",
+     "en": true
+    }
+   ],
+   "moods": [
+    {
+     "who": "ty",
+     "mood": "confused",
+     "at": "Rồi đến economic"
+    },
+    {
+     "who": "teo",
+     "mood": "proud",
+     "at": "Tèo phá lên cười"
+    }
+   ]
+  },
+  {
+   "t": "shift",
+   "vo": "Có những hậu tố kéo trọng âm về âm tiết đứng ngay trước nó. Với tion: educate nhấn đầu, nhưng education nhấn vào ca, ngay trước tion.",
+   "heading": "-tion: nhấn âm NGAY TRƯỚC",
+   "steps": [
+    {
+     "syl": [
+      "ed",
+      "u",
+      "cate"
+     ],
+     "s": 0,
+     "ipa": "/ˈedʒukeɪt/",
+     "at": "educate nhấn đầu"
+    },
+    {
+     "syl": [
+      "ed",
+      "u",
+      "ca",
+      "tion"
+     ],
+     "s": 2,
+     "ipa": "/ˌedʒuˈkeɪʃn/",
+     "at": "nhưng education"
+    }
+   ],
+   "src": "Iowa State University · University of Michigan ELI"
+  },
+  {
+   "t": "shift",
+   "vo": "Với ic: economy nhấn âm thứ hai, nhưng economic nhấn vào nom, ngay trước ic.",
+   "heading": "-ic: nhấn âm NGAY TRƯỚC",
+   "steps": [
+    {
+     "syl": [
+      "e",
+      "con",
+      "o",
+      "my"
+     ],
+     "s": 1,
+     "ipa": "/ɪˈkɒnəmi/",
+     "at": "economy nhấn"
+    },
+    {
+     "syl": [
+      "e",
+      "co",
+      "nom",
+      "ic"
+     ],
+     "s": 2,
+     "ipa": "/ˌiːkəˈnɒmɪk/",
+     "at": "nhưng economic"
+    }
+   ]
+  },
+  {
+   "t": "shift",
+   "vo": "Với ity: able nhấn đầu, nhưng ability nhấn vào bil, ngay trước ity. Possible và possibility cũng vậy.",
+   "heading": "-ity: nhấn âm NGAY TRƯỚC",
+   "steps": [
+    {
+     "syl": [
+      "a",
+      "ble"
+     ],
+     "s": 0,
+     "ipa": "/ˈeɪbl/",
+     "at": "able nhấn đầu"
+    },
+    {
+     "syl": [
+      "a",
+      "bil",
+      "i",
+      "ty"
+     ],
+     "s": 1,
+     "ipa": "/əˈbɪləti/",
+     "at": "nhưng ability"
+    }
+   ]
+  },
+  {
+   "t": "shift",
+   "vo": "Vì sao nên học theo họ từ? Vì khi trọng âm đổi chỗ, nguyên âm cũng đổi theo. Trong photograph, âm đầu được nhấn và đọc rõ là phâu. Sang photography, âm đầu chỉ còn là phờ rất nhẹ, còn âm thứ hai được nhấn, đọc là tó.",
+   "heading": "Trọng âm đổi → nguyên âm đổi",
+   "steps": [
+    {
+     "syl": [
+      "pho",
+      "to",
+      "graph"
+     ],
+     "s": 0,
+     "ipa": "/ˈfəʊtəɡrɑːf/",
+     "at": "Trong photograph"
+    },
+    {
+     "syl": [
+      "pho",
+      "tog",
+      "ra",
+      "phy"
+     ],
+     "s": 1,
+     "ipa": "/fəˈtɒɡrəfi/",
+     "at": "Sang photography"
+    }
+   ]
+  },
+  {
+   "t": "wrongright",
+   "vo": "Ngoại lệ hay gặp với ic: politics và Catholic vẫn nhấn âm đầu. Vì vậy, quy tắc giúp bạn đoán đúng phần lớn, còn từ ngoại lệ thì phải ghi riêng.",
+   "wrong": "-ic nhưng nhấn ĐẦU:",
+   "wrong_at": "Ngoại lệ hay gặp",
+   "right": "POL·i·tics · CATH·o·lic",
+   "right_at": "politics và Catholic",
+   "stamp_at": "vẫn nhấn âm đầu"
+  },
+  {
+   "t": "apply",
+   "vo": "Áp dụng thế nào? Khi học một họ từ, hãy đọc to cả chuỗi: educate, education. Economy, economic. Tai bạn sẽ quen với việc trọng âm nhảy chỗ.",
+   "text": "Đọc to cả họ từ: educate → education",
+   "text_at": "hãy đọc to cả chuỗi",
+   "pre": "Tai quen với trọng âm nhảy chỗ",
+   "pre_at": "Tai bạn sẽ quen"
+  },
+  {
+   "t": "chapter",
+   "n": 4,
+   "vo": "Phần bốn. Hậu tố giữ nguyên trọng âm, và hậu tố tự nhận trọng âm.",
+   "title": "Hậu tố giữ nguyên & hậu tố tự nhận trọng âm",
+   "hl": "giữ nguyên"
+  },
+  {
+   "t": "story",
+   "vo": "Thứ Năm, Tý tự giới thiệu với Jack: I'm Vietnamese, và nhấn vào vần đầu. Jack sửa nhẹ: Oh, you're Vietnamese! Nhấn vào mese ở cuối. Tý kể tiếp: bố mình là engineer, lần này Tý nhớ nhấn vào neer.",
+   "place": "cafe",
+   "caption": "THỨ NĂM · GẶP JACK",
+   "chars": [
+    {
+     "who": "ty",
+     "mood": "happy"
+    },
+    {
+     "who": "jack",
+     "mood": "happy"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "ty",
+     "text": "I'm VIET-na-mese.",
+     "at": "Tý tự giới thiệu",
+     "en": true
+    },
+    {
+     "who": "jack",
+     "text": "Oh, you're Viet-na-MESE!",
+     "at": "Jack sửa nhẹ",
+     "en": true
+    },
+    {
+     "who": "ty",
+     "text": "My dad is an en-gi-NEER.",
+     "at": "bố mình là engineer",
+     "en": true
+    }
+   ],
+   "moods": [
+    {
+     "who": "ty",
+     "mood": "confused",
+     "at": "Jack sửa nhẹ"
+    },
+    {
+     "who": "ty",
+     "mood": "proud",
+     "at": "lần này Tý nhớ"
+    }
+   ]
+  },
+  {
+   "t": "shift",
+   "vo": "Ngược lại, có những hậu tố không làm đổi trọng âm: ness, ment, ful, less. Happy nhấn đầu, happiness vẫn nhấn đầu. Employ nhấn sau, employment vẫn nhấn ở ploy.",
+   "heading": "-ness · -ment · -ful · -less: GIỮ NGUYÊN",
+   "steps": [
+    {
+     "syl": [
+      "hap",
+      "py"
+     ],
+     "s": 0,
+     "ipa": "/ˈhæpi/",
+     "at": "Happy nhấn đầu"
+    },
+    {
+     "syl": [
+      "hap",
+      "pi",
+      "ness"
+     ],
+     "s": 0,
+     "ipa": "/ˈhæpinəs/",
+     "at": "happiness vẫn"
+    },
+    {
+     "syl": [
+      "em",
+      "ploy",
+      "ment"
+     ],
+     "s": 1,
+     "ipa": "/ɪmˈplɔɪmənt/",
+     "at": "employment vẫn"
+    }
+   ],
+   "src": "Pronunciation Studio · 7ESL"
+  },
+  {
+   "t": "shift",
+   "vo": "Còn ee, eer và ese thì tự nhận trọng âm. Engineer nhấn vào neer. Vietnamese nhấn vào mese. Refugee nhấn vào gee.",
+   "heading": "-ee · -eer · -ese: TỰ NHẬN TRỌNG ÂM",
+   "steps": [
+    {
+     "syl": [
+      "en",
+      "gi",
+      "neer"
+     ],
+     "s": 2,
+     "ipa": "/ˌendʒɪˈnɪə(r)/",
+     "at": "Engineer nhấn"
+    },
+    {
+     "syl": [
+      "Viet",
+      "na",
+      "mese"
+     ],
+     "s": 2,
+     "ipa": "/ˌvjetnəˈmiːz/",
+     "at": "Vietnamese nhấn"
+    },
+    {
+     "syl": [
+      "ref",
+      "u",
+      "gee"
+     ],
+     "s": 2,
+     "ipa": "/ˌrefjuˈdʒiː/",
+     "at": "Refugee nhấn"
+    }
+   ]
+  },
+  {
+   "t": "shift",
+   "vo": "Thêm ví dụ nhóm tự nhận trọng âm, rất hay gặp khi nói về quốc tịch: Japanese, Chinese, đều nhấn vào nese. Và volunteer, tình nguyện viên, nhấn vào teer. Còn nhóm giữ nguyên: care thành careful, hope thành hopeless, trọng âm không đổi.",
+   "heading": "Quốc tịch -ese · -eer · nhóm giữ nguyên",
+   "steps": [
+    {
+     "syl": [
+      "Jap",
+      "a",
+      "nese"
+     ],
+     "s": 2,
+     "ipa": "/ˌdʒæpəˈniːz/",
+     "at": "Japanese"
+    },
+    {
+     "syl": [
+      "vol",
+      "un",
+      "teer"
+     ],
+     "s": 2,
+     "ipa": "/ˌvɒlənˈtɪə(r)/",
+     "at": "volunteer"
+    },
+    {
+     "syl": [
+      "care",
+      "ful"
+     ],
+     "s": 0,
+     "ipa": "/ˈkeəfl/",
+     "at": "care thành careful"
+    }
+   ]
+  },
+  {
+   "t": "apply",
+   "vo": "Áp dụng thế nào? Chia hậu tố thành ba nhóm trong sổ: nhóm kéo trọng âm, nhóm giữ nguyên, và nhóm tự nhận trọng âm. Mỗi nhóm ghi ba ví dụ bạn hay gặp.",
+   "text": "3 nhóm hậu tố trong sổ",
+   "text_at": "Chia hậu tố thành ba nhóm",
+   "pre": "Kéo · Giữ nguyên · Tự nhận",
+   "pre_at": "nhóm kéo trọng âm"
+  },
+  {
+   "t": "chapter",
+   "n": 5,
+   "vo": "Phần năm. Từ ghép: blackboard hay black board?",
+   "title": "Từ ghép: blackboard hay black board?",
+   "hl": "Từ ghép"
+  },
+  {
+   "t": "story",
+   "vo": "Thứ Sáu, Tý kể với Jack: ông nội mình có một cái green house, nhấn đều hai chữ. Jack tưởng tượng ra một ngôi nhà sơn màu xanh. Thật ra Tý muốn nói greenhouse, nhà kính trồng rau, phải nhấn vào green.",
+   "place": "cafe",
+   "caption": "THỨ SÁU · GẶP JACK",
+   "chars": [
+    {
+     "who": "ty",
+     "mood": "happy"
+    },
+    {
+     "who": "jack",
+     "mood": "think"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "ty",
+     "text": "My grandpa has a green HOUSE.",
+     "at": "ông nội mình",
+     "en": true
+    },
+    {
+     "who": "jack",
+     "text": "A house painted green?",
+     "at": "Jack tưởng tượng",
+     "en": true
+    }
+   ],
+   "moods": [
+    {
+     "who": "ty",
+     "mood": "shock",
+     "at": "Thật ra Tý muốn nói"
+    }
+   ]
+  },
+  {
+   "t": "pairs",
+   "vo": "Với danh từ ghép, trọng âm thường rơi vào phần đầu. Blackboard, cái bảng, nhấn vào black. Còn black board, hai chữ riêng, nghĩa là một tấm bảng màu đen, nhấn đều hơn và mạnh ở board.",
+   "items": [
+    {
+     "w": "BLACK·board",
+     "ipa": "/ˈblækbɔːd/",
+     "pos": "danh từ ghép · cái bảng",
+     "s": 0,
+     "at": "Blackboard, cái bảng"
+    },
+    {
+     "w": "black BOARD",
+     "ipa": "",
+     "pos": "tính từ + danh từ · tấm bảng màu đen",
+     "s": 1,
+     "at": "Còn black board"
+    }
+   ],
+   "warn": "Danh từ ghép → nhấn phần đầu",
+   "warn_at": "Với danh từ ghép"
+  },
+  {
+   "t": "pairs",
+   "vo": "Tương tự: greenhouse, nhà kính trồng cây, nhấn green. Còn green house là một ngôi nhà màu xanh. Trọng âm đổi, nghĩa cũng đổi.",
+   "items": [
+    {
+     "w": "GREEN·house",
+     "ipa": "/ˈɡriːnhaʊs/",
+     "pos": "nhà kính trồng cây",
+     "s": 0,
+     "at": "greenhouse, nhà kính"
+    },
+    {
+     "w": "green HOUSE",
+     "ipa": "",
+     "pos": "ngôi nhà màu xanh",
+     "s": 1,
+     "at": "Còn green house"
+    }
+   ],
+   "warn": "Trọng âm đổi → nghĩa đổi",
+   "warn_at": "Trọng âm đổi"
+  },
+  {
+   "t": "apply",
+   "vo": "Áp dụng thế nào? Gặp danh từ ghép như bookshop, toothbrush hay classroom, nhấn phần đầu: BOOK shop, TOOTH brush, CLASS room.",
+   "text": "BOOKshop · TOOTHbrush · CLASSroom",
+   "text_at": "nhấn phần đầu",
+   "pre": "Danh từ ghép: nhấn phần đầu",
+   "pre_at": "Gặp danh từ ghép"
+  },
+  {
+   "t": "chapter",
+   "n": 6,
+   "vo": "Phần sáu. Quy tắc là xu hướng: luôn kiểm tra bằng từ điển.",
+   "title": "Quy tắc là xu hướng: luôn kiểm tra bằng từ điển",
+   "hl": "kiểm tra bằng từ điển"
+  },
+  {
+   "t": "story",
+   "vo": "Thứ Bảy, Tý và Tèo cãi nhau về chữ increase: nhấn đầu hay nhấn sau? Cô Mai cười: đừng cãi nữa, mở từ điển ra mà xem dấu trọng âm.",
+   "place": "class",
+   "caption": "THỨ BẢY · LỚP HỌC",
+   "chars": [
+    {
+     "who": "ty",
+     "mood": "confused"
+    },
+    {
+     "who": "teo",
+     "mood": "confused"
+    },
+    {
+     "who": "mai",
+     "mood": "happy"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "ty",
+     "text": "IN-crease!",
+     "at": "Tý và Tèo cãi nhau",
+     "en": true
+    },
+    {
+     "who": "teo",
+     "text": "in-CREASE!",
+     "at": "nhấn đầu hay nhấn sau",
+     "en": true
+    },
+    {
+     "who": "mai",
+     "text": "Mở từ điển ra xem!",
+     "at": "Cô Mai cười",
+     "en": false
+    }
+   ],
+   "moods": [
+    {
+     "who": "ty",
+     "mood": "think",
+     "at": "mở từ điển"
+    },
+    {
+     "who": "teo",
+     "mood": "think",
+     "at": "mở từ điển"
+    }
+   ]
+  },
+  {
+   "t": "points",
+   "vo": "Hãy nhớ ba điều. Một, các quy tắc chỉ là xu hướng, có ngoại lệ. Hai, cách đọc có thể khác giữa các vùng, ví dụ increase có người nhấn khác nhau. Ba, nguồn chắc chắn nhất là dấu trọng âm trong từ điển.",
+   "heading": "3 điều cần nhớ",
+   "items": [
+    {
+     "text": "Quy tắc = xu hướng, có ngoại lệ",
+     "at": "Một,"
+    },
+    {
+     "text": "Cách đọc có thể khác giữa các vùng",
+     "at": "Hai,"
+    },
+    {
+     "text": "Chắc nhất: dấu ˈ trong từ điển",
+     "at": "Ba,"
+    }
+   ]
+  },
+  {
+   "t": "points",
+   "vo": "Cách tra nhanh: mở từ điển Cambridge hoặc Oxford Learner's, nhìn phiên âm, tìm dấu trọng âm, rồi bấm nghe audio. Nếu từ có hai cách đọc, từ điển thường ghi cả hai, kèm loại từ. Với cặp như record, nhớ xem đúng mục danh từ hay động từ.",
+   "heading": "Tra trọng âm trong 3 bước",
+   "items": [
+    {
+     "text": "Cambridge / Oxford Learner's",
+     "at": "mở từ điển"
+    },
+    {
+     "text": "Tìm dấu ˈ trong phiên âm",
+     "at": "tìm dấu trọng âm"
+    },
+    {
+     "text": "Bấm nghe audio · xem đúng loại từ",
+     "at": "bấm nghe audio"
+    }
+   ]
+  },
+  {
+   "t": "mistakes",
+   "vo": "Ba lỗi người học hay mắc. Một, đọc đều mọi âm tiết như nhau. Hai, nhấn âm cuối theo thói quen. Ba, nhấn đúng nhưng không đổi nguyên âm ở âm tiết không nhấn.",
+   "heading": "3 lỗi hay gặp",
+   "items": [
+    {
+     "bad": "Đọc đều mọi âm tiết",
+     "fix": "Một âm to, dài, cao hơn",
+     "at": "Một,"
+    },
+    {
+     "bad": "Nhấn âm cuối theo thói quen",
+     "fix": "Hỏi: danh hay động từ?",
+     "at": "Hai,"
+    },
+    {
+     "bad": "Âm không nhấn vẫn đọc rõ",
+     "fix": "Đọc nhẹ, thường là /ə/",
+     "at": "Ba,"
+    }
+   ]
+  },
+  {
+   "t": "balance",
+   "vo": "Vậy cách học tốt nhất là kết hợp: dùng quy tắc để đoán nhanh, và dùng từ điển để chắc chắn. Ghép hai điều đó lại, ta có phần thưởng hôm nay.",
+   "left": "Quy tắc",
+   "left_sub": "đoán nhanh",
+   "left_at": "dùng quy tắc",
+   "right": "Từ điển",
+   "right_sub": "chắc chắn",
+   "right_at": "dùng từ điển",
+   "join_at": "Ghép hai điều"
+  },
+  {
+   "t": "chapter",
+   "n": 7,
+   "reward": true,
+   "vo": "Phần thưởng: quy trình năm bước luyện trọng âm.",
+   "title": "Phần thưởng: Tra → Đánh dấu → Gõ nhịp → Nói to → Nhóm quy tắc",
+   "hl": "Phần thưởng"
+  },
+  {
+   "t": "story",
+   "vo": "Chủ Nhật, Tý ngồi vào bàn, viết ra quy trình năm bước để luyện trọng âm cho cả tuần sau.",
+   "place": "home",
+   "caption": "CHỦ NHẬT · LẬP KẾ HOẠCH",
+   "chars": [
+    {
+     "who": "ty",
+     "mood": "think"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "ty",
+     "text": "5 bước luyện trọng âm!",
+     "at": "viết ra quy trình",
+     "en": false
+    }
+   ],
+   "moods": [
+    {
+     "who": "ty",
+     "mood": "proud",
+     "at": "cho cả tuần sau"
+    }
+   ]
+  },
+  {
+   "t": "steps",
+   "vo": "Bước một, Tra: tra từ mới trong từ điển và nhìn dấu trọng âm. Bước hai, Đánh dấu: viết từ, gạch chân hoặc tô đậm âm tiết được nhấn. Bước ba, Gõ nhịp: gõ tay xuống bàn, gõ mạnh ở âm được nhấn, nhẹ ở các âm còn lại.",
+   "items": [
+    {
+     "n": "1",
+     "k": "TRA",
+     "text": "Từ điển · nhìn dấu ˈ",
+     "at": "Bước một"
+    },
+    {
+     "n": "2",
+     "k": "ĐÁNH DẤU",
+     "text": "Gạch chân âm tiết được nhấn",
+     "at": "Bước hai"
+    },
+    {
+     "n": "3",
+     "k": "GÕ NHỊP",
+     "text": "Gõ mạnh âm nhấn, nhẹ âm còn lại",
+     "at": "Bước ba"
+    }
+   ]
+  },
+  {
+   "t": "steps",
+   "vo": "Bước bốn, Nói to: đọc từ ba lần, rồi đặt vào một câu ngắn. Bước năm, Nhóm quy tắc: xếp từ vào đúng nhóm, như danh từ hai âm tiết hay hậu tố tion, để lần sau tự đoán được.",
+   "items": [
+    {
+     "n": "4",
+     "k": "NÓI TO",
+     "text": "Đọc 3 lần · đặt vào câu ngắn",
+     "at": "Bước bốn"
+    },
+    {
+     "n": "5",
+     "k": "NHÓM QUY TẮC",
+     "text": "Xếp vào nhóm để lần sau tự đoán",
+     "at": "Bước năm"
+    }
+   ]
+  },
+  {
+   "t": "passage",
+   "vo": "Giờ làm thử kiểu đề thi nhé. Câu một: chọn từ có trọng âm khác: table, happy, begin, window. Câu hai: economic, Vietnamese, engineer, economy. Dừng video vài giây và chọn đáp án nhé.",
+   "text": "1) A. table  B. happy  C. begin  D. window\n2) A. economic  B. Vietnamese  C. engineer  D. economy",
+   "words": [
+    {
+     "w": "begin",
+     "at": "Câu một"
+    },
+    {
+     "w": "economy",
+     "at": "Câu hai"
+    }
+   ],
+   "timer_at": "Dừng video"
+  },
+  {
+   "t": "answer",
+   "vo": "Đáp án. Câu một là begin, vì begin là động từ, nhấn âm thứ hai, còn ba từ kia nhấn âm đầu. Câu hai là economy, nhấn âm thứ hai, còn ba từ kia nhấn âm thứ ba.",
+   "items": [
+    {
+     "w": "1 → C. begin",
+     "ipa": "/bɪˈɡɪn/",
+     "m": "động từ: nhấn âm 2",
+     "at": "Câu một là begin"
+    },
+    {
+     "w": "2 → D. economy",
+     "ipa": "/ɪˈkɒnəmi/",
+     "m": "nhấn âm 2; còn lại âm 3",
+     "at": "Câu hai là economy"
+    }
+   ],
+   "chunk": "Mẹo: tìm quy tắc trước, rồi tìm từ lạc nhóm",
+   "chunk_at": "còn ba từ kia nhấn âm thứ ba"
+  },
+  {
+   "t": "answer",
+   "vo": "Câu ba, câu khó hơn: record động từ, present danh từ, permit danh từ, increase danh từ. Từ nào có trọng âm khác? Đáp án là record động từ, nhấn âm thứ hai, còn ba danh từ kia nhấn âm đầu.",
+   "items": [
+    {
+     "w": "3 → A. record (v)",
+     "ipa": "/rɪˈkɔːd/",
+     "m": "động từ: nhấn âm 2",
+     "at": "Đáp án là record"
+    },
+    {
+     "w": "present · permit · increase (n)",
+     "ipa": "",
+     "m": "danh từ: nhấn âm 1",
+     "at": "còn ba danh từ kia"
+    }
+   ],
+   "chunk": "Cặp danh – động: đổi loại từ là đổi trọng âm",
+   "chunk_at": "Từ nào có trọng âm khác?"
+  },
+  {
+   "t": "schedule",
+   "vo": "Lịch bảy ngày, mỗi ngày mười lăm phút. Ngày một: từ hai âm tiết, danh từ và động từ. Ngày hai: các cặp như record, present. Ngày ba: hậu tố tion và ic. Ngày bốn: hậu tố ity và nhóm giữ nguyên. Ngày năm: nhóm tự nhận trọng âm và từ ghép. Ngày sáu: làm mười câu trắc nghiệm trọng âm. Ngày bảy: ôn lại các từ làm sai.",
+   "heading": "Lịch 7 ngày · 15 phút/ngày",
+   "days": [
+    {
+     "d": "1",
+     "text": "2 âm tiết: danh vs động",
+     "at": "Ngày một"
+    },
+    {
+     "d": "2",
+     "text": "Cặp record, present",
+     "at": "Ngày hai"
+    },
+    {
+     "d": "3",
+     "text": "-tion · -ic",
+     "at": "Ngày ba"
+    },
+    {
+     "d": "4",
+     "text": "-ity · nhóm giữ nguyên",
+     "at": "Ngày bốn"
+    },
+    {
+     "d": "5",
+     "text": "-ee/-eer/-ese · từ ghép",
+     "at": "Ngày năm"
+    },
+    {
+     "d": "6–7",
+     "text": "10 câu trắc nghiệm · ôn lỗi",
+     "at": "Ngày sáu"
+    }
+   ]
+  },
+  {
+   "t": "mistakes",
+   "vo": "Ba lỗi hay gặp khi luyện. Một, chỉ đọc thầm mà không nói to. Hai, thuộc quy tắc nhưng không làm bài tập. Ba, bỏ qua từ ngoại lệ thay vì ghi riêng vào sổ.",
+   "heading": "3 lỗi khi luyện",
+   "items": [
+    {
+     "bad": "Chỉ đọc thầm",
+     "fix": "Nói to + gõ nhịp",
+     "at": "Một,"
+    },
+    {
+     "bad": "Thuộc quy tắc, không làm bài",
+     "fix": "Mỗi ngày 10 câu",
+     "at": "Hai,"
+    },
+    {
+     "bad": "Bỏ qua ngoại lệ",
+     "fix": "Ghi riêng vào sổ",
+     "at": "Ba,"
+    }
+   ]
+  },
+  {
+   "t": "story",
+   "vo": "Một tuần sau, Tý quay lại quán cà phê và gọi món lần nữa: Can I have a dessert, please? Lần này Jack giơ ngón cái. Không còn sa mạc nào nữa!",
+   "place": "cafe",
+   "caption": "MỘT TUẦN SAU",
+   "chars": [
+    {
+     "who": "ty",
+     "mood": "happy"
+    },
+    {
+     "who": "jack",
+     "mood": "happy"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "ty",
+     "text": "A des-SERT, please!",
+     "at": "Can I have a dessert",
+     "en": true
+    },
+    {
+     "who": "jack",
+     "text": "Perfect!",
+     "at": "Jack giơ ngón cái",
+     "en": false
+    }
+   ],
+   "moods": [
+    {
+     "who": "ty",
+     "mood": "proud",
+     "at": "Jack giơ ngón cái"
+    },
+    {
+     "who": "jack",
+     "mood": "proud",
+     "at": "Jack giơ ngón cái"
+    }
+   ]
+  },
+  {
+   "t": "summary",
+   "pause_before": 2.2,
+   "vo": "Tóm lại. Từ hai âm tiết: danh từ thường nhấn đầu, động từ thường nhấn sau. Tion, ic, ity kéo trọng âm về âm ngay trước. Ness, ment, ful giữ nguyên. Ee, eer, ese tự nhận trọng âm. Danh từ ghép nhấn phần đầu. Và luôn kiểm tra bằng từ điển.",
+   "heading": "Tóm lại",
+   "items": [
+    {
+     "text": "2 âm tiết: danh từ nhấn đầu, động từ nhấn sau",
+     "at": "Từ hai âm tiết"
+    },
+    {
+     "text": "-tion · -ic · -ity: nhấn âm ngay trước",
+     "at": "Tion, ic, ity"
+    },
+    {
+     "text": "-ness · -ment · -ful: giữ nguyên",
+     "at": "Ness, ment"
+    },
+    {
+     "text": "-ee · -eer · -ese: tự nhận trọng âm",
+     "at": "Ee, eer"
+    },
+    {
+     "text": "Danh từ ghép: nhấn phần đầu",
+     "at": "Danh từ ghép"
+    }
+   ]
+  },
+  {
+   "t": "end",
+   "vo": "Nếu thấy hữu ích, hãy đăng ký kênh và bình luận đáp án của bạn nhé. Học Tiếng Anh Không Khó, Chỉ Cần Nhớ: Danh Từ Nhấn Đầu, Động Từ Nhấn Sau!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nhớ: Danh Từ Nhấn Đầu, Động Từ Nhấn Sau!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ]
+}

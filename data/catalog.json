@@ -265,5 +265,27 @@
    "kit": "Chalkboard: bảng xanh phấn khung gỗ, hộp phấn, font Oswald, chấm trọng âm vàng trên âm tiết, thẻ cặp từ ≠, mũi tên dịch trọng âm, confetti cảnh cuối",
    "music": "ElevenLabs Music, nhạc nâng 0.10→0.30 ở 9 khoảng ngắt"
   }
+ },
+ {
+  "id": "2026-12-05-story",
+  "date": "2026-12-05",
+  "kind": "video",
+  "variant": "story",
+  "note": "Bản thay thế dạng kể chuyện cho video 2026-12-05 (anh Tuấn yêu cầu 4/12). Cùng nội dung, anh Tuấn chọn 1 trong 2 bản để đăng.",
+  "topic": "Cách đánh trọng âm tiếng Anh, kể qua một tuần của nhân vật Tý (record, desert/dessert, present, hotel, economic, Vietnamese, greenhouse, increase)",
+  "keyword": "cách đánh trọng âm tiếng anh",
+  "title": "Cách đánh trọng âm tiếng Anh qua chuyện của Tý: gọi bánh ra sa mạc?!",
+  "motherVideo": null,
+  "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Nhớ: Danh Từ Nhấn Đầu, Động Từ Nhấn Sau!",
+  "visual": {
+   "kit": "Vox giấy kem kể chuyện: nhân vật SVG (Tý để chỏm + khăn quàng đỏ, Tèo mũ đỏ, cô Mai áo dài kính tròn, Jack tóc vàng), bong bóng thoại tô đỏ âm nhấn, biểu cảm đổi theo lời đọc, bối cảnh lớp/quán cà phê/nhà, nhãn ngày trong tuần; cảnh quy tắc nền xanh đêm",
+   "music": "ElevenLabs Music: pizzicato + marimba, 98 BPM"
+  },
+  "characters": [
+   "Tý",
+   "Tèo",
+   "cô Mai",
+   "Jack"
+  ]
  }
 ]

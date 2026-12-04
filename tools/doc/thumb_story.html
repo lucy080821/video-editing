@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'NS';src:url(node_modules/@fontsource/oswald/files/oswald-vietnamese-700-normal.woff2);font-weight:100 900;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'NS';src:url(node_modules/@fontsource/oswald/files/oswald-latin-700-normal.woff2);font-weight:100 900}
+@font-face{font-family:'NS';src:url(node_modules/@fontsource/oswald/files/oswald-latin-ext-700-normal.woff2);font-weight:100 900;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'BV';src:url(node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-700-normal.woff2);font-weight:700;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'BV';src:url(node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:'BV';src:url(node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-ext-700-normal.woff2);font-weight:700;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'BV';src:url(node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-500-normal.woff2);font-weight:500;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'BV';src:url(node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:'BV';src:url(node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-800-normal.woff2);font-weight:800;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'BV';src:url(node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:'AN';src:url(node_modules/@fontsource/oswald/files/oswald-vietnamese-700-normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'AN';src:url(node_modules/@fontsource/oswald/files/oswald-latin-700-normal.woff2)}
+@font-face{font-family:'AN';src:url(node_modules/@fontsource/oswald/files/oswald-latin-ext-700-normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'PH';src:url(node_modules/@fontsource/patrick-hand/files/patrick-hand-vietnamese-400-normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'PH';src:url(node_modules/@fontsource/patrick-hand/files/patrick-hand-latin-400-normal.woff2)}
+@font-face{font-family:'PH';src:url(node_modules/@fontsource/patrick-hand/files/patrick-hand-latin-ext-400-normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'MS';src:url(node_modules/@fontsource/montserrat/files/montserrat-vietnamese-800-normal.woff2);font-weight:800;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'MS';src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2);font-weight:800}
+
+body{margin:0}#t{position:relative;width:1280px;height:720px;overflow:hidden;background:radial-gradient(circle at 60% 45%,#FAF4E4 0%,#F2E8CF 60%,#E3D5B2 100%)}
+#t::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(20,37,74,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(20,37,74,.05) 1px,transparent 1px);background-size:40px 40px}
+.a{position:absolute;z-index:2}
+</style></head><body><div id="t">
+<div class="a" style="left:40px;top:36px;background:#E4572E;color:#fff;font:800 30px MS;letter-spacing:.06em;padding:10px 20px;border-radius:8px">CÁCH ĐÁNH TRỌNG ÂM</div>
+<div class="a" style="left:40px;top:100px;font:700 112px/1.3 AN;color:#14254A">GỌI BÁNH<br>RA <span style="background:#F2B705;padding:0 14px;display:inline-block;line-height:1.15">SA MẠC?!</span></div>
+<div class="a" style="left:40px;top:410px;background:#fff;border:5px solid #14254A;border-radius:18px;padding:14px 26px;font:700 62px AN;color:#14254A;transform:rotate(-2deg);box-shadow:8px 10px 0 rgba(20,37,74,.2)"><span style="color:#E4572E">DES</span>·ert <span style="color:#E4572E">≠</span> des·<span style="color:#E4572E">SERT</span></div>
+<div class="a" style="left:40px;top:560px;font:800 40px BV;color:#14254A">Chuyện của Tý · <span style="color:#1f8a70">quy tắc + ngoại lệ</span></div>
+<div class="a" id="c1" style="left:760px;top:170px"></div><div class="a" id="c2" style="left:1000px;top:190px"></div>
+<div class="a" style="left:985px;top:70px;font:700 120px AN;color:#E4572E;transform:rotate(12deg)">?!</div>
+<img class="a" src="logo.png" style="right:30px;top:24px;width:100px;border-radius:50%">
+</div><script>const esc=s=>s;// ---------- story characters ----------
+const SKIN='#F6CDA0',MOUTH='#7a2e1f';
+const WHO={
+ ty:{name:'Tý',shirt:'#ffffff',pants:'#14254A',hair:'#1d1d1d'},
+ teo:{name:'Tèo',shirt:'#3d7dd8',pants:'#a88a5a',hair:'#1d1d1d'},
+ mai:{name:'Cô Mai',shirt:'#1f8a70',pants:'#1f8a70',hair:'#1d1d1d'},
+ jack:{name:'Jack',shirt:'#2a9d8f',pants:'#3a3a48',hair:'#E9C46A'}};
+const MOODS=['happy','confused','shock','think','proud','sad'];
+function faceSVG(m){
+ const eye=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#222"/><circle cx="${x+3}" cy="${y-3}" r="${r/3}" fill="#fff"/>`;
+ let eyes=`<g class="eyes">${eye(122,165,9)}${eye(178,165,9)}</g>`,mouth='',brows='';
+ if(m=='happy'){mouth=`<path d="M128 198 Q150 228 172 198 Z" fill="${MOUTH}"/>`;brows=`<path d="M108 140 Q122 132 136 140 M164 140 Q178 132 192 140" stroke="#3a2a20" stroke-width="5" fill="none" stroke-linecap="round"/>`}
+ if(m=='confused'){mouth=`<path d="M132 210 Q141 202 150 210 T168 206" stroke="${MOUTH}" stroke-width="5" fill="none" stroke-linecap="round"/>`;brows=`<path d="M108 144 L136 144 M164 136 Q178 122 194 132" stroke="#3a2a20" stroke-width="5" fill="none" stroke-linecap="round"/>`}
+ if(m=='shock'){eyes=`<g class="eyes">${eye(122,163,12)}${eye(178,163,12)}</g>`;mouth=`<ellipse cx="150" cy="212" rx="12" ry="16" fill="${MOUTH}"/>`;brows=`<path d="M106 132 Q122 122 138 132 M162 132 Q178 122 194 132" stroke="#3a2a20" stroke-width="5" fill="none" stroke-linecap="round"/>`}
+ if(m=='think'){eyes=`<g class="eyes">${eye(126,158,9)}${eye(182,158,9)}</g>`;mouth=`<path d="M140 208 H164" stroke="${MOUTH}" stroke-width="5" stroke-linecap="round"/>`;brows=`<path d="M108 138 Q122 130 136 136 M164 134 Q178 128 192 138" stroke="#3a2a20" stroke-width="5" fill="none" stroke-linecap="round"/>`}
+ if(m=='proud'){eyes=`<g class="eyes"><path d="M110 168 Q122 154 134 168 M166 168 Q178 154 190 168" stroke="#222" stroke-width="6" fill="none" stroke-linecap="round"/></g>`;mouth=`<path d="M124 196 Q150 234 176 196 Z" fill="${MOUTH}"/><path d="M134 200 Q150 208 166 200" stroke="#fff" stroke-width="5" fill="none"/>`;brows=`<path d="M108 138 Q122 130 136 138 M164 138 Q178 130 192 138" stroke="#3a2a20" stroke-width="5" fill="none" stroke-linecap="round"/>`}
+ if(m=='sad'){mouth=`<path d="M132 212 Q150 196 168 212" stroke="${MOUTH}" stroke-width="5" fill="none" stroke-linecap="round"/>`;brows=`<path d="M108 136 L136 144 M164 144 L192 136" stroke="#3a2a20" stroke-width="5" fill="none" stroke-linecap="round"/>`}
+ return `<g class="m-${m}" style="display:none">${brows}${eyes}<g class="mo">${mouth}</g></g>`}
+function charSVG(who){const w=WHO[who];let back='',hair='',extra='',body='';
+ if(who=='mai'){back=`<path d="M70 160 Q60 62 150 68 Q240 62 230 160 L238 330 Q150 350 62 330 Z" fill="${w.hair}"/>`;
+  hair=`<path d="M72 156 Q74 70 150 70 Q226 70 228 156 Q200 104 150 100 Q110 104 72 156 Z" fill="${w.hair}"/>`;
+  extra=`<g fill="none" stroke="#333" stroke-width="4"><circle cx="122" cy="165" r="21"/><circle cx="178" cy="165" r="21"/><path d="M143 163 H157"/></g>`;
+  body=`<path d="M90 255 Q150 236 210 255 L236 532 H64 Z" fill="${w.shirt}"/><path d="M150 250 V532" stroke="rgba(0,0,0,.12)" stroke-width="4"/>`}
+ else{body=`<rect x="112" y="420" width="32" height="118" rx="12" fill="${w.pants}"/><rect x="156" y="420" width="32" height="118" rx="12" fill="${w.pants}"/><rect x="85" y="250" width="130" height="190" rx="40" fill="${w.shirt}" stroke="rgba(0,0,0,.12)" stroke-width="3"/>`;
+  if(who=='ty'){hair=`<path d="M72 152 Q74 72 150 72 Q226 72 228 152 Q214 112 150 108 Q86 112 72 152 Z" fill="${w.hair}"/><path d="M150 76 Q136 34 162 16 Q156 44 178 50 Q160 60 150 76 Z" fill="${w.hair}"/>`;
+   extra=`<path d="M124 254 L176 254 L150 306 Z" fill="#E4572E"/><path d="M150 262 L136 330 L150 320 L162 330 Z" fill="#c9431f"/>`}
+  if(who=='teo'){hair=`<path d="M74 140 Q76 64 150 64 Q224 64 226 140 Z" fill="#E4572E"/><path d="M200 132 Q262 128 272 146 Q230 150 196 146 Z" fill="#c9431f"/><circle cx="150" cy="66" r="9" fill="#c9431f"/>`}
+  if(who=='jack'){hair=`<path d="M72 150 L80 96 L100 108 L108 76 L128 96 L144 66 L160 94 L178 70 L190 100 L212 84 L216 112 L230 120 L228 150 Q212 110 150 108 Q88 110 72 150 Z" fill="${w.hair}"/>`;
+   extra=`<g fill="#c98a5a" opacity=".6"><circle cx="112" cy="190" r="3"/><circle cx="122" cy="196" r="3"/><circle cx="182" cy="196" r="3"/><circle cx="192" cy="190" r="3"/></g>`}}
+ const arms=`<g class="armL"><rect x="58" y="262" width="32" height="140" rx="16" fill="${w.shirt}" stroke="rgba(0,0,0,.12)" stroke-width="3"/><circle cx="74" cy="408" r="17" fill="${SKIN}"/></g><g class="armR" style="transform-origin:226px 272px"><rect x="210" y="262" width="32" height="140" rx="16" fill="${w.shirt}" stroke="rgba(0,0,0,.12)" stroke-width="3"/><circle cx="226" cy="408" r="17" fill="${SKIN}"/></g>`;
+ const shoes=`<ellipse cx="124" cy="540" rx="28" ry="12" fill="#2b2b2b"/><ellipse cx="176" cy="540" rx="28" ry="12" fill="#2b2b2b"/>`;
+ return `<svg viewBox="0 0 300 560" width="321" height="600" style="overflow:visible"><ellipse cx="150" cy="550" rx="100" ry="13" fill="rgba(0,0,0,.13)"/>${back}${shoes}${body}${arms}<rect x="134" y="222" width="32" height="36" fill="${SKIN}"/>${who=='ty'?extra:''}<circle cx="72" cy="166" r="16" fill="${SKIN}"/><circle cx="228" cy="166" r="16" fill="${SKIN}"/><circle cx="150" cy="160" r="78" fill="${SKIN}"/><circle cx="104" cy="194" r="13" fill="#f29b8b" opacity=".35"/><circle cx="196" cy="194" r="13" fill="#f29b8b" opacity=".35"/>${MOODS.map(faceSVG).join('')}<g class="talk" style="display:none"><ellipse cx="150" cy="208" rx="16" ry="11" fill="${MOUTH}"/></g>${hair}${who!='ty'?extra:''}</svg>`}
+
+function put(id,who,m,sc){const d=document.getElementById(id);d.innerHTML=charSVG(who);const s=d.firstChild;s.setAttribute('width',321*sc);s.setAttribute('height',600*sc);s.querySelector('.m-'+m).style.display=''}
+put('c1','ty','shock',.9);put('c2','jack','confused',.86);</script></body></html>
