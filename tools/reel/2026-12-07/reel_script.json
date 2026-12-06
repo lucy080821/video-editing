@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-07",
+ "title": "Trọng âm từ 2 âm tiết: danh từ nhấn đầu, động từ nhấn sau",
+ "music_prompt": "Retro TV game show background music, funky bass, brass stabs, bright synth, playful suspense, 112 BPM, no vocals, quiet background",
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Trọng âm từ hai âm tiết: đừng đọc record lúc nào cũng nhấn vần đầu nha! Chào mừng đến gameshow Nhấn Đúng Chỗ!",
+   "l1": "TRỌNG ÂM",
+   "l2": "TỪ 2 ÂM TIẾT",
+   "bad": "RE·cord ✗ (lúc nào cũng vậy?)",
+   "bad_at": "lúc nào cũng nhấn",
+   "show": "NHẤN ĐÚNG CHỖ",
+   "show_at": "Chào mừng"
+  },
+  {
+   "t": "quiz",
+   "vo": "Câu một: I want to record a song. Record ở đây nhấn vần nào? Ba, hai, một! Đáp án: re CORD, vì đây là động từ, ghi âm.",
+   "round": "CÂU 1",
+   "q": "I want to record a song.",
+   "word": "record",
+   "opts": [
+    "RE·cord",
+    "re·CORD"
+   ],
+   "ok": 1,
+   "q_at": "Câu một",
+   "timer_at": "Ba, hai, một",
+   "right_at": "Đáp án",
+   "why": "động từ · ghi âm → nhấn vần 2",
+   "why_at": "vì đây là động từ",
+   "score": 1
+  },
+  {
+   "t": "rule",
+   "vo": "Luật chơi: với từ hai âm tiết, danh từ và tính từ thường nhấn vần đầu, như table, happy. Động từ thường nhấn vần sau, như begin, decide.",
+   "src": "British Council TeachingEnglish · Cambridge Dictionary",
+   "left": {
+    "k": "DANH · TÍNH TỪ",
+    "dots": 0,
+    "ex": [
+     "TA·ble",
+     "HAP·py"
+    ],
+    "at": "danh từ và tính từ"
+   },
+   "right": {
+    "k": "ĐỘNG TỪ",
+    "dots": 1,
+    "ex": [
+     "be·GIN",
+     "de·CIDE"
+    ],
+    "at": "Động từ thường"
+   }
+  },
+  {
+   "t": "quiz",
+   "vo": "Câu hai: This is a present for you. Present nhấn vần nào? Ba, hai, một! PRE sent, danh từ, món quà.",
+   "round": "CÂU 2",
+   "q": "This is a present for you.",
+   "word": "present",
+   "opts": [
+    "PRE·sent",
+    "pre·SENT"
+   ],
+   "ok": 0,
+   "q_at": "Câu hai",
+   "timer_at": "Ba, hai, một",
+   "right_at": "PRE sent",
+   "why": "danh từ · món quà → nhấn vần 1",
+   "why_at": "danh từ, món quà",
+   "score": 2
+  },
+  {
+   "t": "quiz",
+   "vo": "Câu ba, khó hơn: Can you present your project? Ba, hai, một! pre SENT, động từ, trình bày. Cùng chữ, đổi loại từ là đổi trọng âm.",
+   "round": "CÂU 3",
+   "q": "Can you present your project?",
+   "word": "present",
+   "opts": [
+    "PRE·sent",
+    "pre·SENT"
+   ],
+   "ok": 1,
+   "q_at": "Câu ba",
+   "timer_at": "Ba, hai, một",
+   "right_at": "pre SENT",
+   "why": "động từ · trình bày → nhấn vần 2",
+   "why_at": "động từ, trình bày",
+   "score": 3
+  },
+  {
+   "t": "trap",
+   "vo": "Câu thưởng có bẫy: hotel là danh từ, vậy nhấn vần đầu? Sai rồi! Hotel nhấn vần sau. Quy tắc chỉ là xu hướng, gặp từ lạ thì tra từ điển.",
+   "word": "hotel",
+   "bad": "HO·tel",
+   "bad_at": "vậy nhấn vần đầu",
+   "wrong_at": "Sai rồi",
+   "good": "ho·TEL",
+   "good_at": "Hotel nhấn vần sau",
+   "note": "Quy tắc = xu hướng → tra từ điển",
+   "note_at": "Quy tắc chỉ là xu hướng",
+   "src": "Cambridge Dictionary · Oxford Learner's Dictionaries"
+  },
+  {
+   "t": "yourturn",
+   "vo": "Đến lượt bạn: You need a permit to park here. Permit nhấn vần nào? Bình luận đáp án nha!",
+   "q": "You need a permit to park here.",
+   "word": "permit",
+   "opts": [
+    "PER·mit",
+    "per·MIT"
+   ],
+   "q_at": "Đến lượt bạn",
+   "opts_at": "Permit nhấn vần nào",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Video đầy đủ, Cách đánh trọng âm tiếng Anh, đã có trên kênh. Học Tiếng Anh Không Khó, Chỉ Cần Nhớ: Danh Từ Nhấn Đầu, Động Từ Nhấn Sau!",
+   "title": "Cách đánh trọng âm tiếng Anh",
+   "title_at": "Cách đánh trọng âm tiếng Anh",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nhớ: Danh Từ Nhấn Đầu, Động Từ Nhấn Sau!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ]
+}
