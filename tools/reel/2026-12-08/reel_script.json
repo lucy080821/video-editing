@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-08",
+ "title": "Trọng âm đuôi tion, ic, ity: nhấn ngay trước đuôi",
+ "music_prompt": "Light bubbly lo-fi pop for a phone chat explainer, soft plucked synths, finger snaps, gentle bass, cheerful and cozy, 100 BPM, no vocals, quiet background",
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Trọng âm đuôi tion: đừng đọc education nhấn vần đầu nha! Tối qua Tý vừa nhắn hỏi cô Mai đúng câu này.",
+   "l1": "TRỌNG ÂM",
+   "l2": "ĐUÔI -TION",
+   "bad": "ED·u·ca·tion ✗",
+   "bad_at": "đừng đọc education",
+   "notif": "Tý: Cô ơi, ED-u-ca-tion đúng không ạ? 🤔",
+   "notif_at": "Tối qua Tý"
+  },
+  {
+   "t": "chat",
+   "vo": "Tý nhắn: educate nhấn vần đầu, vậy education cũng nhấn vần đầu đúng không cô? Cô Mai đang gõ... Sai rồi em! Education nhấn vào ca, vần ngay trước tion.",
+   "msgs": [
+    {
+     "who": "ty",
+     "kind": "text",
+     "text": "Cô ơi, ED·u·cate nhấn vần đầu, vậy ED·u·ca·tion cũng nhấn vần đầu ạ?",
+     "at": "Tý nhắn"
+    },
+    {
+     "who": "mai",
+     "kind": "typing",
+     "at": "Cô Mai đang gõ"
+    },
+    {
+     "who": "mai",
+     "kind": "text",
+     "text": "Sai rồi em! 😅",
+     "at": "Sai rồi em"
+    },
+    {
+     "who": "mai",
+     "kind": "stress",
+     "text": "ed·u·CA·tion",
+     "sub": "nhấn vần ngay trước -tion",
+     "at": "Education nhấn vào ca"
+    }
+   ],
+   "react": [
+    {
+     "i": 0,
+     "e": "😱",
+     "at": "Sai rồi em"
+    }
+   ]
+  },
+  {
+   "t": "rule",
+   "vo": "Cô Mai ghim tin nhắn: với đuôi tion, sion, ic và ity, trọng âm rơi vào âm tiết ngay trước đuôi.",
+   "pin_at": "Cô Mai ghim",
+   "suf": [
+    "-tion",
+    "-sion",
+    "-ic",
+    "-ity"
+   ],
+   "suf_at": "với đuôi tion",
+   "rule": "Trọng âm rơi vào âm tiết NGAY TRƯỚC đuôi",
+   "rule_at": "trọng âm rơi vào",
+   "src": "Iowa State University · University of Michigan ELI"
+  },
+  {
+   "t": "chat",
+   "vo": "Tý thử ngay ba từ. Economy thành economic, trọng âm nhảy sang nom. Able thành ability, nhảy sang bil. Decide thành decision, nhấn vào ci. Cô Mai thả tim cả ba.",
+   "msgs": [
+    {
+     "who": "ty",
+     "kind": "pair",
+     "a": "e·CON·o·my",
+     "b": "e·co·NOM·ic",
+     "at": "Economy thành economic"
+    },
+    {
+     "who": "ty",
+     "kind": "pair",
+     "a": "A·ble",
+     "b": "a·BIL·i·ty",
+     "at": "Able thành ability"
+    },
+    {
+     "who": "ty",
+     "kind": "pair",
+     "a": "de·CIDE",
+     "b": "de·CI·sion",
+     "at": "Decide thành decision"
+    }
+   ],
+   "react": [
+    {
+     "i": 0,
+     "e": "❤️",
+     "at": "Cô Mai thả tim"
+    },
+    {
+     "i": 1,
+     "e": "❤️",
+     "at": "thả tim cả ba"
+    },
+    {
+     "i": 2,
+     "e": "❤️",
+     "at": "cả ba"
+    }
+   ],
+   "src": "Cambridge Dictionary · Oxford Learner's Dictionaries"
+  },
+  {
+   "t": "chat",
+   "vo": "Tèo vào nhóm khoe: politics có đuôi ic, vậy nhấn vào li! Cô Mai trả lời: ngoại lệ đó em, politics vẫn nhấn vần đầu. Catholic cũng vậy. Ghi vào sổ ngoại lệ nha.",
+   "msgs": [
+    {
+     "who": "teo",
+     "kind": "text",
+     "text": "po·LI·tics, đúng chưa cô? 😎",
+     "at": "Tèo vào nhóm"
+    },
+    {
+     "who": "mai",
+     "kind": "stress",
+     "text": "POL·i·tics · CATH·o·lic",
+     "sub": "ngoại lệ: vẫn nhấn vần đầu",
+     "at": "ngoại lệ đó em"
+    },
+    {
+     "who": "mai",
+     "kind": "text",
+     "text": "📒 Ghi vào sổ ngoại lệ nha!",
+     "at": "Ghi vào sổ"
+    }
+   ],
+   "react": [
+    {
+     "i": 0,
+     "e": "😂",
+     "at": "ngoại lệ đó em"
+    }
+   ],
+   "wrong_at": "ngoại lệ đó em"
+  },
+  {
+   "t": "poll",
+   "vo": "Cô Mai gửi câu đố: scientific nhấn vào vần nào? Sci, en, hay tif? Bình luận đáp án nha!",
+   "q": "scientific nhấn vần nào?",
+   "q_at": "Cô Mai gửi câu đố",
+   "opts": [
+    "SCI",
+    "en",
+    "TIF"
+   ],
+   "opts_at": "Sci, en, hay tif",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Video đầy đủ, Cách đánh trọng âm tiếng Anh, đã có trên kênh. Học Tiếng Anh Không Khó, Chỉ Cần Nhớ: Tion, Ic, Ity Nhấn Ngay Trước!",
+   "title": "Cách đánh trọng âm tiếng Anh",
+   "title_at": "Cách đánh trọng âm tiếng Anh",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nhớ: Tion, Ic, Ity Nhấn Ngay Trước!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ]
+}
