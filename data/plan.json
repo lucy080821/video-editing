@@ -233,6 +233,21 @@
    "topic": "Quy tắc đánh trọng âm tiếng Anh",
    "primaryKeyword": "cách đánh trọng âm tiếng anh",
    "style": "chalkboard"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "video",
+   "status": "approved",
+   "approvedAt": "2026-12-09",
+   "approvedVia": "anh Tuấn chốt trong phiên chat (phỏng vấn brief), thay cho đề xuất thread 1a25c0060268267e",
+   "category": "Lịch sử tiếng Anh",
+   "topic": "Lịch sử tiếng Anh và vì sao tiếng Anh là ngôn ngữ quốc tế",
+   "title": "Lịch sử tiếng Anh: vì sao tiếng Anh là ngôn ngữ quốc tế?",
+   "primaryKeyword": "lịch sử tiếng anh",
+   "style": "vox-paper-collage",
+   "brief": "data/briefs/2026-12-12-lich-su-tieng-anh.md",
+   "noReward": true,
+   "note": "Ngoại lệ: KHÔNG có phần thưởng, chỉ riêng video này. Làm đúng brief."
   }
  ]
 }
