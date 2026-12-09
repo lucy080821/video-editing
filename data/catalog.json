@@ -364,7 +364,7 @@
     "title": "Lịch sử tiếng Anh: vì sao tiếng Anh là ngôn ngữ quốc tế?",
     "motherVideo": null,
     "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Hiểu Nó Từ Đâu Đến.",
-    "note": "Video tài liệu, anh Tuấn chốt qua phỏng vấn brief 09/12/2026 (data/briefs/2026-12-12-lich-su-tieng-anh.md). KHÔNG có phần thưởng (ngoại lệ riêng video này). Dài khoảng 12:09 gồm intro.",
+    "note": "Video tài liệu, anh Tuấn chốt qua phỏng vấn brief 09/12/2026 (data/briefs/2026-12-12-lich-su-tieng-anh.md). KHÔNG có phần thưởng (ngoại lệ riêng video này). Dài khoảng 11:56, KHÔNG ghép intro (anh Tuấn yêu cầu 09/12/2026, chỉ riêng video này).",
     "visual": {
       "kit": "Vox cắt dán giấy: ảnh tư liệu thật Wikimedia Commons (PD/CC) đen trắng chấm halftone viền sticker, ghim, băng keo, dây đỏ, nhãn đánh máy, khung tiêu đề viền đỏ, con dấu đỏ grunge, bút dạ quang vàng, ghi chú giấy xé; mọi món rơi xuống đúng chữ đang đọc, stop-motion 12 hình/giây",
       "backgrounds": "giấy da (chương 1–4), chuyển dần giấy da → giấy báo (chương 5), giấy báo (mở đầu, chương 6–8)",
@@ -400,6 +400,7 @@
         "un",
         "globe_earth"
       ]
-    }
+    },
+    "introSeconds": 0
   }
 ]

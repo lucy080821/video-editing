@@ -161,3 +161,4 @@ Ghi giấy phép và tác giả của từng ảnh vào `credits.txt` và vào m
 - Thêm nội dung để đủ thời lượng: Augustine 597 (school, candle), vua Alfred, bộ ba ask/question/interrogate và rise/mount/ascend, từ điển Johnson 1755, ICAO 2008, "người bản ngữ là thiểu số".
 - Wikimedia giới hạn tải nên 3 ảnh dự kiến (Canterbury Tales bản Caxton, tàu Cutty Sark, tượng Nữ thần Tự do) được thay bằng khung tiêu đề, nhãn đánh máy hoặc ảnh tư liệu khác đã có. Không dùng ảnh AI.
 - Danh sách ảnh và giấy phép: `tools/doc/collage/credits_2026-12-12.json` và trong mô tả YouTube.
+- Anh Tuấn yêu cầu bỏ intro kênh cho video này (09/12/2026): video không ghép intro 13 giây, mục lục bắt đầu 0:00 Mở đầu.
