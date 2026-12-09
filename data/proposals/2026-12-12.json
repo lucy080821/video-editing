@@ -1,0 +1,74 @@
+{
+ "saturday": "2026-12-12",
+ "sentAt": "2026-12-09T21:30+07:00",
+ "threadId": "1a25c0060268267e",
+ "messageId": "1a25c0060268267e",
+ "default": 1,
+ "note": "Gửi sớm (thứ 4) theo yêu cầu của anh Tuấn trong phiên.",
+ "topics": [
+  {
+   "n": 1,
+   "group": "ngữ pháp",
+   "topic": "Câu điều kiện trong tiếng Anh (loại 0, 1, 2, 3, hỗn hợp, đảo ngữ)",
+   "primaryKeyword": "câu điều kiện trong tiếng anh",
+   "suggest": [
+    "câu điều kiện loại 1",
+    "câu điều kiện loại 2",
+    "câu điều kiện loại 3",
+    "câu điều kiện loại 1 2 3",
+    "câu điều kiện loại 0",
+    "câu điều kiện hỗn hợp",
+    "câu điều kiện đảo"
+   ],
+   "title": "Câu điều kiện trong tiếng Anh: loại 0, 1, 2, 3 và hỗn hợp, hiểu một lần nhớ luôn",
+   "outline": [
+    "Mở đầu: If I have time vs If I had time",
+    "Loại 0 và loại 1",
+    "Loại 2, vì sao dùng were",
+    "Loại 3: tiếc nuối quá khứ",
+    "Hỗn hợp và đảo ngữ Should/Were/Had",
+    "Lỗi hay sai: will sau if, unless",
+    "Phần thưởng: sơ đồ chọn loại, 10 câu kiểu đề thi có đáp án, lịch 7 ngày"
+   ]
+  },
+  {
+   "n": 2,
+   "group": "ngữ pháp và giải đề",
+   "topic": "Phân biệt thì hiện tại hoàn thành và quá khứ đơn",
+   "primaryKeyword": "phân biệt hiện tại hoàn thành và quá khứ đơn",
+   "suggest": [
+    "phân biệt hiện tại hoàn thành và quá khứ đơn",
+    "cách phân biệt quá khứ đơn và hiện tại hoàn thành"
+   ],
+   "title": "Phân biệt hiện tại hoàn thành và quá khứ đơn: một câu hỏi là đủ",
+   "outline": [
+    "Mốc thời gian đã kết thúc hay không",
+    "Kết quả liên quan hiện tại; ever, never, already, yet",
+    "For/since; lỗi I have gone there yesterday",
+    "Giải câu đề thi có bẫy về thì",
+    "Phần thưởng: phiếu 3 câu hỏi, 10 câu luyện có đáp án, lịch 7 ngày"
+   ]
+  },
+  {
+   "n": 3,
+   "group": "mẹo thi",
+   "topic": "Cách làm bài đọc hiểu tiếng Anh khi không biết từ vựng",
+   "primaryKeyword": "cách làm bài đọc hiểu tiếng anh",
+   "suggest": [
+    "cách làm bài đọc hiểu tiếng anh khi không biết từ vựng",
+    "cách làm bài đọc hiểu tiếng anh thi vào 10",
+    "cách làm bài đọc hiểu tiếng anh thpt quốc gia",
+    "cách làm bài đọc hiểu tiếng anh hiệu quả"
+   ],
+   "title": "Cách làm bài đọc hiểu tiếng Anh khi không biết từ vựng",
+   "outline": [
+    "Đọc câu hỏi trước, gạch từ khóa",
+    "Nhận ra paraphrase",
+    "Đoán nghĩa từ lạ",
+    "Loại trừ đáp án và bẫy",
+    "Chia thời gian",
+    "Phần thưởng: quy trình, bài thử có đáp án, lịch 7 ngày"
+   ]
+  }
+ ]
+}
