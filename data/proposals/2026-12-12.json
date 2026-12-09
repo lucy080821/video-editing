@@ -1,11 +1,11 @@
 {
  "saturday": "2026-12-12",
- "sentAt": "2026-12-09T21:30+07:00",
+ "sentAt": "2026-12-09T21:40+07:00",
  "threadId": "1a25c0060268267e",
- "messageId": "1a25c0060268267e",
+ "messageId": "1a25c02b079d5ecc",
  "default": 1,
- "note": "Gửi sớm (thứ 4) theo yêu cầu của anh Tuấn trong phiên.",
- "topics": [
+ "note": "Anh Tuấn yêu cầu chủ đề dạng tài liệu (không giải đề, không bài kiến thức). Bản 2 thay bản 1, cùng thread.",
+ "superseded": [
   {
    "n": 1,
    "group": "ngữ pháp",
@@ -68,6 +68,76 @@
     "Loại trừ đáp án và bẫy",
     "Chia thời gian",
     "Phần thưởng: quy trình, bài thử có đáp án, lịch 7 ngày"
+   ]
+  }
+ ],
+ "style": "documentary-vox-motion",
+ "topics": [
+  {
+   "n": 1,
+   "group": "tài liệu: lịch sử ngôn ngữ",
+   "topic": "Vì sao tiếng Anh thành ngôn ngữ quốc tế",
+   "primaryKeyword": "tại sao tiếng anh là ngôn ngữ quốc tế",
+   "suggest": [
+    "tại sao tiếng anh là ngôn ngữ quốc tế",
+    "vì sao tiếng anh là ngôn ngữ quốc tế",
+    "tại sao tiếng anh lại là ngôn ngữ toàn cầu",
+    "tại sao tiếng anh phổ biến nhất thế giới"
+   ],
+   "title": "Tại sao tiếng Anh là ngôn ngữ quốc tế? Từ một hòn đảo nhỏ đến cả thế giới",
+   "outline": [
+    "Không nhiều người bản xứ nhất nhưng thắng",
+    "Sau 1066 tiếng Anh là ngôn ngữ dân thường",
+    "Đế quốc Anh",
+    "Mỹ sau 1945",
+    "Internet, khoa học, hàng không",
+    "Người nói L2 nhiều hơn bản xứ",
+    "AI dịch và tương lai",
+    "Phần thưởng: 5 việc + lịch 7 ngày"
+   ]
+  },
+  {
+   "n": 2,
+   "group": "tài liệu: từ điển và từ vựng",
+   "topic": "Tiếng Anh có bao nhiêu từ và người học cần bao nhiêu",
+   "primaryKeyword": "tiếng anh có bao nhiêu từ vựng",
+   "suggest": [
+    "tiếng anh có bao nhiêu từ",
+    "tiếng anh có bao nhiêu từ vựng",
+    "tiếng anh có bao nhiêu từ tất cả",
+    "tiếng anh có bao nhiêu từ vựng thông dụng"
+   ],
+   "title": "Tiếng Anh có bao nhiêu từ vựng? Câu chuyện đằng sau cuốn từ điển lớn nhất thế giới",
+   "outline": [
+    "Vì sao khó đếm",
+    "Johnson 1755",
+    "OED và người góp từ trong tù",
+    "Từ mới mỗi năm",
+    "Người bản xứ biết bao nhiêu từ",
+    "Người học cần bao nhiêu",
+    "Phần thưởng: tự đo vốn từ + lộ trình"
+   ],
+   "note": "Tránh lặp video 2026-11-28 (độ phủ từ vựng khi đọc)."
+  },
+  {
+   "n": 3,
+   "group": "tài liệu: ngôn ngữ và văn hóa",
+   "topic": "Từ mượn tiếng Anh trong tiếng Việt và từ tiếng Việt trong tiếng Anh",
+   "primaryKeyword": "từ mượn tiếng anh trong tiếng việt",
+   "suggest": [
+    "từ mượn tiếng anh trong tiếng việt",
+    "từ mượn tiếng anh",
+    "các từ mượn tiếng anh",
+    "từ vay mượn tiếng anh"
+   ],
+   "title": "Từ mượn tiếng Anh trong tiếng Việt: bạn đang nói tiếng Anh mỗi ngày mà không biết",
+   "outline": [
+    "Câu nói đầy từ mượn",
+    "Lớp qua tiếng Pháp vs trực tiếp từ tiếng Anh",
+    "Vì sao đổi cách đọc",
+    "Phở, bánh mì vào từ điển tiếng Anh",
+    "Bẫy nói như tiếng Anh nhưng người bản xứ không hiểu",
+    "Phần thưởng: từ mượn hay đọc sai + lịch 7 ngày"
    ]
   }
  ]
