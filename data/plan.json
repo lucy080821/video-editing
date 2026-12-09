@@ -237,7 +237,7 @@
   {
    "date": "2026-12-12",
    "kind": "video",
-   "status": "approved",
+   "status": "done",
    "approvedAt": "2026-12-09",
    "approvedVia": "anh Tuấn chốt trong phiên chat (phỏng vấn brief), thay cho đề xuất thread 1a25c0060268267e",
    "category": "Lịch sử tiếng Anh",
@@ -247,7 +247,8 @@
    "style": "vox-paper-collage",
    "brief": "data/briefs/2026-12-12-lich-su-tieng-anh.md",
    "noReward": true,
-   "note": "Ngoại lệ: KHÔNG có phần thưởng, chỉ riêng video này. Làm đúng brief."
+   "note": "Ngoại lệ: KHÔNG có phần thưởng, chỉ riêng video này. Làm đúng brief.",
+   "doneAt": "2026-12-09"
   }
  ]
 }

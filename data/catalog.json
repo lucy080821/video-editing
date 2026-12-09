@@ -353,5 +353,53 @@
     },
     "file": "trong-am-danh-tu-ghep-short.mp4",
     "duration": 61.8
+  },
+  {
+    "id": "2026-12-12",
+    "date": "2026-12-12",
+    "kind": "video",
+    "variant": "vox-paper-collage",
+    "topic": "Lịch sử tiếng Anh và vì sao tiếng Anh là ngôn ngữ quốc tế (Anglo-Saxon, Viking, 1066, Cái Chết Đen, Caxton, Great Vowel Shift, Shakespeare, King James, Johnson, Đế quốc Anh, nước Mỹ, Internet, ICAO, David Crystal)",
+    "keyword": "lịch sử tiếng anh",
+    "title": "Lịch sử tiếng Anh: vì sao tiếng Anh là ngôn ngữ quốc tế?",
+    "motherVideo": null,
+    "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Hiểu Nó Từ Đâu Đến.",
+    "note": "Video tài liệu, anh Tuấn chốt qua phỏng vấn brief 09/12/2026 (data/briefs/2026-12-12-lich-su-tieng-anh.md). KHÔNG có phần thưởng (ngoại lệ riêng video này). Dài khoảng 12:09 gồm intro.",
+    "visual": {
+      "kit": "Vox cắt dán giấy: ảnh tư liệu thật Wikimedia Commons (PD/CC) đen trắng chấm halftone viền sticker, ghim, băng keo, dây đỏ, nhãn đánh máy, khung tiêu đề viền đỏ, con dấu đỏ grunge, bút dạ quang vàng, ghi chú giấy xé; mọi món rơi xuống đúng chữ đang đọc, stop-motion 12 hình/giây",
+      "backgrounds": "giấy da (chương 1–4), chuyển dần giấy da → giấy báo (chương 5), giấy báo (mở đầu, chương 6–8)",
+      "music": "ElevenLabs Music 3 bản theo thời kỳ: lute/recorder trung cổ, kèn đồng nhẹ đế quốc, piano + pizzicato hiện đại",
+      "images": [
+        "beowulf",
+        "chronicle",
+        "angles_map",
+        "oseberg",
+        "runestone",
+        "danelaw",
+        "alfred",
+        "bayeux_crown",
+        "bayeux_comet",
+        "bayeux_ships",
+        "william",
+        "cow",
+        "henry4",
+        "caxton",
+        "press",
+        "chandos",
+        "globe",
+        "folio",
+        "kjv",
+        "johnson",
+        "tea",
+        "empire_map",
+        "cable_map",
+        "telephone",
+        "plane",
+        "apollo",
+        "arpanet",
+        "un",
+        "globe_earth"
+      ]
+    }
   }
 ]

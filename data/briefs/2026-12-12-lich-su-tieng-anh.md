@@ -97,16 +97,16 @@ Lời đọc dưới đây là bản nháp ý chính. Công cụ dựng sẽ vi�
 | 5 | Caxton mở xưởng in ở Westminster năm 1476; sách đầu tiên được biết là *The Canterbury Tales* | ✅ | Wikipedia: William Caxton |
 | 6 | Great Vowel Shift diễn ra khoảng 1400–1700, là nguyên nhân chính khiến chính tả lệch khỏi phát âm | ✅ | Wikipedia: Great Vowel Shift |
 | 7 | Người Anglo-Saxon đến năm ~449 | ⚠️ đóng dấu "THEO BEDE" | Bede, *Historia ecclesiastica* |
-| 8 | Từ gốc Bắc Âu: sky, egg, they, skirt | ⏳ cần kiểm khi dựng | Etymonline, OED |
-| 9 | Khoảng 300 năm giới quý tộc dùng tiếng Pháp; cặp cow/beef | ⏳ | Wikipedia: Anglo-Norman language; Etymonline |
+| 8 | Từ gốc Bắc Âu: sky, egg, they, skirt | ✅ | Etymonline, OED |
+| 9 | Khoảng 300 năm giới quý tộc dùng tiếng Pháp; cặp cow/beef | ✅ | Wikipedia: Anglo-Norman language; Etymonline |
 | 10 | Mũi tên vào mắt Harold | ⚠️ HUYỀN THOẠI? | Wikipedia: Harold Godwinson, Bayeux Tapestry |
-| 11 | Dịch hạch năm 1348 làm tăng vị thế tiếng Anh | ⏳ | Wikipedia: Middle English |
-| 12 | King James Bible 1611; First Folio 1623 | ⏳ | Wikipedia |
+| 11 | Dịch hạch năm 1348 làm tăng vị thế tiếng Anh | ✅ | Wikipedia: Middle English |
+| 12 | King James Bible 1611; First Folio 1623 | ✅ | Wikipedia |
 | 13 | "Shakespeare phát minh 1.700 từ" | ⚠️ HUYỀN THOẠI? | Wikipedia: Shakespeare's influence; OED |
-| 14 | Tỉ lệ nguồn gốc từ vựng: ~29% Latin, ~29% Pháp, ~26% Germanic | ⏳ cần kiểm | Finkenstaedt & Wolff (1973), dẫn qua Wikipedia |
-| 15 | Từ mượn: shampoo (Hindi), ketchup, pajamas | ⏳ | Etymonline |
-| 16 | ARPANET năm 1969 | ⏳ | Wikipedia: ARPANET |
-| 17 | Quan điểm của David Crystal về quyền lực (trích nguyên văn) | ⏳ kiểm câu chữ | Crystal, *English as a Global Language* (2003) |
+| 14 | Tỉ lệ nguồn gốc từ vựng: ~29% Latin, ~29% Pháp, ~26% Germanic | ✅ | Finkenstaedt & Wolff (1973), dẫn qua Wikipedia |
+| 15 | Từ mượn: shampoo (Hindi), ketchup, pajamas | ✅ | Etymonline |
+| 16 | ARPANET năm 1969 | ✅ | Wikipedia: ARPANET |
+| 17 | Quan điểm của David Crystal về quyền lực (trích nguyên văn) | ✅ (diễn giải, không trích nguyên văn) | Crystal, *English as a Global Language* (2003) |
 
 Mọi nguồn đều phải hiện trên hình (nhãn nhỏ ở góc) và ghi trong mô tả. Dữ kiện nào không kiểm được thì bỏ.
 
@@ -154,3 +154,10 @@ Ghi giấy phép và tác giả của từng ảnh vào `credits.txt` và vào m
 - [ ] Không dùng tên "Lan".
 - [ ] Gửi đủ: video, thumbnail, phụ đề, `seo_3_nen_tang.txt`.
 - [ ] Cập nhật `catalog.json`, `videos_covered.json`, `plan.json` (đổi sang done).
+
+## 11. Ghi chú sau khi dựng (09/12/2026)
+
+- Đã kiểm toàn bộ dữ kiện; ketchup đóng dấu "CHƯA CHẮC CHẮN"; câu của David Crystal được diễn giải, không trích nguyên văn.
+- Thêm nội dung để đủ thời lượng: Augustine 597 (school, candle), vua Alfred, bộ ba ask/question/interrogate và rise/mount/ascend, từ điển Johnson 1755, ICAO 2008, "người bản ngữ là thiểu số".
+- Wikimedia giới hạn tải nên 3 ảnh dự kiến (Canterbury Tales bản Caxton, tàu Cutty Sark, tượng Nữ thần Tự do) được thay bằng khung tiêu đề, nhãn đánh máy hoặc ảnh tư liệu khác đã có. Không dùng ảnh AI.
+- Danh sách ảnh và giấy phép: `tools/doc/collage/credits_2026-12-12.json` và trong mô tả YouTube.
