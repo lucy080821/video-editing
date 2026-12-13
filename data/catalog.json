@@ -420,5 +420,49 @@
     },
     "file": "trong-am-hau-to-ness-ment-ful-less-short.mp4",
     "duration": 60.32
+  },
+  {
+    "id": "2026-12-14",
+    "date": "2026-12-14",
+    "kind": "reel",
+    "topic": "Các loại thịt trong tiếng Anh: cow/beef, pig/pork, sheep/mutton, calf/veal, deer/venison; vì sao gốc Pháp (1066, quý tộc Norman nói tiếng Pháp); bẫy chicken, fish, lamb gốc Anh; đố venison",
+    "keyword": "các loại thịt trong tiếng anh",
+    "title": "Các loại thịt trong tiếng Anh: con bò là cow, sao thịt bò lại là beef? #shorts",
+    "motherVideo": "2026-12-12",
+    "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Nhớ: Con Vật Gốc Anh, Món Ăn Gốc Pháp.",
+    "visual": {
+      "kit": "Vox cắt dán giấy lịch sử khổ dọc (cùng bộ với video mẹ): ảnh tư liệu đen trắng chấm halftone viền sticker, băng keo, ghim, dây đỏ, nhãn đánh máy, khung tiêu đề viền đỏ, con dấu đỏ, bút dạ vàng; stop-motion 12 fps",
+      "palette": "giấy da + giấy báo, đỏ #c8102e cho dấu/dây/khung, vàng chỉ cho từ tiếng Anh",
+      "format": "hồ sơ điều tra: câu hỏi → bảng cặp từ → manh mối 1066 → bẫy → đố → CTA video mẹ",
+      "hook": "nghịch lý cow vs beef + gọi món cow meat bị gạch chéo",
+      "animations": [
+        "drop stop-motion",
+        "typewriter",
+        "highlighter sweep",
+        "red string draw",
+        "cross scribble",
+        "stamp slam",
+        "camera push + boil",
+        "countdown stamps 3-2-1"
+      ],
+      "transitions": [
+        "slide (page SFX)",
+        "drop từ trên (whoosh)",
+        "swing xoay vào (swipe)"
+      ],
+      "images": [
+        "Très Riches Heures tháng 1 và 11 (PD)",
+        "William I NPG (PD)",
+        "Devonshire cow Wellcome (CC BY)",
+        "hen Wellcome (CC BY)",
+        "Nicolaes de Bruyn fish Rijksmuseum (CC0)",
+        "Pixabay: cừu, bê, hươu"
+      ],
+      "fonts": "Playfair Display, Be Vietnam Pro, Mono typewriter, viết tay",
+      "music": "Playful medieval folk: lute, recorder, tambourine, 110 BPM",
+      "scenes": 11
+    },
+    "file": "cac-loai-thit-trong-tieng-anh-beef-pork-mutton-short.mp4",
+    "duration": 73.68
   }
 ]

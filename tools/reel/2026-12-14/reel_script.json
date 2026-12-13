@@ -1,0 +1,611 @@
+{
+ "id": "2026-12-14",
+ "music_prompt": "Playful medieval folk tune, plucked lute, wooden recorder, tambourine and light frame drum, bouncy and curious, 110 BPM, no vocals, bright but not loud, suitable under narration",
+ "scenes": [
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Các loại thịt trong tiếng Anh: con bò là cow, vậy sao thịt bò lại là beef? Gọi món cow meat là lộ ngay đấy!",
+   "items": [
+    {
+     "k": "headline",
+     "text": "CÁC LOẠI THỊT TRONG TIẾNG ANH",
+     "x": 540,
+     "y": 250,
+     "w": 900,
+     "at": "Các loại thịt",
+     "size": 64,
+     "rot": -1
+    },
+    {
+     "k": "photo",
+     "src": "cow",
+     "x": 540,
+     "y": 640,
+     "w": 640,
+     "at": "con bò là cow",
+     "rot": -2,
+     "fix": "tape",
+     "cap": "cow · con bò"
+    },
+    {
+     "k": "word",
+     "en": "beef",
+     "x": 540,
+     "y": 1000,
+     "at": "là beef",
+     "size": 120,
+     "rot": 2,
+     "vi": "thịt bò"
+    },
+    {
+     "k": "label",
+     "text": "\"cow meat\"",
+     "x": 540,
+     "y": 1220,
+     "at": "Gọi món",
+     "rot": -2,
+     "size": 54,
+     "kind": "red"
+    },
+    {
+     "k": "cross",
+     "x": 540,
+     "y": 1220,
+     "w": 380,
+     "h": 110,
+     "at": "lộ ngay"
+    }
+   ],
+   "src": "Nguồn: Wiktionary \"beef\", \"cow\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Con heo là pig, nhưng thịt heo trên bàn ăn là pork.",
+   "items": [
+    {
+     "k": "photo",
+     "src": "pigs",
+     "x": 540,
+     "y": 560,
+     "w": 620,
+     "at": "Con heo",
+     "rot": 2,
+     "fix": "tape",
+     "cap": "Chăn heo · tranh thế kỷ 15"
+    },
+    {
+     "k": "word",
+     "en": "pig",
+     "x": 260,
+     "y": 1080,
+     "at": "là pig",
+     "size": 96,
+     "rot": -3,
+     "vi": "con heo"
+    },
+    {
+     "k": "word",
+     "en": "pork",
+     "x": 800,
+     "y": 1080,
+     "at": "là pork",
+     "size": 96,
+     "rot": 3,
+     "vi": "thịt heo"
+    },
+    {
+     "k": "string",
+     "a": [
+      350,
+      1080
+     ],
+     "b": [
+      690,
+      1080
+     ],
+     "at": "là pork"
+    }
+   ],
+   "src": "Ảnh: Très Riches Heures (tháng 11), public domain · Wiktionary \"pork\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Con cừu là sheep, còn thịt cừu là mutton.",
+   "items": [
+    {
+     "k": "photo",
+     "src": "sheep",
+     "x": 540,
+     "y": 560,
+     "w": 700,
+     "at": "Con cừu",
+     "rot": -2,
+     "fix": "tape",
+     "cap": "sheep · con cừu"
+    },
+    {
+     "k": "word",
+     "en": "sheep",
+     "x": 270,
+     "y": 1000,
+     "at": "là sheep",
+     "size": 96,
+     "rot": -2,
+     "vi": "con cừu"
+    },
+    {
+     "k": "word",
+     "en": "mutton",
+     "x": 790,
+     "y": 1000,
+     "at": "là mutton",
+     "size": 96,
+     "rot": 2,
+     "vi": "thịt cừu"
+    },
+    {
+     "k": "string",
+     "a": [
+      400,
+      1000
+     ],
+     "b": [
+      640,
+      1000
+     ],
+     "at": "là mutton"
+    }
+   ],
+   "src": "Nguồn: Wiktionary \"mutton\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Hai món sang hơn: con bê là calf, thịt bê là veal. Con hươu là deer, thịt hươu là venison.",
+   "items": [
+    {
+     "k": "photo",
+     "src": "calf",
+     "x": 290,
+     "y": 470,
+     "w": 460,
+     "at": "con bê",
+     "rot": -3,
+     "fix": "tape",
+     "cap": "calf · con bê"
+    },
+    {
+     "k": "word",
+     "en": "veal",
+     "x": 790,
+     "y": 470,
+     "at": "là veal",
+     "size": 96,
+     "rot": 3,
+     "vi": "thịt bê"
+    },
+    {
+     "k": "string",
+     "a": [
+      290,
+      470
+     ],
+     "b": [
+      700,
+      470
+     ],
+     "at": "là veal"
+    },
+    {
+     "k": "photo",
+     "src": "deer",
+     "x": 290,
+     "y": 960,
+     "w": 460,
+     "at": "Con hươu",
+     "rot": 2,
+     "fix": "tape",
+     "cap": "deer · con hươu"
+    },
+    {
+     "k": "word",
+     "en": "venison",
+     "x": 770,
+     "y": 960,
+     "at": "là venison",
+     "size": 84,
+     "rot": -2,
+     "vi": "thịt hươu"
+    },
+    {
+     "k": "string",
+     "a": [
+      290,
+      960
+     ],
+     "b": [
+      640,
+      960
+     ],
+     "at": "là venison"
+    }
+   ],
+   "src": "Nguồn: Wiktionary \"veal\", \"venison\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Vì sao một con vật lại có hai tên? Năm một nghìn không trăm sáu mươi sáu, người Norman nói tiếng Pháp chiếm nước Anh.",
+   "items": [
+    {
+     "k": "headline",
+     "text": "VÌ SAO HAI TÊN?",
+     "x": 540,
+     "y": 230,
+     "w": 820,
+     "at": "Vì sao",
+     "size": 76,
+     "rot": 1
+    },
+    {
+     "k": "photo",
+     "src": "william",
+     "x": 540,
+     "y": 640,
+     "w": 460,
+     "at": "Năm một nghìn",
+     "rot": -2,
+     "fix": "tape",
+     "cap": "William Kẻ Chinh Phục"
+    },
+    {
+     "k": "stamp",
+     "text": "1066",
+     "x": 820,
+     "y": 1110,
+     "at": "người Norman",
+     "rot": -12,
+     "size": 120
+    },
+    {
+     "k": "label",
+     "text": "Norman · nói tiếng Pháp",
+     "x": 400,
+     "y": 1230,
+     "at": "nói tiếng Pháp",
+     "rot": -2,
+     "size": 40,
+     "kind": "type"
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Norman conquest\" · ảnh NPG, public domain"
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Người chăn nuôi vẫn nói tiếng Anh, còn giới quý tộc ngồi ăn thì nói tiếng Pháp.",
+   "items": [
+    {
+     "k": "label",
+     "text": "CHUỒNG TRẠI: tiếng Anh",
+     "x": 540,
+     "y": 250,
+     "at": "Người chăn nuôi",
+     "rot": -1,
+     "size": 50,
+     "kind": "type"
+    },
+    {
+     "k": "photo",
+     "src": "cow",
+     "x": 300,
+     "y": 500,
+     "w": 420,
+     "at": "vẫn nói tiếng Anh",
+     "rot": -3,
+     "fix": "tape",
+     "cap": "cow"
+    },
+    {
+     "k": "photo",
+     "src": "feast",
+     "x": 660,
+     "y": 880,
+     "w": 520,
+     "at": "giới quý tộc",
+     "rot": 2,
+     "fix": "tape",
+     "cap": "Tiệc quý tộc · tranh thế kỷ 15"
+    },
+    {
+     "k": "label",
+     "text": "BÀN TIỆC: tiếng Pháp",
+     "x": 540,
+     "y": 1210,
+     "at": "nói tiếng Pháp",
+     "rot": 1,
+     "size": 50,
+     "kind": "red"
+    }
+   ],
+   "src": "Ảnh: Très Riches Heures (tháng 1), public domain"
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Thế nên beef, pork, mutton, veal, venison đều có gốc tiếng Pháp cổ.",
+   "items": [
+    {
+     "k": "word",
+     "en": "beef",
+     "x": 290,
+     "y": 330,
+     "at": "beef,",
+     "size": 88,
+     "rot": -3,
+     "vi": "Pháp cổ: buef"
+    },
+    {
+     "k": "word",
+     "en": "pork",
+     "x": 790,
+     "y": 330,
+     "at": "pork,",
+     "size": 88,
+     "rot": 2,
+     "vi": "Pháp cổ: porc"
+    },
+    {
+     "k": "word",
+     "en": "mutton",
+     "x": 290,
+     "y": 640,
+     "at": "mutton,",
+     "size": 88,
+     "rot": 2,
+     "vi": "Pháp cổ: moton"
+    },
+    {
+     "k": "word",
+     "en": "veal",
+     "x": 790,
+     "y": 640,
+     "at": "veal,",
+     "size": 88,
+     "rot": -2,
+     "vi": "Anh-Norman: veel"
+    },
+    {
+     "k": "word",
+     "en": "venison",
+     "x": 540,
+     "y": 940,
+     "at": "venison",
+     "size": 88,
+     "rot": 1,
+     "vi": "Pháp cổ: veneison"
+    },
+    {
+     "k": "stamp",
+     "text": "GỐC PHÁP",
+     "x": 540,
+     "y": 1200,
+     "at": "gốc tiếng Pháp",
+     "rot": -6,
+     "size": 90
+    }
+   ],
+   "src": "Nguồn: Wiktionary, Online Etymology Dictionary"
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Nhưng coi chừng bẫy! Thịt gà vẫn là chicken, cá vẫn là fish, và thịt cừu non là lamb. Đều là từ gốc Anh, không đổi tên.",
+   "items": [
+    {
+     "k": "stamp",
+     "text": "BẪY!",
+     "x": 820,
+     "y": 230,
+     "at": "coi chừng bẫy",
+     "rot": -10,
+     "size": 100
+    },
+    {
+     "k": "photo",
+     "src": "hen",
+     "x": 320,
+     "y": 520,
+     "w": 480,
+     "at": "Thịt gà",
+     "rot": -3,
+     "fix": "tape",
+     "cap": "chicken"
+    },
+    {
+     "k": "photo",
+     "src": "fish",
+     "x": 760,
+     "y": 800,
+     "w": 470,
+     "at": "cá vẫn",
+     "rot": 3,
+     "fix": "tape",
+     "cap": "fish"
+    },
+    {
+     "k": "word",
+     "en": "lamb",
+     "x": 300,
+     "y": 1060,
+     "at": "là lamb",
+     "size": 96,
+     "rot": -2,
+     "vi": "cừu non / thịt cừu non"
+    },
+    {
+     "k": "label",
+     "text": "GỐC ANH · không đổi tên",
+     "x": 620,
+     "y": 1230,
+     "at": "gốc Anh",
+     "rot": 1,
+     "size": 44,
+     "kind": "red"
+    }
+   ],
+   "src": "Nguồn: Wiktionary \"chicken\", \"fish\", \"lamb\""
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Đố nhanh: thịt hươu gọi là gì? Ba, hai, một. Venison!",
+   "items": [
+    {
+     "k": "headline",
+     "text": "ĐỐ NHANH",
+     "x": 540,
+     "y": 240,
+     "w": 620,
+     "at": "Đố nhanh",
+     "size": 80,
+     "rot": -1
+    },
+    {
+     "k": "photo",
+     "src": "deer",
+     "x": 540,
+     "y": 610,
+     "w": 580,
+     "at": "thịt hươu",
+     "rot": 2,
+     "fix": "tape",
+     "cap": "thịt hươu = ?"
+    },
+    {
+     "k": "stamp",
+     "text": "3",
+     "x": 290,
+     "y": 960,
+     "at": "Ba,",
+     "rot": -6,
+     "size": 150
+    },
+    {
+     "k": "stamp",
+     "text": "2",
+     "x": 540,
+     "y": 960,
+     "at": "hai,",
+     "rot": 5,
+     "size": 150
+    },
+    {
+     "k": "stamp",
+     "text": "1",
+     "x": 790,
+     "y": 960,
+     "at": "một.",
+     "rot": -4,
+     "size": 150
+    },
+    {
+     "k": "word",
+     "en": "venison",
+     "x": 540,
+     "y": 1190,
+     "at": "Venison!",
+     "size": 120,
+     "rot": -2
+    }
+   ]
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Muốn biết đầy đủ chuyện năm một nghìn không trăm sáu mươi sáu, xem video Lịch sử tiếng Anh trên kênh Tiếng Anh Không Khó nhé.",
+   "items": [
+    {
+     "k": "note",
+     "text": "Muốn biết đầy đủ chuyện năm 1066?",
+     "x": 540,
+     "y": 280,
+     "at": "Muốn biết",
+     "w": 760,
+     "rot": -2,
+     "size": 50
+    },
+    {
+     "k": "photo",
+     "src": "mother",
+     "x": 540,
+     "y": 720,
+     "w": 900,
+     "at": "xem video",
+     "rot": 1,
+     "fix": "tape",
+     "cap": "Lịch sử tiếng Anh · video đầy đủ"
+    },
+    {
+     "k": "label",
+     "text": "▶ trên kênh Tiếng Anh Không Khó",
+     "x": 540,
+     "y": 1150,
+     "at": "trên kênh",
+     "rot": -1,
+     "size": 46,
+     "kind": "red"
+    }
+   ]
+  },
+  {
+   "t": "end",
+   "bg": "news",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Nhớ: Con Vật Gốc Anh, Món Ăn Gốc Pháp.",
+   "pause_before": 0.8,
+   "lines": [
+    {
+     "text": "Học Tiếng Anh",
+     "y": 330,
+     "size": 96,
+     "at": 0.2
+    },
+    {
+     "text": "Không Khó,",
+     "y": 460,
+     "size": 96,
+     "at": 0.5
+    },
+    {
+     "text": "Chỉ Cần Nhớ:",
+     "y": 650,
+     "size": 110,
+     "at": 1.3,
+     "hl": 1
+    },
+    {
+     "text": "Con Vật Gốc Anh,",
+     "y": 860,
+     "size": 92,
+     "at": 2.2
+    },
+    {
+     "text": "Món Ăn Gốc Pháp",
+     "y": 1000,
+     "size": 92,
+     "at": 3.2,
+     "hl": 1
+    }
+   ],
+   "stamp": {
+    "text": "HỒ SƠ ĐÃ ĐÓNG",
+    "x": 640,
+    "y": 1200,
+    "at": 4.4
+   }
+  }
+ ]
+}

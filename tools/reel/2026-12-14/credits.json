@@ -1,0 +1,62 @@
+{
+ "feast": {
+  "title": "File:Les Très Riches Heures du duc de Berry Janvier.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_Janvier.jpg/1280px-Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_Janvier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_Janvier.jpg",
+  "license": "Public domain",
+  "artist": "Limbourg brothers",
+  "mime": "image/jpeg",
+  "w": 1333
+ },
+ "pigs": {
+  "title": "File:Les Très Riches Heures du duc de Berry novembre.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_novembre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_novembre.jpg",
+  "license": "Public domain",
+  "artist": "Jean Colombe",
+  "mime": "image/jpeg",
+  "w": 1144
+ },
+ "bayeux_feast": {
+  "title": "File:BayeuxTapestryScene43.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/BayeuxTapestryScene43.jpg/1280px-BayeuxTapestryScene43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:BayeuxTapestryScene43.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "mime": "image/jpeg",
+  "w": 2425
+ },
+ "hen": {
+  "title": "File:A broody hen surrounded by her chicks. Engraving by P. Tempe Wellcome V0022137.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/A_broody_hen_surrounded_by_her_chicks._Engraving_by_P._Tempe_Wellcome_V0022137.jpg/1280px-A_broody_hen_surrounded_by_her_chicks._Engraving_by_P._Tempe_Wellcome_V0022137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:A_broody_hen_surrounded_by_her_chicks._Engraving_by_P._Tempe_Wellcome_V0022137.jpg",
+  "license": "CC BY 4.0",
+  "artist": "",
+  "mime": "image/jpeg",
+  "w": 3272
+ },
+ "sheep": {
+  "title": "Pixabay photo by Saipano",
+  "license": "Pixabay Content License",
+  "page": "https://pixabay.com/photos/sheep-nature-wool-animal-pasture-9674601/",
+  "artist": "Saipano"
+ },
+ "fish": {
+  "title": "Rog, brasem en witvis, Nicolaes de Bruyn, 1581 - 1656",
+  "license": "CC0",
+  "page": "https://www.rijksmuseum.nl/en/collection/RP-P-1896-A-19048",
+  "artist": "Nicolaes de Bruyn"
+ },
+ "calf": {
+  "title": "Pixabay photo by terbe_rezso",
+  "license": "Pixabay Content License",
+  "page": "https://pixabay.com/photos/hungarian-grey-cattle-calf-meadow-10260871/",
+  "artist": "terbe_rezso"
+ },
+ "deer": {
+  "title": "Pixabay photo by hashan",
+  "license": "Pixabay Content License",
+  "page": "https://pixabay.com/photos/roe-deer-deer-antlers-forest-animal-2634729/",
+  "artist": "hashan"
+ }
+}
