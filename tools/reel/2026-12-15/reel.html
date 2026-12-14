@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>reel</title>
+<style>
+@font-face{font-family:'OS';src:url(../node_modules/@fontsource/oswald/files/oswald-vietnamese-700-normal.woff2);font-weight:700;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'OS';src:url(../node_modules/@fontsource/oswald/files/oswald-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:'OS';src:url(../node_modules/@fontsource/oswald/files/oswald-latin-ext-700-normal.woff2);font-weight:700;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'BV';src:url(../node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-800-normal.woff2);font-weight:800;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'BV';src:url(../node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:'BV';src:url(../node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-ext-800-normal.woff2);font-weight:800;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+
+
+
+:root{--wall:#f6e3dc;--terra:#c8553d;--navy:#1f2a44;--gold:#d9a441;--ink:#2b211d;--sage:#7fa38a}
+*{box-sizing:border-box}html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:'BV',sans-serif;font-weight:800;color:var(--ink)}
+.scene{position:absolute;inset:0;overflow:hidden;display:none}
+.cam{position:absolute;inset:0;transform-origin:50% 45%}
+.abs{position:absolute}
+.shop{background:linear-gradient(180deg,#f9ece6 0%,#f3dcd2 70%,#e9c9bb 100%)}
+.stripe{position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(200,85,61,.06) 0 60px,transparent 60px 120px)}
+.floor{position:absolute;left:0;right:0;top:1440px;height:480px;background:repeating-linear-gradient(90deg,#b98a64 0 180px,#a97b57 180px 182px),#b98a64}
+.rail{position:absolute;left:60px;right:60px;height:16px;background:linear-gradient(180deg,#e0c27a,#a8822f);border-radius:8px;box-shadow:0 4px 8px rgba(0,0,0,.2)}
+.card{background:#fffaf6;border-radius:26px;box-shadow:0 16px 36px rgba(90,40,20,.18)}
+.tag{display:inline-block;background:#fffaf6;border:4px solid var(--ink);border-radius:10px 40px 40px 10px;padding:6px 30px 6px 40px;position:relative;font:700 64px OS}
+.tag::before{content:'';position:absolute;left:12px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;border:4px solid var(--ink)}
+.f b{color:var(--navy);background:#ffe3a3;padding:0 8px;border-radius:8px}
+.c b{color:var(--terra);background:#ffd9cf;padding:0 8px;border-radius:8px}
+#logo{position:absolute;right:40px;top:150px;width:100px;height:100px;z-index:60;border-radius:50%;box-shadow:0 0 0 5px var(--terra)}
+#src{position:absolute;left:60px;top:1290px;z-index:60;max-width:960px;font:800 24px 'BV';background:#2b211d;color:#fff;padding:8px 18px;border-radius:30px;border:2px solid var(--gold)}
+#src b{color:var(--gold);margin-right:8px}
+#sub{position:absolute;left:60px;right:60px;bottom:400px;z-index:70;text-align:center}
+#sub span.box{display:inline-block;font:800 56px/1.22 'BV';color:#fff;background:rgba(43,33,29,.9);padding:12px 28px 16px;border-radius:12px;border-left:10px solid var(--terra)}
+#sub i{font-style:normal}#sub i.on{color:#ffd27a}
+
+</style></head>
+<body><div id="stage"><div id="layers"></div>
+<img id="logo" src="../logo.png"><div id="src" style="display:none"></div><div id="sub"></div></div>
+<script src="engine.js"></script>
+<script>
+function shop(o){o.cam.className='cam shop';add(o,'','','stripe');add(o,'','','floor');o.ticks.push(lt=>{o.cam.style.transform=`scale(${1+.02*lt/o.dur})`})}
+function shake(o,t){o.ticks.push(lt=>{const q=lt-t;if(q>0&&q<.45)o.cam.style.transform+=` translateX(${Math.sin(q*90)*16*(1-q/.45)}px)`})}
+function hanger(c){return `<path d="M150 10 q0 -8 8 -8 q10 0 10 10 q0 10 -18 22 L20 78 q-10 8 2 10 h256 q12 -2 2 -10 L150 32" fill="none" stroke="#7a5a2b" stroke-width="7" stroke-linecap="round"/>`}
+function tee(col){return `<svg width="300" height="300" viewBox="0 0 300 300">${hanger()}<path d="M70 80 L20 130 L60 165 L85 140 V290 H215 V140 L240 165 L280 130 L230 80 Q150 120 70 80Z" fill="${col}"/><path d="M115 85 Q150 110 185 85" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="6"/></svg>`}
+function suit(){return `<svg width="300" height="300" viewBox="0 0 300 300">${hanger()}<path d="M70 80 L30 120 L50 290 H250 L270 120 L230 80 L150 92Z" fill="#1f2a44"/><path d="M150 92 L120 80 L135 180 L150 200 L165 180 L180 80Z" fill="#fff"/><path d="M150 100 L140 112 L150 190 L160 112Z" fill="#c8553d"/><path d="M120 80 L105 170 L150 200 M180 80 L195 170 L150 200" fill="none" stroke="#11182b" stroke-width="6"/><circle cx="150" cy="230" r="6" fill="#d9a441"/><circle cx="150" cy="260" r="6" fill="#d9a441"/></svg>`}
+function swing(o,e,t,amp){o.ticks.push(lt=>{if(lt<t)return;const q=lt-t;e.style.transform=`rotate(${Math.sin(q*4)*amp*Math.exp(-q*.8)}deg)`})}
+function hl2(text,w,cls){return text.replace(w,`<b>${w}</b>`)}
+B.hook=o=>{const s=o.sc.scene;shop(o);
+ const k=add(o,`<div style="font:700 118px/1 OS;color:var(--terra)">${esc(s.kw)}</div><div style="font:800 46px BV;margin-top:10px">khác nhau như thế nào?</div>`,'left:0;right:0;top:300px;text-align:center');o.A(k,'slam',0,.4);
+ const r=add(o,'','top:580px','rail');o.A(r,'fade',0,.3);
+ const t1=add(o,tee('#7fa38a'),'left:150px;top:560px;transform-origin:50% 0');o.A(t1,'down',.3,.4);swing(o,t1,.3,8);
+ const t2=add(o,suit(),'left:630px;top:560px;transform-origin:50% 0');o.A(t2,'down',s.b_at,.4);swing(o,t2,s.b_at,8);
+ const g1=add(o,`<span class="tag">${esc(s.a)}</span>`,'left:200px;top:890px');o.A(g1,'pop',.6,.3);
+ const g2=add(o,`<span class="tag">${esc(s.b)}</span>`,'left:620px;top:890px');o.A(g2,'pop',s.b_at+.3,.3);
+ const bad=add(o,'<div class="card" style="display:inline-block;padding:18px 34px;font:800 46px BV">👕 + 💼 phỏng vấn = <span style="color:#c8553d">✗</span></div>','left:0;right:0;top:1060px;text-align:center');o.A(bad,'pop',s.bad_at,.35);shake(o,s.bad_at+.2);
+ const go=add(o,'<div style="display:inline-block;background:var(--terra);color:#fff;font:800 46px BV;padding:14px 34px;border-radius:40px">🚪 PHÒNG THAY ĐỒ</div>','left:0;right:0;top:1190px;text-align:center');o.A(go,'up',s.go_at,.35);
+};
+B.history=o=>{const s=o.sc.scene;shop(o);o.src=s.src;
+ const y=add(o,'<div style="display:inline-block;font:700 120px OS;color:#fff;background:var(--navy);padding:0 40px;border-radius:20px;transform:rotate(-3deg)">1066 👑</div>','left:0;right:0;top:300px;text-align:center');o.A(y,'stamp',s.year_at,.4,{base:''});
+ [s.l,s.r].forEach((c,k)=>{const e=add(o,`<div class="card" style="padding:30px 20px;text-align:center;border-top:16px solid ${k?'#1f2a44':'#7fa38a'}"><div style="transform:scale(.8);height:250px">${k?suit():tee('#7fa38a')}</div><div style="font:700 50px OS;color:${k?'#1f2a44':'#3f6b4c'}">${esc(c.tag)}</div><div style="font:800 34px BV;color:#8a6f62">${esc(c.sub)}</div><div style="font:700 70px/1.25 OS;margin-top:14px">${c.words.map(esc).join('<br>')}</div></div>`,`left:${k?560:80}px;top:500px;width:440px`);o.A(e,k?'right':'left',c.at,.45)});
+};
+B.rack=o=>{const s=o.sc.scene;shop(o);o.src=s.src;
+ const h=add(o,'👗 GIÁ TREO: THƯỜNG NGÀY ➜ TRANG TRỌNG','left:0;right:0;top:300px;text-align:center;font:800 38px BV;color:var(--terra)');o.A(h,'fade',0,.3);
+ s.rows.forEach((r,k)=>{const e=add(o,`<div class="card" style="display:flex;align-items:center;justify-content:space-between;padding:18px 34px"><span style="font:700 66px OS;color:#3f6b4c">👕 ${esc(r.a)}</span><span style="font:800 34px BV;color:#8a6f62">${esc(r.m)}</span><span style="font:700 66px OS;color:var(--navy)">${esc(r.b)} 🤵</span></div>`,`left:70px;top:${380+k*195}px;width:940px`);o.A(e,k%2?'right':'left',r.at,.4)});
+};
+B.makeover=o=>{const s=o.sc.scene;shop(o);
+ const h=add(o,'🪞 THAY ĐỒ CHO CÂU','left:0;right:0;top:300px;text-align:center;font:700 80px OS;color:var(--terra)');o.A(h,'slam',0,.4);
+ const b=add(o,`<div class="card f" style="padding:30px 40px;border-left:16px solid #7fa38a"><div style="font:800 32px BV;color:#8a6f62">TRƯỚC · nói thường</div><div style="font:800 60px/1.3 BV;margin-top:8px">${hl2(esc(s.before),s.hl_b)}</div></div>`,'left:80px;top:440px;width:920px');o.A(b,'left',s.before_at,.4);
+ const cur=add(o,'<svg width="920" height="90"><path d="M0 10 Q115 60 230 10 Q345 60 460 10 Q575 60 690 10 Q805 60 920 10" fill="none" stroke="#c8553d" stroke-width="12"/></svg>','left:80px;top:720px');o.A(cur,'fade',s.after_at-.3,.3);
+ const a=add(o,`<div class="card c" style="padding:30px 40px;border-left:16px solid #1f2a44"><div style="font:800 32px BV;color:#8a6f62">SAU · thư trang trọng ✨</div><div style="font:800 60px/1.3 BV;margin-top:8px">${hl2(esc(s.after),s.hl_a)}</div></div>`,'left:80px;top:820px;width:920px');o.A(a,'up',s.after_at,.45);
+};
+B.warn=o=>{const s=o.sc.scene;shop(o);
+ const t=add(o,`<div style="display:inline-block;background:var(--terra);color:#fff;font:700 76px OS;padding:10px 40px;border-radius:20px;transform:rotate(-2deg)">⚠ ${esc(s.tag)}</div>`,'left:0;right:0;top:310px;text-align:center');o.A(t,'slam',s.tag_at,.4);
+ const b=add(o,`<div class="card" style="padding:30px 40px;border-left:16px solid #c8553d"><div style="font:800 32px BV;color:#8a6f62">☕ Ở quán cà phê</div><div style="font:800 58px/1.3 BV;margin-top:8px;text-decoration:line-through;text-decoration-color:#c8553d;text-decoration-thickness:6px">${esc(s.bad)}</div><div style="font:800 40px BV;color:#c8553d;margin-top:6px">nghe rất gượng 😬</div></div>`,'left:80px;top:500px;width:920px');o.A(b,'left',s.bad_at,.4);
+ const g=add(o,`<div class="card" style="padding:30px 40px;border-left:16px solid #7fa38a"><div style="font:800 58px/1.3 BV">${esc(s.good)} <span style="color:#3f6b4c">✓</span></div></div>`,'left:80px;top:880px;width:920px');o.A(g,'up',s.good_at,.4);
+};
+B.quiz=o=>{const s=o.sc.scene;shop(o);
+ const c=add(o,`<div class="card" style="padding:34px;text-align:center"><div style="font:800 34px BV;color:var(--terra);letter-spacing:.08em">ĐỐ BẠN · CHỌN BỘ ĐỒ</div><div style="font:800 52px/1.3 BV;margin-top:12px">${esc(s.ctx)}</div></div>`,'left:80px;top:320px;width:920px');o.A(c,'down',s.q_at,.45);
+ s.opts.forEach((w,k)=>{const e=add(o,`<div class="card" style="display:flex;align-items:center;gap:30px;padding:24px 34px;border:5px solid ${k?'#1f2a44':'#7fa38a'}"><span style="font:700 60px OS;color:#fff;background:${k?'#1f2a44':'#7fa38a'};border-radius:14px;padding:0 24px">${'AB'[k]}</span><span style="font:700 76px OS">${esc(w)}</span></div>`,`left:80px;top:${640+k*210}px;width:920px`);o.A(e,k?'right':'left',s.opts_at+k*.9,.4)});
+ const cm=add(o,'<div style="display:inline-block;background:var(--terra);color:#fff;font:800 54px BV;padding:20px 40px;border-radius:40px">💬 Bình luận đáp án!</div>','left:0;right:0;top:1120px;text-align:center');o.A(cm,'pop',s.cmt_at,.4);
+};
+B.cta=o=>{const s=o.sc.scene;shop(o);
+ const card=add(o,`<div class="card" style="padding:40px;text-align:center"><div style="font:800 38px BV;color:var(--terra)">VIDEO ĐẦY ĐỦ</div><div style="margin:24px auto;width:140px;height:140px;border-radius:50%;background:var(--terra);display:flex;align-items:center;justify-content:center"><svg width="70" height="80"><path d="M10 5 L65 40 L10 75 Z" fill="#fff"/></svg></div><div style="font:700 66px/1.15 OS">${esc(s.title)}</div></div>`,'left:90px;top:300px;width:900px');o.A(card,'up',s.title_at-.2,.5);
+ const e1=add(o,esc(s.end1),'left:40px;right:40px;top:880px;text-align:center;font:700 92px/1.15 OS;color:var(--navy)');o.A(e1,'slam',s.end_at,.4);
+ const e2=add(o,esc(s.end2),'left:60px;right:60px;top:1010px;text-align:center;font:700 88px/1.2 OS;color:var(--terra)');o.A(e2,'up',s.end_at+.7,.45);
+};
+</script>
+<script src="player.js"></script>
+</body></html>
