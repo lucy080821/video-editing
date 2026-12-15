@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>reel</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--ln:#cfe6ff;--ye:#ffd23f;--rd:#ff6b6b;--gr:#5be39a;--dk:#0b2a55}
+*{box-sizing:border-box}html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:'BV',sans-serif;font-weight:800;color:#fff}
+.scene{position:absolute;inset:0;overflow:hidden;display:none}
+.cam{position:absolute;inset:0;transform-origin:50% 45%}
+.abs{position:absolute}
+.bp{background:radial-gradient(ellipse at 50% 40%,#12509e,#0b3a7a 70%,#082d5f)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(207,230,255,.13) 2px,transparent 2px),linear-gradient(90deg,rgba(207,230,255,.13) 2px,transparent 2px),linear-gradient(rgba(207,230,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(207,230,255,.06) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.title{font:700 74px/1.1 OS;text-align:center;letter-spacing:.03em}
+.sylrow{display:flex;justify-content:center;align-items:flex-end}
+.cell{display:flex;flex-direction:column;align-items:center}
+.syl{position:relative;display:inline-block;border:5px solid var(--ln);border-radius:10px;padding:8px 26px;font:700 112px/1.1 OS;color:var(--ln);background:rgba(8,45,95,.75);margin:0 7px}
+.syl.hot{background:var(--ye);color:var(--dk);border-color:var(--ye);transform:translateY(-16px)}
+.syl.bad{background:var(--rd);color:#fff;border-color:var(--rd);transform:translateY(-16px)}
+.syl.hot::after,.syl.bad::after{content:'▲';position:absolute;left:0;right:0;bottom:-66px;text-align:center;font:700 44px OS;color:var(--ye)}
+.syl.bad::after{color:var(--rd)}
+.num{margin-top:56px;width:96px;height:96px;border-radius:50%;border:6px solid var(--ye);color:var(--ye);font:700 64px/82px OS;text-align:center;background:rgba(8,45,95,.8)}
+.chip{display:inline-block;font:700 64px OS;border:4px dashed var(--ye);color:var(--ye);padding:6px 26px;border-radius:12px;margin:0 8px}
+.lbl{font:700 58px OS;color:var(--ln);text-align:center;letter-spacing:.04em;margin-bottom:34px}
+.ban{display:inline-block;background:var(--ye);color:var(--dk);font:800 50px BV;padding:16px 38px;border-radius:14px}
+#logo{position:absolute;right:40px;top:150px;width:100px;height:100px;z-index:60;border-radius:50%;box-shadow:0 0 0 5px var(--ye)}
+#src{position:absolute;left:60px;top:1290px;z-index:60;max-width:960px;font:800 24px 'BV';background:#06214a;color:#fff;padding:8px 18px;border-radius:30px;border:2px solid var(--ye)}
+#src b{color:var(--ye);margin-right:8px}
+#sub{position:absolute;left:60px;right:60px;bottom:400px;z-index:70;text-align:center}
+#sub span.box{display:inline-block;font:800 56px/1.22 'BV';color:#fff;background:rgba(6,33,74,.92);padding:12px 28px 16px;border-radius:12px;border-left:10px solid var(--ye)}
+#sub i{font-style:normal}#sub i.on{color:var(--ye)}
+</style></head>
+<body><div id="stage"><div id="layers"></div>
+<img id="logo" src="../logo.png"><div id="src" style="display:none"></div><div id="sub"></div></div>
+<script src="engine.js"></script>
+<script>
+function bp(o){o.cam.className='cam bp';add(o,'','','grid');o.ticks.push(lt=>{o.cam.style.transform=`scale(${1+.02*lt/o.dur})`})}
+const syl=(p,c)=>`<span class="syl ${c||''}">${esc(p)}</span>`;
+const row=(parts,hot,cls)=>`<div class="sylrow">${parts.map((p,i)=>syl(p,i===hot?(cls||'hot'):'')).join('')}</div>`;
+B.hook=o=>{const s=o.sc.scene;bp(o);
+ const t=add(o,'ĐỪNG NHẤN VẦN CUỐI!','left:0;right:0;top:290px;color:var(--ye);font-size:96px','title');o.A(t,'slam',0,.4);
+ const w=add(o,esc(s.kw),'left:0;right:0;top:440px;text-align:center;font:700 140px/1 OS');o.A(w,'pop',.25,.4);
+ const b=add(o,row(s.parts,s.parts.length-1,'bad'),'left:0;right:0;top:745px');o.A(b,'up',s.bad_at,.4);
+ const x=add(o,'✗ SAI','left:0;right:0;top:615px;text-align:center;font:700 66px OS;color:var(--rd)');o.A(x,'stamp',s.bad_at+.3,.35);
+ const g=add(o,row(s.parts,s.hot),'left:0;right:0;top:1110px');o.A(g,'up',s.good_at,.4);
+ const k=add(o,'✓ ĐÚNG','left:0;right:0;top:978px;text-align:center;font:700 66px OS;color:var(--gr)');o.A(k,'stamp',s.good_at+.3,.35)};
+B.rule=o=>{const s=o.sc.scene;bp(o);o.src=s.src;
+ const t=add(o,'ĐẾM NGƯỢC TỪ CUỐI','left:0;right:0;top:290px;font-size:92px','title');o.A(t,'slam',0,.4);
+ const cs=add(o,s.chips.map(c=>`<span class="chip">${c}</span>`).join(''),'left:0;right:0;top:430px;text-align:center');
+ [...cs.children].forEach((c,i)=>o.A(c,'pop',s.chips_at+i*.25,.3));
+ const r=add(o,`<div class="sylrow">${s.parts.map((p,i)=>`<div class="cell">${syl(p)}<div class="num">${s.parts.length-i}</div></div>`).join('')}</div>`,'left:0;right:0;top:720px');o.A(r,'fade',.3,.4);
+ const cells=[...r.querySelectorAll('.cell')],ts=[s.n1_at,s.n2_at,s.n3_at];
+ cells.forEach(c=>c.lastChild.style.opacity=0);
+ [3,2,1].forEach((ci,k)=>{const c=cells[ci];o.A(c.lastChild,'pop',ts[k],.3)});
+ o.A(cells[1].firstChild,'class',s.n3_at,0,{c:'hot'});
+ const bn=add(o,`<span class="ban">Nhấn ngay vần thứ 3 từ cuối</span>`,'left:0;right:0;top:1200px;text-align:center');o.A(bn,'pop',s.ban_at,.4)};
+B.examples=o=>{const s=o.sc.scene;bp(o);
+ const t=add(o,'ÁP DỤNG NGAY','left:0;right:0;top:290px;font-size:92px','title');o.A(t,'slam',0,.4);
+ s.rows.forEach((r,k)=>{const e=add(o,`<div class="lbl">${esc(r.w)}</div>${row(r.parts,r.hot)}`,`left:0;right:0;top:${410+k*290}px`);o.A(e,'up',r.at,.4)})};
+B.exc=o=>{const s=o.sc.scene;bp(o);
+ const t=add(o,'⚠ TỪ 2 ÂM TIẾT','left:0;right:0;top:290px;font-size:92px;color:var(--rd)','title');o.A(t,'slam',s.tag_at,.4);
+ const n=add(o,'Chưa đủ 3 vần để đếm ➜ nhấn vần cuối','left:0;right:0;top:420px;text-align:center;font:800 40px BV;color:var(--ln)');o.A(n,'fade',s.tag_at+.4,.4);
+ s.rows.forEach((r,k)=>{const e=add(o,`<div class="lbl">${esc(r.w)}</div>${row(r.parts,r.hot)}`,`left:0;right:0;top:${530+k*270}px`);o.A(e,'up',r.at,.4)})};
+B.quiz=o=>{const s=o.sc.scene;bp(o);
+ const t=add(o,'ĐỐ BẠN','left:0;right:0;top:290px;font-size:92px;color:var(--ye)','title');o.A(t,'slam',s.q_at,.4);
+ const w=add(o,`<div class="lbl" style="font-size:90px;margin-bottom:60px">${esc(s.kw)}</div><div class="sylrow">${s.parts.map(p=>`<div class="cell">${syl(p)}</div>`).join('')}</div>`,'left:0;right:0;top:520px');o.A(w,'up',s.q_at+.3,.4);
+ const q=add(o,'<span class="ban" style="background:transparent;color:#fff;border:5px solid var(--ye)">Nhấn vần số mấy?  1 · 2 · 3</span>','left:0;right:0;top:960px;text-align:center');o.A(q,'pop',s.opts_at,.4);
+ const c=add(o,'<span class="ban">💬 Bình luận đáp án!</span>','left:0;right:0;top:1120px;text-align:center');o.A(c,'pop',s.cmt_at,.4)};
+B.cta=o=>{const s=o.sc.scene;bp(o);
+ const c=add(o,`<div style="background:rgba(6,33,74,.9);border:5px solid var(--ye);border-radius:20px;padding:36px;text-align:center"><div style="font:800 36px BV;color:var(--ye)">VIDEO ĐẦY ĐỦ TRÊN KÊNH</div><div style="font:700 62px/1.15 OS;margin-top:14px">${esc(s.title)}</div></div>`,'left:70px;right:70px;top:380px');o.A(c,'up',s.title_at,.5);
+ const e1=add(o,esc(s.end1),'left:40px;right:40px;top:760px;text-align:center;font:700 82px/1.15 OS;color:#fff;white-space:nowrap');o.A(e1,'slam',s.end_at,.4);
+ const e2=add(o,esc(s.end2),'left:60px;right:60px;top:880px;text-align:center;font:700 92px/1.2 OS;color:var(--ye)');o.A(e2,'up',s.end_at+.7,.45)};
+</script>
+<script src="player.js"></script>
+</body></html>

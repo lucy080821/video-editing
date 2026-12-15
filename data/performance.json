@@ -47,6 +47,58 @@
    "reportedAt": "2026-10-31T09:45:00+07:00",
    "topic": "Series Người Việt Hay Sai #1 (đuôi s/es), #2 (i ngắn/i dài), #3 (câu hỏi đuôi)",
    "verdict": "flop"
+  },
+  {
+   "docId": "2026-12-08..2026-12-14",
+   "kind": "reel",
+   "reportedAt": "2026-12-15",
+   "topic": "Tuần reel trọng âm + tổng quan kênh (YouTube Studio 8–14/12, 5 reel đáng kể + 7 video dài)",
+   "verdict": "tot-nhung-chua-dem-sang-video-dai",
+   "views": {
+    "zDxIUl12QTc ee/eer/ese": {
+     "views": 947,
+     "engaged": 492,
+     "stayedPct": 47.0,
+     "ctr": 11.11,
+     "impr": 54
+    },
+    "CQkXZB8UURs ness/ment": {
+     "views": 868,
+     "engaged": 340,
+     "stayedPct": 34.4,
+     "ctr": 2.53,
+     "impr": 79
+    },
+    "pVT29YWWaxs Tí sơn nhà": {
+     "views": 696,
+     "engaged": 274,
+     "stayedPct": 31.7,
+     "avgViewedPct": 55.9,
+     "ctr": 0
+    },
+    "Efw0j1Q5kl4 tion/ic/ity": {
+     "views": 548,
+     "engaged": 183,
+     "stayedPct": 27.3,
+     "ctr": 3.03,
+     "impr": 198
+    },
+    "channel": {
+     "views": 3454,
+     "subs": 11,
+     "returningViewers": 34,
+     "newViewers": 1124
+    }
+   },
+   "lessons": [
+    "Reel trọng âm/phát âm với từ quen thuộc chạy 500–950 view; reel ngữ pháp/viết/từ vựng tháng 11 chỉ 1–14 view: ưu tiên cụm chủ đề trọng âm/phát âm cho reel 'hot'.",
+    "Reel tốt nhất (Stayed 47%) mở bằng 'Đừng nhấn vần đầu từ Vietnamese nữa!' (từ quen + lỗi cụ thể); hook dạng câu hỏi ('education nhấn vần nào?') chỉ Stayed 27%: hook = từ quen + lỗi cụ thể, không đặt câu hỏi.",
+    "Reel nhận view qua Shorts feed (2.464 reach, chỉ 1.956 lượt hiển thị thumbnail cả kênh): chỉ số cần tối ưu cho reel là Stayed to watch và 3 giây đầu, không phải CTR thumbnail.",
+    "View reel dồn vào 2 ngày đầu rồi về ~0: không có traffic dài hạn; mỗi reel là một lần thử.",
+    "Video dài chỉ 10–60 lượt hiển thị/tuần (3–12 view) dù giữ chân 48–64%: vấn đề là phân phối, không phải nội dung. Reel chưa đẩy được view sang video dài (video dài 5/12 chỉ 4 view khi reel cùng chủ đề ~3.400 view): reel phải có đường dẫn rõ sang video mẹ (gợi ý: bình luận ghim + CTA 'video đầy đủ').",
+    "96% người xem là người mới, chỉ 34 người quay lại, 11 sub/3.454 view: cần cụm playlist và video trụ theo từ khóa tìm kiếm.",
+    "Mẫu quá nhỏ (CTR dựa trên 3–6 lượt bấm); đừng kết luận chắc từ CTR của video dài."
+   ]
   }
  ],
  "note": "Kết quả thực tế anh Tuấn báo lại sau khi đăng. Mỗi lần chạy phải đọc để rút kinh nghiệm: tránh lặp kiểu chủ đề/hook/từ khóa đã flop, ưu tiên kiểu đã chạy tốt."

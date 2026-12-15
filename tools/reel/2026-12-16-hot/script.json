@@ -1,0 +1,10 @@
+{"id":"2026-12-16-hot","title":"Trọng âm từ có 3 âm tiết: đuôi ate, ize, fy, đừng nhấn vần cuối từ communicate nữa!",
+"music_prompt":"Minimal tech blueprint background music, clean electronic pluck, soft ticking percussion, focused and playful, 110 BPM, no vocals, quiet background",
+"scenes":[
+{"t":"hook","vo":"Đừng nhấn vần cuối từ communicate nữa! Nhiều bạn đọc nhấn ở cuối, nhưng những động từ có đuôi ate, ize, fy có một quy tắc rất dễ nhớ.","kw":"communicate","parts":["com","mu","ni","cate"],"hot":1,"bad_at":"nhấn ở cuối","good_at":"quy tắc rất dễ nhớ"},
+{"t":"rule","vo":"Quy tắc: với từ có ba âm tiết trở lên và đuôi ate, ize hoặc fy, hãy đếm ngược từ cuối. Một, hai, ba. Nhấn ngay vần thứ ba. Quy tắc này đúng với đa số từ.","chips":["-ATE","-IZE","-FY"],"parts":["com","mu","ni","cate"],"chips_at":"đuôi ate","n1_at":"Một","n2_at":"hai,","n3_at":"ba. Nhấn","ban_at":"Nhấn ngay","src":"ELI 538, Univ. of Michigan · Iowa State Univ. (Word Stress)"},
+{"t":"examples","vo":"Thử nhé. Organize nhấn vần đầu. Modify cũng nhấn vần đầu. Satisfy cũng vậy. Đếm ngược ba vần là ra ngay.","rows":[{"w":"organize","parts":["or","ga","nize"],"hot":0,"at":"Organize"},{"w":"modify","parts":["mod","i","fy"],"hot":0,"at":"Modify"},{"w":"satisfy","parts":["sat","is","fy"],"hot":0,"at":"Satisfy"}]},
+{"t":"exc","vo":"Cẩn thận: từ hai âm tiết thì chưa đủ ba vần để đếm. Create, relate, debate đều nhấn vần cuối.","tag_at":"Cẩn thận","rows":[{"w":"create","parts":["cre","ate"],"hot":1,"at":"Create"},{"w":"relate","parts":["re","late"],"hot":1,"at":"relate"},{"w":"debate","parts":["de","bate"],"hot":1,"at":"debate"}]},
+{"t":"quiz","vo":"Đố bạn: recognize nhấn vào vần thứ mấy? Một, hai hay ba? Bình luận đáp án nhé!","kw":"recognize","parts":["rec","og","nize"],"q_at":"Đố bạn","opts_at":"Một, hai hay ba","cmt_at":"Bình luận"},
+{"t":"cta","vo":"Video đầy đủ về cách đánh trọng âm tiếng Anh đã có trên kênh Tiếng Anh Không Khó. Học Tiếng Anh Không Khó, Chỉ Cần Đếm Ngược Đến Vần Thứ Ba!","title":"Cách đánh trọng âm tiếng Anh","title_at":"Video đầy đủ","end1":"Học Tiếng Anh Không Khó,","end2":"Chỉ Cần Đếm Ngược Đến Vần Thứ Ba!","end_at":"Học Tiếng Anh Không Khó"}
+]}
