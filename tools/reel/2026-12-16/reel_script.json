@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-16",
+ "title": "Âm câm trong tiếng Anh: kn bỏ k, wr bỏ w",
+ "music_prompt": "Sneaky playful ninja background music, plucked koto, soft taiko hits, shakuhachi flute accents, tiptoe pizzicato, light and fun, 100 BPM, no vocals, quiet background",
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Âm câm trong tiếng Anh: đừng đọc knife là cờ nai phờ nữa nha! Chữ k ở đây là một ninja: có mặt trên giấy, nhưng không phát ra tiếng.",
+   "kw": "ÂM CÂM TRONG TIẾNG ANH",
+   "bad": "K-NIFE",
+   "bad_at": "đừng đọc knife",
+   "ninja_at": "là một ninja",
+   "shh_at": "không phát ra tiếng"
+  },
+  {
+   "t": "fossil",
+   "vo": "Vì sao vậy? Ngày xưa, người Anh có đọc âm k thật. Về sau âm k câm đi, nhưng chữ viết vẫn giữ nguyên, như một hóa thạch.",
+   "old_at": "Ngày xưa",
+   "mute_at": "Về sau âm k câm đi",
+   "fossil_at": "như một hóa thạch",
+   "src": "Video mẹ “Lịch sử tiếng Anh” · Cambridge Dictionary"
+  },
+  {
+   "t": "kn",
+   "vo": "Quy tắc một: kn đứng đầu từ thì bỏ k. Knife, knee, knock, know. Chỉ đọc âm n.",
+   "rule": "KN đầu từ → bỏ K",
+   "rule_at": "Quy tắc một",
+   "rows": [
+    {
+     "w": "knife",
+     "ipa": "/naɪf/",
+     "at": "Knife"
+    },
+    {
+     "w": "knee",
+     "ipa": "/niː/",
+     "at": "knee"
+    },
+    {
+     "w": "knock",
+     "ipa": "/nɒk/",
+     "at": "knock"
+    },
+    {
+     "w": "know",
+     "ipa": "/nəʊ/",
+     "at": "know"
+    }
+   ],
+   "src": "Cambridge Dictionary"
+  },
+  {
+   "t": "wr",
+   "vo": "Quy tắc hai: wr đứng đầu từ thì bỏ w. Write, wrong, wrist. Chỉ đọc âm r. Vậy write và right đọc giống hệt nhau.",
+   "rule": "WR đầu từ → bỏ W",
+   "rule_at": "Quy tắc hai",
+   "rows": [
+    {
+     "w": "write",
+     "ipa": "/raɪt/",
+     "at": "Write"
+    },
+    {
+     "w": "wrong",
+     "ipa": "/rɒŋ/",
+     "at": "wrong"
+    },
+    {
+     "w": "wrist",
+     "ipa": "/rɪst/",
+     "at": "wrist"
+    }
+   ],
+   "src": "Cambridge Dictionary",
+   "same_at": "đọc giống hệt nhau"
+  },
+  {
+   "t": "practice",
+   "vo": "Giờ luyện thử câu này nha: I know the knight hurt his knee. Ba chữ k, và cả ba đều câm. Đọc chậm: I know, the knight, hurt his knee.",
+   "sent": "I know the knight hurt his knee.",
+   "sent_at": "I know the knight hurt",
+   "ks_at": "Ba chữ k",
+   "slow_at": "Đọc chậm",
+   "src": "Cambridge Dictionary"
+  },
+  {
+   "t": "trap",
+   "vo": "Cẩn thận bẫy: know đọc là nâu, nhưng knowledge lại đọc là no lịch. K vẫn câm, mà nguyên âm cũng đổi luôn.",
+   "tag": "BẪY",
+   "a": {
+    "w": "know",
+    "ipa": "/nəʊ/",
+    "at": "know đọc là"
+   },
+   "b": {
+    "w": "knowledge",
+    "ipa": "/ˈnɒl.ɪdʒ/",
+    "at": "knowledge lại đọc"
+   },
+   "vow_at": "K vẫn câm",
+   "src": "Cambridge Dictionary"
+  },
+  {
+   "t": "quiz",
+   "vo": "Đố bạn: knuckle, khớp ngón tay, đọc thế nào? Có âm k hay không có âm k? Bình luận đáp án nha!",
+   "w": "knuckle",
+   "m": "khớp ngón tay",
+   "q_at": "Đố bạn",
+   "opts": [
+    "/kəˈnʌk.əl/",
+    "/ˈnʌk.əl/"
+   ],
+   "opts_at": "Có âm k",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Video đầy đủ, Lịch sử tiếng Anh, vì sao tiếng Anh là ngôn ngữ quốc tế, đã có trên kênh. Học Tiếng Anh Không Khó, Chỉ Cần Nhớ: Kn Bỏ K, Wr Bỏ W!",
+   "title": "Lịch sử tiếng Anh: vì sao tiếng Anh là ngôn ngữ quốc tế?",
+   "title_at": "Lịch sử tiếng Anh",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nhớ: Kn Bỏ K, Wr Bỏ W!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ]
+}
