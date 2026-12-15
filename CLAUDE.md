@@ -12,7 +12,12 @@ Quy tắc của anh Tuấn, chốt ngày 26/11/2026.
 
 Cả hai lịch đều chạy ngay trong phiên này.
 
-- **21h tối Chủ nhật đến thứ 5:** làm 1 reel quảng bá cho video dài của thứ 7 gần nhất trước ngày đăng. Reel đăng vào ngày hôm sau, tức thứ 2 đến thứ 6.
+- **21h tối Chủ nhật đến thứ 5 (từ 16/12/2026):** làm **2 reel** cho ngày đăng hôm sau, tức thứ 2 đến thứ 6:
+  1. Reel quảng bá (`variant: promo`) cho video dài của thứ 7 gần nhất trước ngày đăng. Lấy một phần của video mẹ chưa từng làm reel, và kết bằng lời dẫn về video mẹ trên kênh.
+  2. Reel hot (`variant: hot`): chủ đề lấy từ cụm đang có view cao trong `data/performance.json` (hiện là trọng âm, phát âm với từ quen thuộc). Hook 3 giây đầu là từ quen thuộc cộng lỗi cụ thể ("Đừng … nữa!"), không mở bằng câu hỏi.
+  - Hai reel phải khác chủ đề, khác bộ hình và khác nhau về hook. Trước khi chọn chủ đề phải đối chiếu `data/reels_covered.json` và `data/catalog.json` để không trùng.
+  - Gửi cả hai reel vào phiên này, mỗi reel đủ video, thumbnail, phụ đề và `seo_3_nen_tang.txt`.
+  - Nếu `data/catalog.json` đã có reel cùng `variant` cho ngày đăng đó thì không làm thêm, chỉ báo lại.
 - **Sáng thứ 6 (khoảng 7h45):** đề xuất 3 chủ đề video dài (từ khóa lấy từ gợi ý tìm kiếm thật, tiêu đề, dàn ý, phần thưởng) và **gửi email** qua Gmail tới tahoanganhtuan1996@gmail.com, tiêu đề "[Duyệt chủ đề video dài] Thứ 7 ngày DD/MM/YYYY". Ghi đề xuất và threadId vào `data/proposals/<ngày thứ 7>.json`.
 - **Anh Tuấn chốt chủ đề** bằng cách **trả lời email** đó (ví dụ "chốt 2" hoặc "chủ đề 1, sửa …"), hoặc nhắn trong phiên này, trước 21h tối thứ 6 cùng ngày.
 - **21h tối thứ 6:** làm video dài để đăng thứ 7 hôm sau. Thứ tự chọn chủ đề:
@@ -30,7 +35,7 @@ Cả hai lịch đều chạy ngay trong phiên này.
 - `data/videostyle.json`, `data/reelstyle.json` (gồm mục diversity), `data/introrule.json`, `data/performance.json`: phong cách, intro và bài học từ kết quả thật.
 - `assets/intro-13s.mp4`, `assets/logo.png`.
 - Bộ công cụ dựng video nằm trong `tools/`, xem `tools/README.md`.
-- **Sau mỗi video:** nối thêm một mục vào `data/catalog.json` và vào file covered tương ứng, đổi mục trong `data/plan.json` (nếu có) sang `done`, rồi commit và push lên nhánh `claude/determined-gauss-dry0g1`. Không commit file video.
+- **Sau mỗi video:** nối thêm một mục vào `data/catalog.json` (với reel thì ghi thêm `variant`, `hook`, `thumbnail`) và vào file covered tương ứng, đổi mục trong `data/plan.json` (nếu có) sang `done`, rồi commit và push lên nhánh `claude/determined-gauss-dry0g1`. Không commit file video.
 
 ## SEO bắt buộc cho mỗi video
 
