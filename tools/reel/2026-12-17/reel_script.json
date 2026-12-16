@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-17",
+ "title": "Từ mượn trong tiếng Anh: shampoo, pajamas, ketchup",
+ "music_prompt": "Bright bouncy warehouse delivery music, marimba, ukulele strums, hand claps, light whistle, playful and busy, 110 BPM, no vocals, quiet background",
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Từ mượn trong tiếng Anh: shampoo, pajamas, ketchup. Bạn có đang đọc shampoo là sám pu, nhấn âm đầu không? Sai trọng âm rồi đó!",
+   "kw": "TỪ MƯỢN TRONG TIẾNG ANH",
+   "boxes_at": "shampoo, pajamas",
+   "bad": "SHAM-poo",
+   "bad_at": "Bạn có đang đọc",
+   "wrong_at": "Sai trọng âm"
+  },
+  {
+   "t": "intro",
+   "vo": "Từ mượn giống như những kiện hàng tiếng Anh nhập về từ ngôn ngữ khác. Mỗi kiện mang theo cách đọc riêng, nên phải tra trọng âm từng từ.",
+   "truck_at": "nhập về",
+   "tag_at": "cách đọc riêng",
+   "src": "Video mẹ “Lịch sử tiếng Anh” · Wiktionary"
+  },
+  {
+   "t": "word",
+   "vo": "Kiện thứ nhất: shampoo, nhập từ tiếng Hindi, nghĩa gốc là ấn, xoa bóp. Trọng âm rơi vào âm sau: sham poo.",
+   "n": 1, "w": "shampoo", "syl": ["sham", "poo"], "hi": 1, "ipa": "/ʃæmˈpuː/",
+   "from": "TIẾNG HINDI", "mean": "ấn, xoa bóp", "flag": "🇮🇳",
+   "box_at": "Kiện thứ nhất", "from_at": "tiếng Hindi", "stress_at": "Trọng âm rơi",
+   "src": "Cambridge Dictionary · Wiktionary “shampoo”"
+  },
+  {
+   "t": "word",
+   "vo": "Kiện thứ hai: pajamas, từ tiếng Ba Tư qua Hindi và Urdu, nghĩa là đồ mặc cho chân. Đọc nhấn âm giữa: pa ja mas. Người Anh viết pyjamas, chữ y.",
+   "n": 2, "w": "pajamas", "syl": ["pa", "ja", "mas"], "hi": 1, "ipa": "/pəˈdʒɑː.məz/",
+   "from": "BA TƯ → HINDI/URDU", "mean": "đồ mặc cho chân", "flag": "🇮🇷",
+   "box_at": "Kiện thứ hai", "from_at": "tiếng Ba Tư", "stress_at": "Đọc nhấn âm giữa",
+   "uk": "🇬🇧 UK: pyjamas", "uk_at": "Người Anh viết",
+   "src": "Cambridge Dictionary · Wiktionary “pajamas”"
+  },
+  {
+   "t": "trap",
+   "vo": "Cẩn thận bẫy: pajamas luôn ở số nhiều. My pajamas are blue, không phải is. Muốn đếm thì nói a pair of pajamas.",
+   "bad": "My pajamas is blue", "good": "My pajamas are blue",
+   "bad_at": "không phải is", "good_at": "My pajamas are",
+   "pair": "a pair of pajamas", "pair_at": "Muốn đếm",
+   "src": "Cambridge Dictionary: “a pair of pyjamas” [plural]"
+  },
+  {
+   "t": "word",
+   "vo": "Kiện thứ ba: ketchup thì ngược lại, nhấn âm đầu: ket chup. Nhiều khả năng nó bắt nguồn từ một loại nước mắm ở miền nam Trung Quốc, đi qua tiếng Mã Lai.",
+   "n": 3, "w": "ketchup", "syl": ["ket", "chup"], "hi": 0, "ipa": "/ˈketʃ.ʌp/",
+   "from": "PHÚC KIẾN? → MÃ LAI", "mean": "nước mắm", "flag": "🇲🇾",
+   "box_at": "Kiện thứ ba", "stress_at": "nhấn âm đầu", "from_at": "Nhiều khả năng",
+   "src": "Cambridge Dictionary · Wiktionary “ketchup” (nguồn gốc chưa chắc chắn)"
+  },
+  {
+   "t": "practice",
+   "vo": "Giờ luyện câu này nha: I got ketchup on my pajamas, so I need shampoo! Nhớ nhấn: ket chup, pa ja mas, sham poo.",
+   "sent": "I got ketchup on my pajamas, so I need shampoo!",
+   "sent_at": "I got ketchup",
+   "hint_at": "Nhớ nhấn",
+   "src": "Cambridge Dictionary"
+  },
+  {
+   "t": "quiz",
+   "vo": "Đố bạn: karaoke, từ mượn tiếng Nhật, nghĩa là dàn nhạc trống. Trong tiếng Anh, karaoke nhấn âm nào? Bình luận đáp án nha!",
+   "w": "karaoke", "m": "tiếng Nhật · dàn nhạc trống 🎤",
+   "q_at": "Đố bạn",
+   "opts": ["KA-ra-o-ke", "ka-ri-O-ki"],
+   "opts_at": "nghĩa là dàn nhạc",
+   "cmt_at": "Bình luận",
+   "src": "Wiktionary “karaoke”"
+  },
+  {
+   "t": "cta",
+   "vo": "Video đầy đủ, Lịch sử tiếng Anh, vì sao tiếng Anh là ngôn ngữ quốc tế, đã có trên kênh. Học Tiếng Anh Không Khó, Chỉ Cần Nhớ: Sham Poo, Két Chup!",
+   "title": "Lịch sử tiếng Anh: vì sao tiếng Anh là ngôn ngữ quốc tế?",
+   "title_at": "Lịch sử tiếng Anh",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nhớ: sham-POO, KET-chup!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ]
+}
