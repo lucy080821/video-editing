@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-17-b",
+ "title": "Phân biệt affect và effect",
+ "music_prompt": "Playful ragtime piano with woodblock and pizzicato, bouncy and curious, domino rally feel, 116 BPM, no vocals, quiet background suitable under narration",
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Phân biệt affect và effect: bạn có đang viết This will effect my grade không? Đừng dùng effect như vậy nữa nha! Thường phải là affect đó!",
+   "kw": "PHÂN BIỆT AFFECT VÀ EFFECT",
+   "tiles_at": "affect và effect",
+   "sent": "This will effect my grade.",
+   "sent_at": "bạn có đang viết",
+   "wrong_at": "Đừng dùng effect"
+  },
+  {
+   "t": "affect",
+   "vo": "Thứ nhất: affect, chữ A là Action, là động từ, nghĩa là tác động, ảnh hưởng. Ví dụ: Stress can affect your sleep!",
+   "head_at": "Thứ nhất",
+   "def_at": "là động từ",
+   "ex": "Stress can affect your sleep.",
+   "ex_at": "Ví dụ",
+   "src": "Merriam-Webster · Dictionary.com “affect vs effect”"
+  },
+  {
+   "t": "effect",
+   "vo": "Thứ hai: effect, chữ E là End result, là danh từ, nghĩa là kết quả, hiệu quả. Ví dụ: Stress has a bad effect on sleep!",
+   "head_at": "Thứ hai",
+   "def_at": "là danh từ",
+   "ex": "Stress has a bad effect on sleep.",
+   "ex_at": "Ví dụ",
+   "src": "Merriam-Webster · Dictionary.com “affect vs effect”"
+  },
+  {
+   "t": "trick",
+   "vo": "Mẹo nhớ: Affects cause effects! Chữ A đẩy ngã chữ C, rồi chữ C làm đổ chữ E. Tác động gây ra kết quả!",
+   "a_at": "Affects cause effects",
+   "c_at": "chữ C",
+   "e_at": "chữ E",
+   "mean_at": "Tác động gây ra",
+   "src": "Mẹo ACE · LanguageTool “Affect vs Effect”"
+  },
+  {
+   "t": "note",
+   "vo": "Lưu ý nhỏ: hai từ đọc gần giống nhau, đều nhấn vào âm fect, nên nghe rất dễ nhầm. Thấy a, an, the đứng trước, thường là effect. Ngoại lệ hiếm: effect change, nghĩa là mang lại sự thay đổi.",
+   "ipa_at": "đều nhấn vào âm fect",
+   "art_at": "Thấy a, an, the",
+   "exc_at": "Ngoại lệ hiếm",
+   "src": "Merriam-Webster · Dictionary.com"
+  },
+  {
+   "t": "quiz",
+   "vo": "Đố bạn: Coffee can gạch gạch your sleep, điền affect hay effect? Bình luận đáp án nha!",
+   "sent": "Coffee can ____ your sleep.",
+   "q_at": "Đố bạn",
+   "opts": [
+    "affect",
+    "effect"
+   ],
+   "opts_at": "điền affect",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Video đầy đủ, Lịch sử tiếng Anh, vì sao tiếng Anh là ngôn ngữ quốc tế, đã có trên kênh Tiếng Anh Không Khó. Học Tiếng Anh Không Khó, Chỉ Cần Nhớ: Affects cause effects!",
+   "title": "Lịch sử tiếng Anh: vì sao tiếng Anh là ngôn ngữ quốc tế?",
+   "title_at": "Lịch sử tiếng Anh",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nhớ: Affects cause effects!",
+   "end_at": "Học Tiếng Anh Không Khó, Chỉ"
+  }
+ ]
+}

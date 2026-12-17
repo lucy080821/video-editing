@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>reel</title>
+<style>
+@font-face{font-family:'OS';src:url(../node_modules/@fontsource/oswald/files/oswald-vietnamese-700-normal.woff2);font-weight:700;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'OS';src:url(../node_modules/@fontsource/oswald/files/oswald-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:'OS';src:url(../node_modules/@fontsource/oswald/files/oswald-latin-ext-700-normal.woff2);font-weight:700;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'BV';src:url(../node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-800-normal.woff2);font-weight:800;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'BV';src:url(../node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:'BV';src:url(../node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-ext-800-normal.woff2);font-weight:800;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+
+
+
+
+:root{--bg:#fde8c0;--tile:#14a3a1;--co:#ff5a4f;--ink:#1f2340;--yl:#ffd23f}
+*{box-sizing:border-box}html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:'BV',sans-serif;font-weight:800;color:var(--ink)}
+.scene{position:absolute;inset:0;overflow:hidden;display:none}
+.cam{position:absolute;inset:0;transform-origin:50% 45%}
+.abs{position:absolute}
+.dm{background:radial-gradient(#f3cf8a 4px,transparent 5px) 0 0/60px 60px,var(--bg)}
+.table{position:absolute;left:0;right:0;top:1580px;bottom:0;background:repeating-linear-gradient(90deg,#b9803f 0 120px,#a8712f 120px 124px,#c28a47 124px 240px);border-top:14px solid #7a4d1e}
+.card{background:#fff;border:6px solid var(--ink);border-radius:22px;box-shadow:0 12px 0 var(--ink);color:var(--ink)}
+.wt{display:inline-block;border:6px solid var(--ink);border-radius:22px;box-shadow:0 12px 0 var(--ink);padding:6px 44px;font:700 150px/1.1 OS;color:#fff}
+.co{background:var(--co)}.tl{background:var(--tile)}
+.stamp{display:inline-block;border:8px solid var(--co);color:var(--co);font:700 70px OS;padding:2px 26px;border-radius:12px;transform:rotate(-7deg);background:rgba(255,255,255,.75)}
+.pill{display:inline-block;background:var(--ink);color:#fff;font:800 46px BV;padding:12px 34px;border-radius:40px}
+.mk{background:linear-gradient(var(--yl),var(--yl)) 0 88%/0% 55% no-repeat;padding:0 6px}
+.dom{position:absolute;width:190px;height:330px;background:#fff;border:8px solid var(--ink);border-radius:22px;box-shadow:0 12px 0 var(--ink);transform-origin:100% 100%;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 200px/1 OS}
+.dom i{display:block;width:100%;height:8px;background:var(--ink);position:absolute;top:50%}
+#logo{position:absolute;right:40px;top:150px;width:100px;height:100px;z-index:60;border-radius:50%;box-shadow:0 0 0 5px var(--co)}
+#src{position:absolute;left:60px;top:1290px;z-index:60;max-width:960px;font:800 24px 'BV';background:var(--ink);color:#fff;padding:8px 18px;border-radius:30px;border:2px solid var(--co)}
+#src b{color:var(--yl);margin-right:8px}
+#sub{position:absolute;left:60px;right:60px;bottom:400px;z-index:70;text-align:center}
+#sub span.box{display:inline-block;font:800 56px/1.22 'BV';color:#fff;background:rgba(31,35,64,.93);padding:12px 28px 16px;border-radius:14px;border-left:10px solid var(--tile)}
+#sub i{font-style:normal}#sub i.on{color:var(--yl)}
+</style></head>
+<body><div id="stage"><div id="layers"></div>
+<img id="logo" src="../logo.png"><div id="src" style="display:none"></div><div id="sub"></div></div>
+<script src="engine.js"></script>
+<script>
+
+function dm(o){o.cam.className='cam dm';add(o,'','','table');
+ o.ticks.push(lt=>{o.cam.style.transform=`scale(${1+.02*lt/o.dur})`})}
+function shake(o,t){o.ticks.push(lt=>{const q=lt-t;if(q>0&&q<.45)o.cam.style.transform+=` translateX(${Math.sin(q*90)*16*(1-q/.45)}px)`})}
+// falling domino: rotates about bottom-right corner after time t
+function fall(o,e,t,deg=78){o.ticks.push(lt=>{const p=clamp((lt-t)/.55);const q=p*p;e.style.transform=`rotate(${deg*q}deg)`})}
+function tile(txt,cls,w=520){return `<div class="wt ${cls}" style="font-size:${w>500?150:120}px">${esc(txt)}</div>`}
+function exCard(o,s,word,col,top){const k=s.ex.indexOf(word);const h=esc(s.ex.slice(0,k))+`<span class="mk" style="color:${col}">${esc(word)}</span>`+esc(s.ex.slice(k+word.length));
+ const e=add(o,h,`left:70px;right:70px;top:${top}px;text-align:center;font:700 84px/1.2 OS;padding:30px`,'card');o.A(e,'up',s.ex_at,.45);o.A(e.querySelector('.mk'),'mk',s.ex_at+.5,.5);return e}
+B.hook=o=>{const s=o.sc.scene;dm(o);
+ const k=add(o,esc(s.kw),'left:40px;right:40px;top:290px;text-align:center;font:700 104px/1.05 OS;text-shadow:0 6px 0 #ffd23f');o.A(k,'slam',0,.4);
+ const a=add(o,tile('affect','co'),'left:40px;top:640px');o.A(a,'left',s.tiles_at,.4);
+ const b=add(o,tile('effect','tl'),'left:540px;top:640px');o.A(b,'right',s.tiles_at+.35,.4);
+ const q=add(o,`<span style="color:#e0413a;font:700 80px OS">✗ ${esc(s.sent).replace('effect','<s style="text-decoration-thickness:8px">effect</s>')}</span>`,'left:50px;right:50px;top:930px;text-align:center;padding:26px','card');o.A(q,'pop',s.sent_at,.4);
+ const x=add(o,'<span class="stamp" style="font-size:62px">SAI! → affect</span>','left:0;right:0;top:1130px;text-align:center');o.A(x,'slam',s.wrong_at,.35);shake(o,s.wrong_at+.2)};
+function word(o,s,w,cls,col,a,ipa,pos,mean,tag){dm(o);o.src=s.src;
+ const p=add(o,`<span class="pill" style="background:${col}">${tag}</span>`,'left:0;right:0;top:290px;text-align:center');o.A(p,'down',s.head_at,.35);
+ const t=add(o,`<div class="wt ${cls}">${w}</div><div style="font:800 52px BV;margin-top:26px">${ipa}</div>`,'left:0;right:0;top:420px;text-align:center');o.A(t,'pop',s.head_at+.2,.45);
+ const d=add(o,`<div style="font:800 34px BV;color:${col};letter-spacing:.08em">${pos}</div><div style="font:700 70px OS">${mean}</div>`,'left:90px;right:90px;top:760px;text-align:center;padding:18px','card');o.A(d,'up',s.def_at,.4);
+ return t}
+B.affect=o=>{const s=o.sc.scene;const t=word(o,s,'affect','co','#ff5a4f','A','/əˈfekt/','ĐỘNG TỪ · VERB','tác động, ảnh hưởng','A = ACTION ⚡');
+ exCard(o,s,'affect','#e0413a',960);};
+B.effect=o=>{const s=o.sc.scene;const t=word(o,s,'effect','tl','#14a3a1','E','/ɪˈfekt/','DANH TỪ · NOUN','kết quả, hiệu quả','E = END RESULT 🏁');
+ exCard(o,s,'effect','#0e7f7d',960)};
+B.trick=o=>{const s=o.sc.scene;dm(o);o.src=s.src;
+ const h=add(o,'MẸO NHỚ: <span style="color:#14a3a1">A·C·E</span>','left:0;right:0;top:290px;text-align:center;font:700 100px OS');o.A(h,'slam',0,.4);
+ const L=[['A','Affects','co',s.a_at],['C','cause','',s.c_at],['E','effects','tl',s.e_at]];
+ const tiles=L.map((l,i)=>{const bg=l[2]==='co'?'#ff5a4f':l[2]==='tl'?'#14a3a1':'#ffd23f';
+  const e=add(o,`<div class="dom" style="position:relative;left:0;top:0;background:${bg};color:${i==1?'#1f2340':'#fff'}">${l[0]}<i style="opacity:.0"></i></div>`,`left:${110+i*300}px;top:560px`);
+  o.A(e,'pop',.35+i*.2,.35);const cap=add(o,l[1],`left:${70+i*300}px;width:270px;text-align:center;top:930px;font:700 58px OS`);o.A(cap,'up',.8+i*.2,.35);return e.firstChild||e});
+ // fall: tile k tips about its bottom-right corner onto the next
+ const ds=[...o.cam.querySelectorAll('.dom')];
+ fall(o,ds[0],s.a_at+.8,70);fall(o,ds[1],s.c_at+.1,70);
+ const m=add(o,'<span class="pill" style="background:#ff5a4f">TÁC ĐỘNG ➜ KẾT QUẢ</span>','left:0;right:0;top:1090px;text-align:center');o.A(m,'pop',s.mean_at,.4)};
+B.note=o=>{const s=o.sc.scene;dm(o);o.src=s.src;
+ const a=add(o,`<div style="font:800 32px BV;color:#14a3a1">ĐỌC GẦN GIỐNG NHAU</div><div style="font:700 80px OS">/ə<span class="mk">ˈfekt</span>/ ≈ /ɪ<span class="mk">ˈfekt</span>/</div>`,'left:70px;right:70px;top:290px;text-align:center;padding:22px','card');o.A(a,'left',s.ipa_at-.2,.45);a.querySelectorAll('.mk').forEach(m=>o.A(m,'mk',s.ipa_at+.2,.5));
+ const b=add(o,`<div style="font:800 32px BV;color:#14a3a1">MẸO NHÌN CÂU</div><div style="font:700 84px OS"><span style="color:#14a3a1">a · an · the</span> + effect ✓</div>`,'left:70px;right:70px;top:640px;text-align:center;padding:22px','card');o.A(b,'right',s.art_at,.45);
+ const c=add(o,`<div style="font:800 32px BV;color:#ff5a4f">NGOẠI LỆ HIẾM</div><div style="font:700 80px OS">effect change</div><div style="font:800 46px BV">= mang lại sự thay đổi</div>`,'left:70px;right:70px;top:990px;text-align:center;padding:22px','card');o.A(c,'up',s.exc_at,.45)};
+B.quiz=o=>{const s=o.sc.scene;dm(o);
+ const q=add(o,`<div style="font:800 34px BV;color:#ff5a4f;letter-spacing:.1em">ĐỐ BẠN · CHỌN TỪ ĐÚNG</div><div style="font:700 92px/1.15 OS;margin-top:10px">${esc(s.sent)}</div>`,'left:70px;right:70px;top:300px;text-align:center;padding:30px','card');o.A(q,'down',s.q_at,.45);
+ s.opts.forEach((w,k)=>{const e=add(o,`<div style="display:flex;align-items:center;gap:30px;background:#fff;border:6px solid var(--ink);border-radius:24px;padding:16px 34px;box-shadow:0 10px 0 var(--ink)"><span style="font:700 60px OS;color:#fff;background:${k?'#14a3a1':'#ff5a4f'};border-radius:14px;padding:0 24px">${'AB'[k]}</span><span style="font:700 96px OS">${esc(w)}</span></div>`,`left:90px;top:${720+k*190}px;width:900px`);o.A(e,k?'right':'left',s.opts_at+k*.5,.4)});
+ const cm=add(o,'<span class="pill" style="background:#ff5a4f;font-size:54px">💬 Bình luận đáp án!</span>','left:0;right:0;top:1130px;text-align:center');o.A(cm,'pop',s.cmt_at,.4)};
+B.cta=o=>{const s=o.sc.scene;dm(o);
+ const card=add(o,`<div style="font:800 38px BV;color:#ff5a4f">VIDEO ĐẦY ĐỦ</div><div style="margin:18px auto;width:130px;height:130px;border-radius:50%;background:#ff5a4f;display:flex;align-items:center;justify-content:center"><svg width="64" height="74"><path d="M8 4 L60 37 L8 70 Z" fill="#fff"/></svg></div><div style="font:700 64px/1.15 OS">${esc(s.title)}</div>`,'left:90px;top:300px;width:900px;padding:36px;text-align:center','card');o.A(card,'up',s.title_at-.2,.5);
+ const e1=add(o,esc(s.end1),'left:40px;right:40px;top:900px;text-align:center;font:700 92px/1.15 OS');o.A(e1,'slam',s.end_at,.4);
+ const e2=add(o,esc(s.end2),'left:40px;right:40px;top:1030px;text-align:center;font:700 92px/1.2 OS;color:#14a3a1');o.A(e2,'up',s.end_at+.7,.45)};
+</script>
+<script src="player.js"></script>
+</body></html>
