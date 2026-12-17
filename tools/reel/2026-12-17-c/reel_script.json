@@ -1,0 +1,485 @@
+{
+ "id": "2026-12-17-c",
+ "music_prompt": "Minimal investigative documentary music, pizzicato strings and soft piano, light ticking clock percussion, curious and slightly mysterious, 100 BPM, no vocals, quiet background suitable under narration",
+ "scenes": [
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Vì sao tiếng Anh là ngôn ngữ quốc tế? Bạn nghĩ là vì tiếng Anh dễ học? Sai rồi nha!",
+   "items": [
+    {
+     "k": "headline",
+     "text": "VÌ SAO TIẾNG ANH LÀ NGÔN NGỮ QUỐC TẾ?",
+     "x": 540,
+     "y": 330,
+     "w": 940,
+     "at": "Vì sao",
+     "size": 70,
+     "rot": -1
+    },
+    {
+     "k": "photo",
+     "src": "globe_earth",
+     "x": 540,
+     "y": 860,
+     "w": 560,
+     "at": "ngôn ngữ quốc tế",
+     "rot": 2,
+     "fix": "tape",
+     "cap": "Trái Đất · ảnh NASA"
+    },
+    {
+     "k": "note",
+     "text": "Vì tiếng Anh dễ học?",
+     "x": 540,
+     "y": 1250,
+     "at": "Bạn nghĩ",
+     "w": 720,
+     "rot": -2,
+     "size": 46
+    },
+    {
+     "k": "cross",
+     "x": 540,
+     "y": 1250,
+     "w": 560,
+     "h": 110,
+     "at": "Sai rồi"
+    },
+    {
+     "k": "stamp",
+     "text": "SAI RỒI!",
+     "x": 800,
+     "y": 1040,
+     "at": "Sai rồi",
+     "rot": -10,
+     "size": 84
+    }
+   ],
+   "src": "Ảnh: NASA \"The Blue Marble\" (AS17-148-22727), public domain"
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Chỉ khoảng ba trăm tám mươi triệu người sinh ra đã nói tiếng Anh. Nhưng tổng số người dùng lên tới khoảng một tỷ bốn trăm năm mươi bảy triệu.",
+   "items": [
+    {
+     "k": "bars",
+     "x": 540,
+     "y": 800,
+     "w": 720,
+     "h": 620,
+     "at": 0.2,
+     "bars": [
+      {
+       "label": "Bản ngữ",
+       "text": "380 triệu",
+       "value": 380,
+       "at": "ba trăm tám mươi"
+      },
+      {
+       "label": "Tổng người dùng",
+       "text": "1,457 tỷ",
+       "value": 1457,
+       "at": "một tỷ bốn trăm"
+      }
+     ]
+    },
+    {
+     "k": "stamp",
+     "text": "NĂM 2021",
+     "x": 270,
+     "y": 330,
+     "at": "Chỉ khoảng",
+     "rot": 8,
+     "size": 64
+    }
+   ],
+   "src": "Nguồn: Ethnologue (2021), dẫn qua Wikipedia \"English language\"",
+   "tr": "swing"
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Nghĩa là cứ bốn người dùng tiếng Anh, chỉ có khoảng một người là người bản ngữ.",
+   "items": [
+    {
+     "k": "headline",
+     "text": "CỨ 4 NGƯỜI DÙNG TIẾNG ANH",
+     "x": 540,
+     "y": 300,
+     "w": 900,
+     "at": "cứ bốn người",
+     "size": 64,
+     "rot": 1
+    },
+    {
+     "k": "stat",
+     "text": "≈ 1 / 4",
+     "sub": "là người bản ngữ",
+     "x": 540,
+     "y": 780,
+     "at": "chỉ có khoảng một"
+    },
+    {
+     "k": "label",
+     "text": "còn lại: người học và dùng như ngôn ngữ thứ hai",
+     "x": 540,
+     "y": 1130,
+     "at": "người bản ngữ",
+     "rot": -1,
+     "size": 38,
+     "kind": "red"
+    }
+   ],
+   "src": "Tính từ số liệu Ethnologue (2021): 380 triệu / 1,457 tỷ ≈ 26%",
+   "tr": "drop"
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Tiếng Anh còn là ngôn ngữ chính thức của năm mươi bảy quốc gia, và của Liên Hợp Quốc.",
+   "items": [
+    {
+     "k": "stat",
+     "text": "57",
+     "sub": "quốc gia dùng tiếng Anh làm ngôn ngữ chính thức",
+     "x": 540,
+     "y": 520,
+     "at": "năm mươi bảy"
+    },
+    {
+     "k": "word",
+     "en": "Liên Hợp Quốc",
+     "x": 540,
+     "y": 1000,
+     "at": "Liên Hợp Quốc",
+     "size": 78,
+     "rot": -2,
+     "vi": "ngôn ngữ chính thức"
+    },
+    {
+     "k": "stamp",
+     "text": "ĐÃ KIỂM CHỨNG",
+     "x": 540,
+     "y": 1230,
+     "at": "ngôn ngữ chính thức",
+     "rot": -5,
+     "size": 56
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"English language\" (57 quốc gia có chủ quyền)",
+   "tr": "slide"
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Nhưng hòn đảo nhỏ ở rìa châu Âu ấy đã làm được nhờ một hồ sơ dài một nghìn năm trăm năm: xâm lăng, dịch bệnh, máy in, đế quốc và Internet.",
+   "items": [
+    {
+     "k": "headline",
+     "text": "HỒ SƠ 1.500 NĂM",
+     "x": 540,
+     "y": 260,
+     "w": 760,
+     "at": "hồ sơ dài",
+     "size": 76,
+     "rot": -1
+    },
+    {
+     "k": "photo",
+     "src": "beowulf",
+     "x": 300,
+     "y": 720,
+     "w": 440,
+     "at": "hòn đảo nhỏ",
+     "rot": -3,
+     "fix": "tape",
+     "cap": "Beowulf · chữ Anh cổ"
+    },
+    {
+     "k": "label",
+     "text": "xâm lăng",
+     "x": 770,
+     "y": 560,
+     "at": "xâm lăng",
+     "rot": 2,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "dịch bệnh",
+     "x": 770,
+     "y": 660,
+     "at": "dịch bệnh",
+     "rot": -2,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "máy in",
+     "x": 770,
+     "y": 760,
+     "at": "máy in",
+     "rot": 2,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "đế quốc",
+     "x": 770,
+     "y": 860,
+     "at": "đế quốc",
+     "rot": -2,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "photo",
+     "src": "arpanet",
+     "x": 330,
+     "y": 1140,
+     "w": 420,
+     "at": "Internet",
+     "rot": 3,
+     "fix": "tape",
+     "cap": "ARPANET · 1977"
+    },
+    {
+     "k": "string",
+     "a": [
+      300,
+      720
+     ],
+     "b": [
+      330,
+      1140
+     ],
+     "at": "Internet"
+    }
+   ],
+   "src": "Ảnh: Beowulf (Cotton MS Vitellius A XV), bản đồ ARPANET 1977, public domain · Wikimedia Commons",
+   "tr": "swing"
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Nhà ngôn ngữ học David Crystal giải thích: một ngôn ngữ thành quốc tế chủ yếu nhờ quyền lực của người nói nó, không phải vì dễ.",
+   "items": [
+    {
+     "k": "label",
+     "text": "David Crystal · nhà ngôn ngữ học",
+     "x": 540,
+     "y": 260,
+     "at": "David Crystal",
+     "rot": -1,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "headline",
+     "text": "QUYỀN LỰC",
+     "x": 540,
+     "y": 620,
+     "w": 820,
+     "at": "quyền lực",
+     "size": 120,
+     "rot": 1
+    },
+    {
+     "k": "word",
+     "en": "độ dễ",
+     "x": 540,
+     "y": 1000,
+     "at": "không phải vì dễ",
+     "size": 110,
+     "rot": -2,
+     "vi": "không phải lý do chính"
+    },
+    {
+     "k": "cross",
+     "x": 540,
+     "y": 1000,
+     "w": 420,
+     "h": 140,
+     "at": "không phải vì dễ"
+    }
+   ],
+   "src": "Diễn giải ý của D. Crystal, \"English as a Global Language\" (2003)",
+   "tr": "drop"
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Đố bạn: shirt hay skirt là từ gốc Bắc Âu của người Viking? Ba, hai, một. Bình luận đáp án nha!",
+   "items": [
+    {
+     "k": "headline",
+     "text": "ĐỐ BẠN",
+     "x": 540,
+     "y": 260,
+     "w": 620,
+     "at": "Đố bạn",
+     "size": 84,
+     "rot": -1
+    },
+    {
+     "k": "word",
+     "en": "shirt",
+     "x": 290,
+     "y": 620,
+     "at": "shirt",
+     "size": 104,
+     "rot": -2,
+     "vi": "A"
+    },
+    {
+     "k": "word",
+     "en": "skirt",
+     "x": 790,
+     "y": 620,
+     "at": "skirt",
+     "size": 104,
+     "rot": 2,
+     "vi": "B"
+    },
+    {
+     "k": "label",
+     "text": "gốc Bắc Âu của người Viking?",
+     "x": 540,
+     "y": 900,
+     "at": "gốc Bắc Âu",
+     "rot": -1,
+     "size": 46,
+     "kind": "red"
+    },
+    {
+     "k": "stamp",
+     "text": "3",
+     "x": 290,
+     "y": 1080,
+     "at": "Ba,",
+     "rot": -6,
+     "size": 140
+    },
+    {
+     "k": "stamp",
+     "text": "2",
+     "x": 540,
+     "y": 1080,
+     "at": "hai,",
+     "rot": 5,
+     "size": 140
+    },
+    {
+     "k": "stamp",
+     "text": "1",
+     "x": 790,
+     "y": 1080,
+     "at": "một.",
+     "rot": -4,
+     "size": 140
+    },
+    {
+     "k": "label",
+     "text": "💬 Bình luận đáp án!",
+     "x": 540,
+     "y": 1250,
+     "at": "Bình luận",
+     "rot": 1,
+     "size": 48,
+     "kind": "red"
+    }
+   ],
+   "tr": "slide"
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Câu chuyện đầy đủ, Lịch sử tiếng Anh, đã có trên kênh Tiếng Anh Không Khó.",
+   "items": [
+    {
+     "k": "headline",
+     "text": "LỊCH SỬ TIẾNG ANH",
+     "x": 540,
+     "y": 330,
+     "w": 900,
+     "at": "Lịch sử tiếng Anh",
+     "size": 96,
+     "rot": -1
+    },
+    {
+     "k": "photo",
+     "src": "beowulf",
+     "x": 540,
+     "y": 830,
+     "w": 620,
+     "at": "đã có",
+     "rot": 1,
+     "fix": "tape",
+     "cap": "Video đầy đủ · gần 12 phút"
+    },
+    {
+     "k": "label",
+     "text": "▶ trên kênh Tiếng Anh Không Khó",
+     "x": 540,
+     "y": 1230,
+     "at": "Tiếng Anh Không Khó",
+     "rot": -1,
+     "size": 46,
+     "kind": "red"
+    }
+   ],
+   "tr": "swing"
+  },
+  {
+   "t": "end",
+   "bg": "news",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Nhớ: Quyền Lực, Không Phải Độ Dễ.",
+   "pause_before": 0.8,
+   "lines": [
+    {
+     "text": "Học Tiếng Anh",
+     "y": 330,
+     "size": 96,
+     "at": 0.2
+    },
+    {
+     "text": "Không Khó,",
+     "y": 460,
+     "size": 96,
+     "at": 0.5
+    },
+    {
+     "text": "Chỉ Cần Nhớ:",
+     "y": 650,
+     "size": 110,
+     "at": 1.3,
+     "hl": 1
+    },
+    {
+     "text": "Quyền Lực,",
+     "y": 860,
+     "size": 100,
+     "at": 2.2
+    },
+    {
+     "text": "Không Phải Độ Dễ",
+     "y": 1000,
+     "size": 92,
+     "at": 3.2,
+     "hl": 1
+    }
+   ],
+   "stamp": {
+    "text": "HỒ SƠ ĐÃ ĐÓNG",
+    "x": 640,
+    "y": 1200,
+    "at": 4.4
+   }
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "beowulf": {
+  "title": "File:Beowulf Cotton MS Vitellius A XV f. 132r.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg/1280px-Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg",
+  "license": "Public domain",
+  "artist": "anonymous Anglo-Saxon poet",
+  "mime": "image/jpeg",
+  "w": 4098
+ },
+ "globe_earth": {
+  "title": "File:The Blue Marble, AS17-148-22727.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg/1280px-The_Blue_Marble%2C_AS17-148-22727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg",
+  "license": "Public domain",
+  "artist": "Harrison Schmitt / Apollo 17",
+  "mime": "image/jpeg",
+  "w": 6750
+ },
+ "arpanet": {
+  "title": "File:Arpanet logical map, march 1977.png",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Arpanet_logical_map%2C_march_1977.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Arpanet_logical_map,_march_1977.png",
+  "license": "Public domain",
+  "artist": "ARPANET",
+  "mime": "image/png",
+  "w": 1000
+ }
+}
