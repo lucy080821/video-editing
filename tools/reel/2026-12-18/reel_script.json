@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-18",
+ "title": "Break the ice là gì? Thành ngữ phá băng khi mới gặp",
+ "music_prompt": "Light playful winter background music, pizzicato strings, glockenspiel, soft sleigh bells, gentle bouncy rhythm, 104 BPM, no vocals, quiet background",
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Break the ice là gì? Nhiều bạn dịch là đập vỡ băng. Sai rồi! Đây là thành ngữ, nghĩa là phá vỡ sự ngại ngùng khi mới gặp nhau.",
+   "kw": "BREAK THE ICE LÀ GÌ?",
+   "bad": "đập vỡ băng 🧊🔨",
+   "bad_at": "Nhiều bạn dịch",
+   "wrong_at": "Sai rồi",
+   "mean": "phá vỡ sự ngại ngùng khi mới gặp",
+   "mean_at": "nghĩa là phá vỡ"
+  },
+  {
+   "t": "story",
+   "vo": "Tưởng tượng hai người lạ ngồi cạnh nhau, không ai nói gì, không khí lạnh như băng. Một người lên tiếng: Nice weather, isn't it? Thế là băng vỡ!",
+   "two_at": "hai người lạ",
+   "cold_at": "lạnh như băng",
+   "q": "Nice weather, isn't it?",
+   "q_at": "Nice weather",
+   "crack_at": "Thế là băng vỡ"
+  },
+  {
+   "t": "def",
+   "vo": "Từ điển Cambridge định nghĩa: làm hoặc nói điều gì đó để những người chưa quen nhau thấy thoải mái hơn. Ví dụ: Someone suggested that we play a party game to break the ice.",
+   "def": "làm/nói điều gì đó để người chưa quen nhau thấy thoải mái hơn",
+   "def_at": "Từ điển Cambridge",
+   "ex": "Someone suggested that we play a party game to break the ice.",
+   "ex_at": "Someone suggested",
+   "src": "Cambridge Dictionary “break the ice”"
+  },
+  {
+   "t": "forms",
+   "vo": "Chia động từ nhé: break, broke, broken. Chuyện hôm qua thì nói: I broke the ice with a joke. Còn trò chơi hay câu đùa giúp phá băng thì gọi là icebreaker.",
+   "forms_at": "Chia động từ",
+   "past": "I broke the ice with a joke.",
+   "past_at": "I broke the ice",
+   "noun": "icebreaker",
+   "ipa": "/ˈaɪsˌbreɪ.kər/",
+   "noun_at": "gọi là icebreaker",
+   "src": "Cambridge Dictionary “icebreaker”"
+  },
+  {
+   "t": "trap",
+   "vo": "Cẩn thận bẫy: break the ice dùng khi mọi người chưa quen, còn ngại. Với bạn thân lâu năm thì chẳng có băng nào để phá cả!",
+   "ok": "Ngày đầu đi học, gặp đồng nghiệp mới",
+   "ok_at": "chưa quen",
+   "no": "Bạn thân lâu năm",
+   "no_at": "Với bạn thân",
+   "src": "Cambridge Dictionary “break the ice”"
+  },
+  {
+   "t": "bard",
+   "vo": "Thành ngữ này đã có trong vở kịch The Taming of the Shrew của Shakespeare, hồi một, cảnh hai: And if you break the ice.",
+   "play": "The Taming of the Shrew",
+   "play_at": "The Taming",
+   "act_at": "hồi một",
+   "line": "“And if you break the ice…”",
+   "line_at": "And if you",
+   "src": "Shakespeare, The Taming of the Shrew, Hồi 1 Cảnh 2 (trích qua Wiktionary)"
+  },
+  {
+   "t": "practice",
+   "vo": "Giờ luyện nói câu này nha: I tried to break the ice by talking about the weather.",
+   "sent": "I tried to break the ice by talking about the weather.",
+   "sent_at": "I tried",
+   "src": "Phỏng theo ví dụ Cambridge Dictionary"
+  },
+  {
+   "t": "quiz",
+   "vo": "Đố bạn: Last night, I chỗ trống the ice with a funny story. Điền breaked hay broke? Bình luận đáp án nha!",
+   "sent": "Last night, I ____ the ice with a funny story.",
+   "q_at": "Đố bạn",
+   "opts": ["breaked", "broke"],
+   "opts_at": "Điền breaked",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Video đầy đủ, Lịch sử tiếng Anh, vì sao tiếng Anh là ngôn ngữ quốc tế, đã có trên kênh. Học Tiếng Anh Không Khó, Chỉ Cần Mới Gặp Thì Break The Ice!",
+   "title": "Lịch sử tiếng Anh: vì sao tiếng Anh là ngôn ngữ quốc tế?",
+   "title_at": "Lịch sử tiếng Anh",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Mới Gặp Thì Break The Ice!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ]
+}
