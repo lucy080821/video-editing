@@ -47,6 +47,44 @@
    "reportedAt": "2026-10-31T09:45:00+07:00",
    "topic": "Series Người Việt Hay Sai #1 (đuôi s/es), #2 (i ngắn/i dài), #3 (câu hỏi đuôi)",
    "verdict": "flop"
+  },
+  {
+   "docId": "2026-12-10..2026-12-16",
+   "kind": "reel",
+   "reportedAt": "2026-12-17T10:49:00+07:00",
+   "topic": "Reel vệ tinh 10–16/12 (số xem chụp từ YouTube Studio và TikTok Studio sáng 17/12; Facebook chưa có)",
+   "verdict": "trung bình, chưa có reel nổ",
+   "views": {
+    "2026-12-11 ness/ment/ful/less": {
+     "youtubeShorts": 867,
+     "tiktok": 322
+    },
+    "2026-12-14 các loại thịt": {
+     "youtubeShorts": 356,
+     "tiktok": 328
+    },
+    "2026-12-15 buy và purchase": {
+     "youtubeShorts": 879,
+     "tiktok": 634
+    },
+    "2026-12-16 nguồn gốc they/sky/egg/skirt": {
+     "youtubeShorts": 571,
+     "tiktok": 311
+    },
+    "2026-12-16 đừng nhấn vần cuối communicate": {
+     "youtubeShorts": 911,
+     "tiktok": 337
+    },
+    "2026-12-10 đọc sai 1 chữ (nhà Tí sơn màu xanh)": {
+     "youtubeShorts": 697
+    }
+   },
+   "lessons": [
+    "Tốt nhất: buy và purchase (TikTok 634 view, 70 like; YouTube 879) và communicate (YouTube 911). Cả hai là câu hỏi/lỗi người học hay gõ tìm.",
+    "Yếu nhất: các loại thịt (YouTube 356). Chủ đề tò mò nhưng không phải cụm người học tìm.",
+    "Cả 6 reel nằm trong khoảng 300–900 view, bình luận gần như bằng 0: chưa có reel nào bứt phá và chưa kéo được tương tác.",
+    "Số xem chụp lúc reel mới đăng 1–7 ngày, còn tăng; cần chụp lại sau 7 ngày để so công bằng."
+   ]
   }
  ],
  "note": "Kết quả thực tế anh Tuấn báo lại sau khi đăng. Mỗi lần chạy phải đọc để rút kinh nghiệm: tránh lặp kiểu chủ đề/hook/từ khóa đã flop, ưu tiên kiểu đã chạy tốt."
