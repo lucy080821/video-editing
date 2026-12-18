@@ -1,0 +1,46 @@
+{
+ "saturday": "2026-12-19",
+ "sentAt": null,
+ "threadId": null,
+ "approved": 2,
+ "also": {
+  "n": 1,
+  "madeOn": "2026-12-23"
+ },
+ "note": "Hướng tài liệu, không phần thưởng. Anh Tuấn chốt trong phiên 18/12: chủ đề 2 cho 19/12, chủ đề 1 làm tối thứ 4 23/12. Chưa gửi email.",
+ "topics": [
+  {
+   "n": 1,
+   "topic": "Nguồn gốc Giáng sinh qua từ vựng tiếng Anh",
+   "primaryKeyword": "nguồn gốc giáng sinh",
+   "suggest": [
+    "nguồn gốc giáng sinh",
+    "nguồn gốc lễ giáng sinh",
+    "xmas là gì",
+    "ông già noel tiếng anh là gì",
+    "từ vựng giáng sinh tiếng anh"
+   ]
+  },
+  {
+   "n": 2,
+   "topic": "Tên các ngày trong tuần và các tháng trong tiếng Anh",
+   "primaryKeyword": "các ngày trong tuần tiếng anh",
+   "suggest": [
+    "học các ngày trong tuần bằng tiếng anh",
+    "cách phát âm các ngày trong tuần",
+    "các tháng trong tiếng anh",
+    "nguồn gốc tên các tháng trong tiếng anh"
+   ]
+  },
+  {
+   "n": 3,
+   "topic": "Tiếng Anh có bao nhiêu từ vựng",
+   "primaryKeyword": "tiếng anh có bao nhiêu từ vựng",
+   "suggest": [
+    "tiếng anh có bao nhiêu từ vựng thông dụng",
+    "cần bao nhiêu từ vựng để giao tiếp",
+    "3000 từ tiếng anh thông dụng oxford"
+   ]
+  }
+ ]
+}

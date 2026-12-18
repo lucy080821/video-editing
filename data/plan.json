@@ -249,6 +249,47 @@
    "noReward": true,
    "note": "Ngoại lệ: KHÔNG có phần thưởng, chỉ riêng video này. Làm đúng brief.",
    "doneAt": "2026-12-09"
+  },
+  {
+   "kind": "video",
+   "status": "approved",
+   "approvedAt": "2026-12-18",
+   "approvedVia": "anh Tuấn chốt trong phiên chat",
+   "style": "documentary",
+   "noReward": true,
+   "date": "2026-12-19",
+   "category": "Lịch sử tiếng Anh",
+   "topic": "Các ngày trong tuần và các tháng trong tiếng Anh: nguồn gốc tên gọi",
+   "title": "Các ngày trong tuần và các tháng trong tiếng Anh: vì sao tên toàn là thần thánh và hoàng đế?",
+   "primaryKeyword": "các ngày trong tuần tiếng anh",
+   "secondaryKeywords": [
+    "học các ngày trong tuần bằng tiếng anh",
+    "cách phát âm các ngày trong tuần",
+    "các tháng trong tiếng anh",
+    "nguồn gốc tên các tháng trong tiếng anh"
+   ],
+   "note": "Dạng tài liệu, KHÔNG có phần thưởng (như 12/12). Làm 21h tối thứ 6 18/12."
+  },
+  {
+   "kind": "video",
+   "status": "approved",
+   "approvedAt": "2026-12-18",
+   "approvedVia": "anh Tuấn chốt trong phiên chat",
+   "style": "documentary",
+   "noReward": true,
+   "date": "2026-12-24",
+   "madeOn": "2026-12-23T21:00+07:00",
+   "category": "Lịch sử tiếng Anh",
+   "topic": "Nguồn gốc Giáng sinh qua từ vựng tiếng Anh",
+   "title": "Nguồn gốc Giáng sinh qua từ vựng tiếng Anh: Christmas, Xmas, Santa Claus từ đâu ra?",
+   "primaryKeyword": "nguồn gốc giáng sinh",
+   "secondaryKeywords": [
+    "nguồn gốc giáng sinh bằng tiếng anh",
+    "xmas là gì",
+    "ông già noel tiếng anh là gì",
+    "từ vựng giáng sinh tiếng anh"
+   ],
+   "note": "Dạng tài liệu, KHÔNG có phần thưởng. Làm tối thứ 4 23/12, ngày đăng giả định 24/12 (chờ anh Tuấn xác nhận)."
   }
  ]
 }
