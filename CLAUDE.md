@@ -8,19 +8,21 @@ Quy tắc của anh Tuấn, chốt ngày 26/11/2026.
 - **Không dùng trang duyệt bài nữa** (anh Tuấn chốt 26/11/2026). Không tải file lên đó, không ghi dữ liệu vào đó.
 - Hai lịch tự động cũ ("Video dài Tiếng Anh Không Khó", "Reel vệ tinh") đã tắt. Chúng chưa bị xóa.
 
-## Lịch làm video
+## Lịch làm video (đổi ngày 18/12/2026, áp dụng từ tuần 21/12/2026)
 
 Cả hai lịch đều chạy ngay trong phiên này.
 
-- **21h tối Chủ nhật đến thứ 5:** làm 1 reel quảng bá cho video dài của thứ 7 gần nhất trước ngày đăng. Reel đăng vào ngày hôm sau, tức thứ 2 đến thứ 6.
-- **Sáng thứ 6 (khoảng 7h45):** đề xuất 3 chủ đề video dài (từ khóa lấy từ gợi ý tìm kiếm thật, tiêu đề, dàn ý, phần thưởng) và **gửi email** qua Gmail tới tahoanganhtuan1996@gmail.com, tiêu đề "[Duyệt chủ đề video dài] Thứ 7 ngày DD/MM/YYYY". Ghi đề xuất và threadId vào `data/proposals/<ngày thứ 7>.json`.
-- **Anh Tuấn chốt chủ đề** bằng cách **trả lời email** đó (ví dụ "chốt 2" hoặc "chủ đề 1, sửa …"), hoặc nhắn trong phiên này, trước 21h tối thứ 6 cùng ngày.
-- **21h tối thứ 6:** làm video dài để đăng thứ 7 hôm sau. Thứ tự chọn chủ đề:
+- **Hướng nội dung video dài:** chỉ một hướng "nguồn gốc từ và lịch sử tiếng Anh" (dạng tài liệu Vox cắt dán giấy, người đi làm mất gốc, không phần thưởng), câu kết dạng "Học Tiếng Anh Không Khó, Chỉ Cần Nhớ Chuyện Sau …". Chạy thử 4 tuần rồi xem số view và thời gian xem trung bình để quyết định mở rộng hay đổi.
+- **3 video dài mỗi tuần, đăng thứ 3, thứ 5, thứ 7.** Làm vào 21h tối hôm trước (thứ 2, thứ 4, thứ 6). Mỗi video có từ khóa chính lấy từ gợi ý tìm kiếm thật, tiêu đề, dàn ý.
+- **1 reel mỗi ngày, thứ 2 đến thứ 7, chủ nhật nghỉ.** Làm lúc 21h tối hôm trước (chủ nhật đến thứ 6). Mỗi reel lấy một ý nhỏ từ video dài gần nhất (cùng hướng nguồn gốc từ) và dẫn người xem sang video đó trên kênh Tiếng Anh Không Khó.
+- **Sáng thứ 6 (khoảng 7h45):** đề xuất kế hoạch tuần sau (3 chủ đề video dài và hook cho 6 reel, kèm từ khóa lấy từ gợi ý tìm kiếm thật) và **gửi email** qua Gmail tới tahoanganhtuan1996@gmail.com, tiêu đề "[Duyệt kế hoạch tuần] Tuần DD/MM/YYYY". Ghi đề xuất và threadId vào `data/proposals/<ngày thứ 2 của tuần>.json`.
+- **Anh Tuấn chốt** bằng cách trả lời email (ví dụ "chốt 1 và 3, sửa …") hoặc nhắn trong phiên này, trước giờ làm của từng video. Thứ tự chọn chủ đề cho mỗi video:
   1. Mục `approved` trong `data/plan.json`.
   2. Email trả lời của anh Tuấn trong thread đề xuất.
   3. Tin nhắn chốt trong phiên này.
-  4. Nếu chưa chốt thì làm chủ đề 1 và nói rõ điều đó.
-- **Không làm trùng:** nếu `data/catalog.json` đã có video cùng loại cho ngày đăng đó thì không làm thêm, chỉ báo lại cho anh Tuấn.
+  4. Nếu chưa chốt thì làm chủ đề đề xuất đầu tiên của ngày đó và nói rõ điều đó.
+- **Không làm trùng:** nếu `data/catalog.json` đã có video hoặc reel cùng loại cho ngày đăng đó thì không làm thêm, chỉ báo lại cho anh Tuấn.
+- Tuần 21/12/2026: video 24/12 (Giáng sinh) đã làm sớm từ 18/12, nên chỉ còn làm video 22/12 và 26/12.
 
 ## Dữ liệu (lưu trong repo này)
 
