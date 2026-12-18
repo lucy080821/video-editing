@@ -43,6 +43,7 @@ svg.ov{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
 .ink{background:#26221d repeating-radial-gradient(circle at 3px 3px,rgba(255,255,255,.12) 0 1.4px,transparent 1.6px 6px)}
 .inkred{background:#c8102e repeating-radial-gradient(circle at 3px 3px,rgba(255,255,255,.16) 0 1.4px,transparent 1.6px 6px)}
 #src{position:absolute;right:30px;top:24px;z-index:60;max-width:900px;font:500 21px 'PM';background:var(--strip);color:#333;padding:6px 14px;box-shadow:0 3px 6px rgba(0,0,0,.25);transform:rotate(.6deg);display:none}
+#wm{position:absolute;top:20px;right:28px;width:118px;height:118px;z-index:75;filter:drop-shadow(0 3px 6px rgba(0,0,0,.35))}
 #sub{position:absolute;left:0;right:0;bottom:34px;z-index:70;text-align:center}
 #sub .box{display:inline-block;max-width:1560px;font:700 48px/1.28 'BV';color:#1c1a17;background:#fbf8ef;padding:8px 30px 12px;box-shadow:0 6px 12px rgba(0,0,0,.4);transform:rotate(-.4deg)}
 #sub i{font-style:normal;padding:0 2px}
@@ -63,7 +64,7 @@ svg.ov{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
 </style></head>
 <body><div id="stage"><div id="layers"></div>
 <svg id="grain" width="1920" height="1080"><filter id="nz"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 .3  0 0 0 0 .25  0 0 0 0 .2  0 0 0 .6 0"/></filter><rect width="1920" height="1080" filter="url(#nz)"/></svg>
-<div id="src"></div><div id="sub"></div></div>
+<img id="wm" src="logo.png"><div id="src"></div><div id="sub"></div></div>
 <script>
 const SM=12; // stop-motion fps
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
@@ -131,9 +132,10 @@ function build(s,idx){
     yrs.forEach((c,k)=>{if(c.scene.n>sc.n)return;const px=40+(1620)*(k+.5)/n;const d=el('div','dot'+(c.scene.n===sc.n?' now':''));d.style.left=px+'px';const y=el('div','yr',esc(c.scene.year));y.style.left=px+'px';if(c.scene.n===sc.n){y.style.color='#c8102e'}tl.appendChild(d);tl.appendChild(y)});
     cam.appendChild(tl);s._items.push({k:'strip',_e:tl,x:960,y:860,rot:.5,at:0.0,_k:idx*31+2});
   }else if(sc.t==='end'){
-    const a=el('div','it end1',esc(sc.line1));cam.appendChild(a);s._items.push({k:'label',_e:a,x:960,y:390,rot:-1,at:0.3,_k:1});
-    const b=el('div','it');b.innerHTML=`<div class="end2"><div class="hl"></div><span style="position:relative">${esc(sc.line2)}</span></div>`;cam.appendChild(b);s._items.push({k:'end2',_e:b,x:960,y:560,rot:1,at:1.2,_k:2});
-    const st=el('div','it stamp','HỒ SƠ ĐÃ ĐÓNG');st.style.fontSize='56px';cam.appendChild(st);s._items.push({k:'stamp',_e:st,x:1480,y:770,rot:-9,at:2.6,_k:3});
+    const a=el('div','it end1',esc(sc.line1));cam.appendChild(a);s._items.push({k:'label',_e:a,x:960,y:200,rot:-1,at:0.3,_k:1});
+    const b=el('div','it');b.innerHTML=`<div class="end2"><div class="hl"></div><span style="position:relative">${esc(sc.line2)}</span></div>`;cam.appendChild(b);s._items.push({k:'end2',_e:b,x:960,y:880,rot:1,at:1.2,_k:2});
+    const st=el('div','it stamp','HỒ SƠ ĐÃ ĐÓNG');st.style.fontSize='56px';cam.appendChild(st);s._items.push({k:'stamp',_e:st,x:1540,y:700,rot:-9,at:2.6,_k:3});
+    const lg=el('div','it');lg.innerHTML='<img src="logo.png" style="width:340px;height:340px;display:block;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))">';cam.appendChild(lg);s._items.push({k:'logo',_e:lg,x:960,y:540,rot:0,at:0.8,_k:4});
   }
   cam.insertBefore(sv,cam.firstChild);
   document.getElementById('layers').appendChild(sh);s._el=sh;
@@ -196,7 +198,7 @@ window.seek=function(t){
   if(cur>0&&lt<TR)show.add(cur-1);
   SC.forEach((x,i)=>{x._el.style.display=show.has(i)?'block':'none'});
   if(show.has(cur-1)){const p=SC[cur-1];p._el.style.zIndex=1;p._el.style.transform='none';renderScene(p,Math.min(tq,p.end))}
-  s._el.style.zIndex=2;
+  s._el.style.zIndex=2;document.getElementById('wm').style.display=s.scene.t==='end'?'none':'block';
   if(cur>0&&lt<TR){const f=Math.floor(lt*SM+1e-6);const xs=[.72,.36,.1,0],rs=[3,1.6,.5,0];s._el.style.transform=`translateX(${xs[f]*1920}px) rotate(${rs[f]}deg)`}else s._el.style.transform='none';
   renderScene(s,tq);
   // nguồn

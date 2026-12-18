@@ -54,6 +54,12 @@ Cả hai lịch đều chạy ngay trong phiên này.
    - Phần "…" là vài chữ ngắn gọn giúp nhớ bài. Ví dụ: "Học Tiếng Anh Không Khó, Chỉ Cần Sau decide là to V".
    - Câu này là câu đọc cuối cùng, và cũng hiện thành chữ lớn ở cảnh cuối.
 
+## Quy tắc logo (anh Tuấn chốt 18/12/2026)
+
+- Mọi video dài có logo kênh (`assets/logo.png`) nhỏ ở góc phải bên trên suốt video để nhận diện.
+- Ở phần chốt (cảnh cuối) logo hiện to ngay giữa màn hình, thay cho logo góc.
+- Đã làm trong `tools/doc/collage/stage_collage.html`. Các bộ dựng khác (`stage.html`, `stage_cb.html`, `stage_story.html`) cần thêm tương tự khi dùng.
+
 ## Các quy tắc cũ vẫn giữ
 
 - Giọng đọc và model cố định: voice `ueSxRO0nLF1bj93J2hVt`, model `eleven_v3`. Khóa API nằm trong biến môi trường `EL_KEY` và `PX_KEY`; không in giá trị ra.
