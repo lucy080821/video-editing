@@ -252,7 +252,7 @@
   },
   {
    "kind": "video",
-   "status": "approved",
+   "status": "done",
    "approvedAt": "2026-12-18",
    "approvedVia": "anh Tuấn chốt trong phiên chat",
    "style": "documentary",
@@ -260,7 +260,7 @@
    "date": "2026-12-19",
    "category": "Lịch sử tiếng Anh",
    "topic": "Các ngày trong tuần và các tháng trong tiếng Anh: nguồn gốc tên gọi",
-   "title": "Các ngày trong tuần và các tháng trong tiếng Anh: vì sao tên toàn là thần thánh và hoàng đế?",
+   "title": "Các ngày trong tuần tiếng Anh: vì sao Wednesday có chữ d? Nguồn gốc ngày và tháng",
    "primaryKeyword": "các ngày trong tuần tiếng anh",
    "secondaryKeywords": [
     "học các ngày trong tuần bằng tiếng anh",
