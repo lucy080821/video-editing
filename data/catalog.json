@@ -536,5 +536,41 @@
     },
     "file": "break-the-ice-la-gi-thanh-ngu-tieng-anh-short.mp4",
     "duration": 69.4
+  },
+  {
+    "id": "2026-12-21-reel",
+    "date": "2026-12-21",
+    "kind": "reel",
+    "motherVideo": "2026-12-12",
+    "topic": "Cách đọc ough: though, through, thought, enough cùng ough mà đọc khác nhau; vì sao (gh là âm cổ ở sau miệng, mất đi hoặc đổi thành f, máy in 1476 giữ chính tả); chia nhóm /ʌf/ enough tough rough, /ɔːt/ thought bought ought, /əʊ/ though dough; ba từ lẻ through /θruː/ cough /kɒf/ bough /baʊ/; mini game đúng/sai though và through; bẫy thorough /ˈθʌr.ə/; luyện Though it was tough, I thought it through; đố bough giống cow hay cough",
+    "keyword": "cách đọc thought",
+    "title": "Cách đọc thought, though, through, enough: cùng \"ough\" sao đọc khác nhau? #shorts",
+    "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Nhớ Ough Chia Thành Nhóm!",
+    "visual": {
+      "kit": "vở kẻ ô: giấy trắng kẻ xanh, lề đỏ, lỗ gáy, thẻ giấy dán băng keo vàng, bút bi đỏ khoanh tròn ough, dấu tick đỏ vẽ dần, con dấu đỏ, nút ĐÚNG/SAI chấm bài, chữ viết tay Patrick Hand",
+      "story": "cô giáo chấm bài: khoanh ough, chia nhóm, mini game đúng/sai",
+      "music": "piano jazz swing nhẹ, brushed drums, 96 BPM",
+      "transitions": "tear (xé giấy răng cưa, mới), slide, zoom, wipe"
+    },
+    "file": "cach-doc-thought-though-through-enough-ough-doc-khac-nhau.mp4",
+    "duration": 77.8
+  },
+  {
+    "id": "2026-12-21-b-reel",
+    "date": "2026-12-21",
+    "kind": "reel",
+    "motherVideo": "2026-12-12",
+    "topic": "Ought to là gì: hai nghĩa theo Cambridge (việc nên làm: You ought to be kinder to him; điều mong sẽ xảy ra: He ought to be home by seven o'clock), khác should (should + V, ought luôn + to + V; phủ định ought not to / oughtn't to), từ nguyên (āhte, quá khứ của āgan = sở hữu, cùng gốc owe = nợ), bẫy quên to (You ought be careful là sai), luyện That child ought to be in bed, đố ought hay ought to",
+    "keyword": "ought to là gì",
+    "title": "Ought to là gì? Khác should thế nào? #shorts",
+    "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Nhớ Ought Đi Với To V!",
+    "visual": {
+      "kit": "truyện tranh: nền vàng tia nắng + chấm halftone đỏ, khung panel viền đen đổ bóng cứng, bong bóng thoại, hai nhân vật SVG (bạn nhỏ áo xanh, cô giáo áo đỏ), nhãn burst BẪY, con dấu SAI, chữ Anton viền đen",
+      "story": "hội thoại 2 nhân vật qua các khung truyện: hỏi–đáp, so sánh should/ought, từ nguyên, bẫy",
+      "music": "ukulele vui, vỗ tay, glockenspiel, 108 BPM",
+      "transitions": "panel (khung truyện quét chéo, mới), slide, zoom, wipe"
+    },
+    "file": "ought-to-la-gi-khac-should-the-nao.mp4",
+    "duration": 78.5
   }
 ]

@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-21",
+ "title": "Cách đọc thought, though, through, enough: cùng ough sao đọc khác nhau?",
+ "music_prompt": "Light playful jazz background music, soft piano, brushed drums, upright bass, finger snaps, gentle swing rhythm, 96 BPM, no vocals, quiet background",
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Cách đọc thought, though, through, enough. Cùng có ough, nhưng không từ nào đọc giống từ nào!",
+   "kw": "CÁCH ĐỌC THOUGHT",
+   "w1_at": "thought,",
+   "w2_at": "though,",
+   "w3_at": "through,",
+   "w4_at": "enough.",
+   "circle_at": "Cùng có ough",
+   "wrong_at": "không từ nào"
+  },
+  {
+   "t": "why",
+   "vo": "Vì sao lại thế? Ngày xưa, gh là một âm cổ, phát ra ở phía sau miệng. Về sau âm đó mất đi, hoặc đổi thành f, nhưng chính tả vẫn giữ nguyên. Máy in có mặt ở Anh năm một nghìn bốn trăm bảy mươi sáu càng làm chữ viết đóng băng.",
+   "gh_at": "gh là một âm cổ",
+   "silent_at": "mất đi",
+   "f_at": "đổi thành f",
+   "keep_at": "chính tả vẫn giữ nguyên",
+   "press_at": "năm một nghìn",
+   "src": "Wikipedia “Ough (orthography)”, “English orthography”"
+  },
+  {
+   "t": "groups",
+   "vo": "Chia nhóm cho dễ nhớ. Nhóm một, đọc như puff: enough, tough, rough. Nhóm hai, đọc như caught: thought, bought, ought. Nhóm ba, đọc như no: though, dough.",
+   "intro_at": "Chia nhóm",
+   "g1_at": "Nhóm một",
+   "g2_at": "Nhóm hai",
+   "g3_at": "Nhóm ba",
+   "rows": [
+    {"n": "1", "ipa": "/ʌf/", "like": "puff", "words": ["enough", "tough", "rough"]},
+    {"n": "2", "ipa": "/ɔːt/", "like": "caught", "words": ["thought", "bought", "ought"]},
+    {"n": "3", "ipa": "/əʊ/", "like": "no", "words": ["though", "dough"]}
+  ],
+   "src": "Cambridge Dictionary; Wikipedia “Ough (orthography)”"
+  },
+  {
+   "t": "cards",
+   "vo": "Còn ba từ lẻ. Through đọc là thru, giống true. Cough đọc là cof, giống off. Bough đọc là bao, giống cow.",
+   "c1_at": "Through đọc",
+   "c2_at": "Cough đọc",
+   "c3_at": "Bough đọc",
+   "cards": [
+    {"w": "through", "ipa": "/θruː/", "like": "true"},
+    {"w": "cough", "ipa": "/kɒf/", "like": "off"},
+    {"w": "bough", "ipa": "/baʊ/", "like": "cow"}
+  ],
+   "src": "Cambridge Dictionary (phiên âm Anh–Anh)"
+  },
+  {
+   "t": "game",
+   "vo": "Mini game đúng hay sai? Though và through đọc giống nhau. Sai rồi! Though đọc là đô, through đọc là thru. Còn thorough lại khác nữa.",
+   "q_at": "Mini game",
+   "wrong_at": "Sai rồi",
+   "a1_at": "Though đọc",
+   "a2_at": "through đọc",
+   "a3_at": "thorough",
+   "q": "though và through đọc giống nhau",
+   "ans": [
+    {"w": "though", "ipa": "/ðəʊ/"},
+    {"w": "through", "ipa": "/θruː/"},
+    {"w": "thorough", "ipa": "/ˈθʌr.ə/"}
+  ],
+   "src": "Cambridge Dictionary (phiên âm Anh–Anh)"
+  },
+  {
+   "t": "practice",
+   "vo": "Giờ luyện nói nha: Though it was tough, I thought it through.",
+   "sent": "Though it was tough, I thought it through.",
+   "sent_at": "Though it was",
+   "src": "Câu luyện tự soạn từ các từ trong bài"
+  },
+  {
+   "t": "quiz",
+   "vo": "Đố bạn: bough đọc giống từ nào? A, cow. B, cough. Bình luận đáp án nha!",
+   "q_at": "Đố bạn",
+   "opts": ["cow", "cough"],
+   "opts_at": "A, cow",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Video đầy đủ, Lịch sử tiếng Anh, vì sao tiếng Anh là ngôn ngữ quốc tế, đã có trên kênh Tiếng Anh Không Khó. Học Tiếng Anh Không Khó, Chỉ Cần Nhớ Ough Chia Thành Nhóm!",
+   "title": "Lịch sử tiếng Anh: vì sao tiếng Anh là ngôn ngữ quốc tế?",
+   "title_at": "Lịch sử tiếng Anh",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nhớ Ough Chia Thành Nhóm!",
+   "end_at": "Học Tiếng Anh Không Khó, Chỉ"
+  }
+ ]
+}
