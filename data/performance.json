@@ -47,6 +47,27 @@
    "reportedAt": "2026-10-31T09:45:00+07:00",
    "topic": "Series Người Việt Hay Sai #1 (đuôi s/es), #2 (i ngắn/i dài), #3 (câu hỏi đuôi)",
    "verdict": "flop"
+  },
+  {
+   "docId": "2026-12-19",
+   "kind": "video",
+   "verdict": "flop",
+   "reportedAt": "2026-12-20",
+   "topic": "Các ngày trong tuần và các tháng tiếng Anh: nguồn gốc tên gọi (Vox giấy, tài liệu, 14 phút)",
+   "primaryKeyword": "các ngày trong tuần tiếng anh",
+   "views": {
+    "youtube": 1,
+    "hoursAfterPost": 20.8,
+    "ctr": "0%",
+    "avgViewDuration": "0:00",
+    "rankByViews": "8/10"
+   },
+   "lessons": [
+    "1 view, CTR 0% sau 20h: YouTube gần như không hiển thị video (impressions rất thấp), nên chưa thể kết luận về nội dung; lỗi nằm ở phân phối: chủ đề/từ khóa + gói (tiêu đề, thumbnail, hook).",
+    "Tiêu đề dài, bị cắt ở 'Nguồn gốc ngày…'; gộp 2 chủ đề (ngày + tháng) nên không rõ hứa hẹn gì.",
+    "Từ khóa 'các ngày trong tuần tiếng anh' là truy vấn của trẻ em/người mới học, nhiều video đã có; người xem đó không đến để nghe 14 phút lịch sử.",
+    "Chưa có dữ liệu giữ chân (retention) vì chưa có người xem: cần lấy retention của video 12/12 và 24/12 trước khi sửa dựng."
+   ]
   }
  ],
  "note": "Kết quả thực tế anh Tuấn báo lại sau khi đăng. Mỗi lần chạy phải đọc để rút kinh nghiệm: tránh lặp kiểu chủ đề/hook/từ khóa đã flop, ưu tiên kiểu đã chạy tốt."
