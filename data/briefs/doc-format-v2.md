@@ -19,3 +19,9 @@
 - Rút còn 6–8 phút cho chủ đề nhỏ; 14 phút chỉ khi có đủ 5+ ý bất ngờ.
 - Mỗi 2–3 câu có 1 hình mới; không để cảnh đứng yên > 4s.
 - Chấm điểm sau đăng: giữ chân 30s đầu (mục tiêu ≥ 70%), tổng giữ chân (35–50% là tốt cho video dài). Số này là ước lượng của các blog, kiểm lại bằng dữ liệu kênh.
+
+## Cập nhật 20/12 sau số liệu video 12/12
+- 12/12: 14 view/8 ngày, 44 impressions, CTR 4,6%, xem trung bình 4:17 (35%). Nguồn: Browse, Playlists, Related Shorts. Không có Search.
+- 19/12: 136 impressions, CTR 0%.
+- Kết luận tạm: giữ chân không phải vấn đề chính; thiếu impressions. Ưu tiên: reel dẫn sang video, gom video vào playlist, chọn từ khóa có người tìm, thử tiêu đề/thumbnail kiểu 12/12 (câu hỏi lớn + con số).
+- Mẫu quá nhỏ (4 người xem), chưa kết luận chắc.
