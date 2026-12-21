@@ -81,6 +81,13 @@ board('parch', "Còn tên tiếng Việt thì sao? Giáng sinh là từ Hán Vi�
     L('từ thời Pháp thuộc', 1350, 700, 'từ thời Pháp thuộc', size=44),
 ], src='Nguồn: Wiktionary "Giáng sinh"; Từ điển Viện Hàn lâm Pháp (Noël)')
 
+board('parch', "Nhân tiện, hôm nay, hai mươi bốn tháng mười hai, tiếng Anh gọi là Christmas Eve, đêm Giáng sinh. Chữ eve và chữ evening, buổi tối, cùng một gốc. Còn chính ngày hai mươi lăm gọi là Christmas Day. Khi nhắn tin cho bạn bè, bạn có thể viết Xmas. Khi viết thiệp hay thư trang trọng, nên viết đầy đủ Christmas.", [
+    W('Christmas Eve', 520, 300, 'Christmas Eve,', vi='24/12 · đêm Giáng sinh', size=90, rot=-2),
+    W('Christmas Day', 1380, 300, 'Christmas Day', vi='25/12 · ngày Giáng sinh', size=90, rot=2),
+    L('eve ~ evening = buổi tối', 960, 520, 'cùng một gốc', size=48, kind='red'),
+    N('nhắn tin: Xmas · thư trang trọng: Christmas', 960, 740, 'nên viết đầy đủ', w=760, rot=-2, size=46),
+], src='Nguồn: Etymonline "eve"; FPT Shop')
+
 # ---------- CHẶNG 2 ----------
 chapter(2, 'parch', "Chặng hai. Vì sao là ngày hai mươi lăm tháng mười hai?", 'Vì sao là ngày 25/12?', '354')
 board('parch', "Câu hỏi đầu tiên là: Chúa Giê-su sinh ngày nào? Câu trả lời trung thực là không ai biết. Các sách Phúc âm không ghi ngày sinh, và các sử gia cũng chưa thống nhất.", [
@@ -202,7 +209,14 @@ board('parch', "Vậy là cuốn sổ đã đi qua hơn một nghìn năm: từ 
 
 # ---------- CHẶNG 6: PHẦN THƯỞNG ----------
 chapter(6, 'news', "Chặng sáu. Phần thưởng cho bạn: từ vựng, thành ngữ và cách viết thiệp.", 'Phần thưởng Giáng sinh', 'QUÀ')
-board('news', "Bây giờ là phần thưởng. Mười từ vựng Giáng sinh, kèm phiên âm. Từ thứ nhất, Christmas, lễ Giáng sinh, chữ t câm. Từ thứ hai, carol, bài hát mừng Giáng sinh. Từ thứ ba, wreath, vòng hoa, âm cuối là th. Từ thứ tư, mistletoe, cây tầm gửi, nhấn vào âm đầu.", [
+board('news', "Hai từ có lịch sử thú vị. Merry, trong tiếng Anh cổ là myrge, nghĩa là dễ chịu, vui tai vui mắt, rồi sau này mới thành vui vẻ. Còn carol vốn là một điệu nhảy vòng tròn có người hát đệm, từ tiếng Pháp cổ carole, rồi mới thành bài hát mừng Giáng sinh. Lần sau khi hát carol, hãy nhớ nó từng là một điệu múa.", [
+    W('merry', 480, 300, 'Merry,', vi='Old English myrge · dễ chịu, vui tai vui mắt', size=96, rot=-2),
+    W('carol', 1380, 300, 'Còn carol', vi='Old French carole · điệu nhảy vòng tròn có hát', size=96, rot=2),
+    N('từ "dễ chịu" thành "vui vẻ"', 480, 640, 'rồi sau này', w=520, rot=-3, size=46),
+    N('từ điệu múa thành bài hát', 1380, 640, 'rồi mới thành', w=520, rot=3, size=46),
+    R([700, 340], [1160, 340], 'Hai từ'),
+], src='Nguồn: Etymonline "merry", "carol"; Wordorigins.org "carol"')
+board('news', "Bây giờ là phần thưởng chính. Mười từ vựng Giáng sinh, kèm phiên âm. Từ thứ nhất, Christmas, lễ Giáng sinh, chữ t câm. Từ thứ hai, carol, bài hát mừng Giáng sinh. Từ thứ ba, wreath, vòng hoa, âm cuối là th. Từ thứ tư, mistletoe, cây tầm gửi, nhấn vào âm đầu.", [
     W('Christmas', 480, 300, 'Christmas,', vi='/ˈkrɪs.məs/ · lễ Giáng sinh', size=70, rot=-2),
     W('carol', 1380, 300, 'carol,', vi='/ˈkær.əl/ · bài hát Giáng sinh', size=70, rot=2),
     W('wreath', 480, 650, 'wreath,', vi='/riːθ/ · vòng hoa', size=70, rot=2),
@@ -246,6 +260,19 @@ board('news', "Ba mẫu để bạn chép. Gửi bạn bè: Merry Christmas, my 
     N("Đồng nghiệp: Season's Greetings, and best wishes for the New Year.", 960, 600, 'Gửi đồng nghiệp', w=520, rot=2, size=40),
     N('Gia đình: Merry Christmas! Love you always.', 1440, 400, 'Gửi gia đình', w=520, rot=-2, size=40),
 ], src='Mẫu câu chúc: Cambridge Dictionary; VietJack; Quantrimang')
+
+board('news', "Đố vui nhanh để nhớ bài. Câu một: chữ t trong Christmas có đọc không? Đáp án: không. Câu hai: chữ X trong Xmas là chữ cái của ngôn ngữ nào? Đáp án: tiếng Hy Lạp. Câu ba: ở Anh, người ta hay chúc Merry Christmas hay Happy Christmas? Đáp án: cả hai đều đúng, nhưng Happy Christmas gặp nhiều hơn. Câu bốn: Santa Claus bắt nguồn từ tên nào trong tiếng Hà Lan? Đáp án: Sinterklaas. Câu năm: tấm thiệp Giáng sinh đầu tiên được in năm nào? Đáp án: một nghìn tám trăm bốn mươi ba.", [
+    N('1 · chữ t trong Christmas có đọc không?', 480, 280, 'Câu một', w=560, rot=-2, size=42),
+    S('KHÔNG', 480, 440, 'Đáp án: không', rot=-6, size=70),
+    N('2 · chữ X là chữ cái của tiếng nào?', 1400, 280, 'Câu hai', w=560, rot=2, size=42),
+    S('HY LẠP', 1400, 440, 'tiếng Hy Lạp', rot=-6, size=70),
+    N('3 · ở Anh: Merry hay Happy Christmas?', 960, 640, 'Câu ba', w=620, rot=-1, size=42),
+    S('CẢ HAI ĐÚNG', 960, 800, 'cả hai đều đúng', rot=-4, size=64),
+    N('4 · Santa Claus < tên Hà Lan nào?', 480, 800, 'Câu bốn', w=420, rot=2, size=34),
+    S('SINTERKLAAS', 480, 920, 'Đáp án: Sinterklaas', rot=-5, size=46),
+    N('5 · thiệp đầu tiên in năm nào?', 1440, 800, 'Câu năm', w=420, rot=-2, size=34),
+    S('1843', 1440, 920, 'một nghìn tám trăm bốn mươi ba.', rot=-5, size=60),
+], src='Nguồn: Etymonline; Cambridge Dictionary; FPT Shop')
 
 # ---------- KẾT ----------
 board('news', "Cảm ơn bạn đã đi cùng mình hết cuốn sổ tay này. Chúc bạn và gia đình một đêm Giáng sinh thật an lành, bình yên và ấm áp. Merry Christmas! Nếu thấy hay, hãy đăng ký kênh Tiếng Anh Không Khó.", [
