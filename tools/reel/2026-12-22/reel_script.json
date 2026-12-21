@@ -1,99 +1,14 @@
-{
- "id": "2026-12-22-reel",
- "title": "Nguồn gốc hamburger: đừng nghĩ trong đó có ham!",
- "music_prompt": "Upbeat retro 1950s diner jukebox background music, rockabilly walking bass, brushed snare, bright piano, finger snaps, light playful groove, 112 BPM, no vocals, quiet background",
- "scenes": [
-  {
-   "t": "hook",
-   "vo": "Nguồn gốc hamburger: đừng nghĩ trong đó có ham! Nhiều bạn nghĩ ham là thịt giăm bông. Sai rồi! Chữ này bắt nguồn từ Hamburg, một thành phố ở Đức.",
-   "kw": "NGUỒN GỐC HAMBURGER",
-   "bad": "ham = giăm bông 🐖",
-   "bad_at": "thịt giăm bông",
-   "wrong_at": "Sai rồi",
-   "mean": "từ Hamburg, thành phố ở Đức",
-   "mean_at": "bắt nguồn từ"
-  },
-  {
-   "t": "menu",
-   "vo": "Tưởng tượng bạn vào quán ăn và mở thực đơn. Trong tiếng Đức, Hamburger nghĩa là của thành phố Hamburg. Ban đầu món này gọi là Hamburg steak, thịt băm kiểu Hamburg.",
-   "menu_at": "mở thực đơn",
-   "de_at": "tiếng Đức",
-   "city_at": "thành phố Hamburg",
-   "steak_at": "Hamburg steak",
-   "src": "Vocabulary.com “hamburger”"
-  },
-  {
-   "t": "def",
-   "vo": "Từ điển Merriam-Webster ghi rõ: hamburger đến từ tiếng Đức Hamburger, nghĩa là của Hamburg. Lần đầu xuất hiện trong tiếng Anh là năm 1884.",
-   "def": "từ tiếng Đức Hamburger: “của Hamburg”",
-   "def_at": "Từ điển Merriam-Webster",
-   "year": "1884",
-   "year_at": "năm 1884",
-   "src": "Merriam-Webster “hamburger”"
-  },
-  {
-   "t": "mean",
-   "vo": "Merriam-Webster liệt kê ba nghĩa. Một, thịt bò xay. Hai, miếng thịt bò xay nén tròn. Ba, chiếc bánh kẹp thịt. Chẳng thấy thịt giăm bông ở đâu trong định nghĩa cả!",
-   "m1": "thịt bò xay",
-   "m1_at": "Một",
-   "m2": "miếng thịt bò xay nén tròn",
-   "m2_at": "Hai",
-   "m3": "chiếc bánh kẹp thịt",
-   "m3_at": "Ba,",
-   "pig_at": "Chẳng thấy",
-   "src": "Merriam-Webster “hamburger”"
-  },
-  {
-   "t": "split",
-   "vo": "Vì vậy cách tách đúng là Hamburg cộng er. Không phải ham cộng burger!",
-   "right_at": "Hamburg cộng er",
-   "wrong_at": "Không phải",
-   "src": "Wiktionary “hamburger”"
-  },
-  {
-   "t": "suffix",
-   "vo": "Nhưng người ta cứ tưởng burger là một từ riêng. Nên mới có cheeseburger, ghép cheese với hamburger, lần đầu dùng năm 1928. Rồi còn nhiều kiểu burger khác nữa.",
-   "chip_at": "tưởng burger",
-   "cheese_at": "cheeseburger",
-   "yr": "1928",
-   "yr_at": "năm 1928",
-   "more_at": "nhiều kiểu burger",
-   "src": "Merriam-Webster “cheeseburger”; Wiktionary “-burger”"
-  },
-  {
-   "t": "trap",
-   "vo": "Cẩn thận bẫy: đừng tin mọi câu chuyện ai phát minh ra hamburger. Từ điển cho biết tên gọi lấy từ Hamburg, nhưng chưa có bằng chứng ghi lại món ăn thật sự ra đời ở đó.",
-   "ok": "Tên gọi: lấy từ Hamburg",
-   "ok_at": "tên gọi lấy từ",
-   "no": "Món ăn ra đời ở Hamburg: chưa có bằng chứng",
-   "no_at": "chưa có bằng chứng",
-   "src": "Vocabulary.com “hamburger”"
-  },
-  {
-   "t": "practice",
-   "vo": "Giờ luyện nói câu này nha: Can I have a cheeseburger, please?",
-   "sent": "Can I have a cheeseburger, please?",
-   "sent_at": "Can I have"
-  },
-  {
-   "t": "quiz",
-   "vo": "Đố bạn: chữ ham trong hamburger đến từ đâu? A, thịt giăm bông. B, thành phố Hamburg. Bình luận đáp án nha!",
-   "q_at": "Đố bạn",
-   "opts": [
-    "thịt giăm bông",
-    "thành phố Hamburg"
-   ],
-   "opts_at": "A, thịt",
-   "cmt_at": "Bình luận"
-  },
-  {
-   "t": "cta",
-   "vo": "Video đầy đủ, Ý nghĩa tên tiếng Anh, John, Mary, Lucy từ đâu ra, đã có trên kênh Tiếng Anh Không Khó. Học Tiếng Anh Không Khó, Chỉ Cần Nhớ Hamburger Là Người Hamburg!",
-   "title": "Ý nghĩa tên tiếng Anh: John, Mary, Lucy từ đâu ra?",
-   "title_at": "Ý nghĩa tên tiếng Anh",
-   "end1": "Học Tiếng Anh Không Khó,",
-   "end2": "Chỉ Cần Nhớ Hamburger Là Người Hamburg!",
-   "end_at": "Học Tiếng Anh Không Khó, Chỉ"
-  }
- ]
-}
+{"id":"2026-12-23-reel","title":"How are you trả lời sao? Đừng chỉ nói I'm fine!",
+"music_prompt":"Modern lo-fi pop background music, soft electric piano, light finger snaps, gentle synth bass, warm upbeat chill groove, 96 BPM, no vocals, quiet background",
+"scenes":[
+{"t":"hook","vo":"How are you trả lời sao? Đừng chỉ nói I'm fine, thank you, and you! Câu này đúng, nhưng ai cũng nói y hệt. Mình có ba cách khác, nghe tự nhiên hơn nè.","kw":"HOW ARE YOU TRẢ LỜI SAO?","old":"I'm fine, thank you, and you?","old_at":"I'm fine","stamp_at":"ai cũng nói","tips_at":"ba cách khác"},
+{"t":"greet","vo":"Trước hết, How are you thật ra là một lời chào. Wiktionary ghi: đây là lời chào thân mật, không cần trả lời theo nghĩa đen. Cambridge xếp câu này ở trình độ A1.","def_at":"một lời chào","wik_at":"Wiktionary ghi","lvl_at":"Cambridge xếp","src":"Wiktionary “how are you”; Cambridge Dictionary “how are you?”"},
+{"t":"chat","vo":"Tưởng tượng đồng nghiệp nhắn cho bạn: How are you? Bạn không cần kể hết chuyện cả tuần. Trả lời ngắn, rồi hỏi lại là đủ.","q":"How are you?","q_at":"How are you","short_at":"Trả lời ngắn","back_at":"hỏi lại"},
+{"t":"opt","vo":"Cách một: Not bad, and you? Cambridge ghi not bad là cách nói thân mật, nghĩa là khá tốt.","n":"1","phrase":"Not bad, and you?","phrase_at":"Not bad, and you","vi":"khá tốt, không tệ","vi_at":"khá tốt","src":"Cambridge Dictionary “not bad”"},
+{"t":"opt","vo":"Cách hai: Can't complain. Nghĩa là mình chẳng có gì để phàn nàn, mọi thứ ổn. Wiktionary ghi đây là câu đáp lại lời chào kiểu how are you.","n":"2","phrase":"Can't complain.","phrase_at":"Can't complain","vi":"chẳng có gì để phàn nàn, mọi thứ ổn","vi_at":"chẳng có gì","src":"Wiktionary “can't complain”"},
+{"t":"opt","vo":"Cách ba, khi bạn đang mệt hoặc bận: Hanging in there. Merriam-Webster giải thích hang in there là không bỏ cuộc, cố gắng tiếp tục lúc khó khăn.","n":"3","phrase":"Hanging in there.","phrase_at":"Hanging in there","vi":"đang cố gắng chống chọi, không bỏ cuộc","vi_at":"không bỏ cuộc","src":"Merriam-Webster “hang in there”"},
+{"t":"trap","vo":"Cẩn thận bẫy: trả lời xong mà im lặng thì cuộc nói chuyện cụt lủn. Nhớ thêm and you, để người kia có lượt nói.","ok":"Not bad, and you?","ok_at":"thêm and you","no":"Not bad. (rồi im lặng)","no_at":"im lặng","src":"Wiktionary “how are you”: Fine, and you?"},
+{"t":"practice","vo":"Giờ luyện nói câu này nha: Not bad, and you?","sent":"Not bad, and you?","sent_at":"Not bad"},
+{"t":"quiz","vo":"Đố bạn: câu nào nghĩa là chẳng có gì để phàn nàn? A, Can't complain. B, Hanging in there. Bình luận đáp án nha!","q_at":"Đố bạn","opts":["Can't complain","Hanging in there"],"opts_at":"A, Can't","cmt_at":"Bình luận"},
+{"t":"cta","vo":"Theo dõi kênh Tiếng Anh Không Khó để học thêm câu giao tiếp mỗi ngày. Học Tiếng Anh Không Khó, Chỉ Cần Hỏi Lại: And You?","title":"Câu giao tiếp mỗi ngày","title_at":"Theo dõi","end1":"Học Tiếng Anh Không Khó,","end2":"Chỉ Cần Hỏi Lại: And You?","end_at":"Học Tiếng Anh Không Khó, Chỉ"}
+]}

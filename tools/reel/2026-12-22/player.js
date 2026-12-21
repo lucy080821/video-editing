@@ -1,5 +1,5 @@
 // ---------- player ----------
-let TL,SC=[];const TR=['slide','belt','wipe','ink','zoom','page'];
+let TL,SC=[];const TR=['crack','belt','page','zoom','slide','iris'];
 function build(tl){TL=tl;const layers=document.getElementById('layers');
  tl.scenes.forEach((sc,i)=>{const o=S(sc);(B[sc.t]||B.fact)(o);o.tr=TR[i%TR.length];layers.appendChild(o.root);SC.push(o)})}
 function render(o,lt){o.root.style.display='block';o.an.forEach(a=>ap(a,lt));o.ticks.forEach(f=>f(lt))}

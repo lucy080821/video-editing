@@ -2,6 +2,7 @@
 <html lang="vi"><head><meta charset="utf-8"><title>reel</title>
 <style>
 
+
 @font-face{font-family:'OS';src:url(../../node_modules/@fontsource/oswald/files/oswald-vietnamese-700-normal.woff2);font-weight:700;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
 @font-face{font-family:'OS';src:url(../../node_modules/@fontsource/oswald/files/oswald-latin-700-normal.woff2);font-weight:700}
 @font-face{font-family:'OS';src:url(../../node_modules/@fontsource/oswald/files/oswald-latin-ext-700-normal.woff2);font-weight:700;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -14,95 +15,82 @@
 
 
 
-:root{--cream:#fff3d6;--red:#d62828;--mus:#f4b400;--brn:#4a2c17;--grn:#3a7d44;--navy:#1d3557}
+
+:root{--bg1:#0f1b2d;--bg2:#1d3557;--teal:#2ee6c5;--pink:#ff5c8a;--yel:#ffd23f}
 *{box-sizing:border-box}html,body{margin:0;background:#000;overflow:hidden}
-#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:'BV',sans-serif;font-weight:800;color:var(--brn)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:'BV',sans-serif;font-weight:800;color:#fff}
 .scene{position:absolute;inset:0;overflow:hidden;display:none}
 .cam{position:absolute;inset:0;transform-origin:50% 45%}
 .abs{position:absolute}
-.dn{background:linear-gradient(180deg,#fff3d6 0,#ffe9b8 100%)}
-.rail{position:absolute;left:0;right:0;top:0;height:120px;background:repeating-linear-gradient(90deg,var(--red) 0 60px,#fff 60px 120px)}
-.floor{position:absolute;left:0;right:0;top:1500px;bottom:0;background:repeating-conic-gradient(#d62828 0 25%,#fff 0 50%) 0 0/160px 160px;box-shadow:inset 0 30px 40px rgba(0,0,0,.25)}
-.card{background:#fffdf5;border:6px solid var(--brn);border-radius:26px;box-shadow:10px 12px 0 rgba(74,44,23,.25);color:var(--brn)}
-.pill{display:inline-block;background:var(--red);color:#fff;font:800 48px BV;padding:12px 34px;border-radius:40px}
-.tag{display:inline-block;background:var(--red);color:#fff;font:700 84px OS;padding:6px 36px;border-radius:18px;transform:rotate(-3deg)}
+.nt{background:radial-gradient(circle at 50% 30%,#24467a 0,#142744 45%,#0b1626 100%)}
+.card{background:rgba(255,255,255,.08);border:4px solid rgba(255,255,255,.35);border-radius:30px;box-shadow:0 14px 40px rgba(0,0,0,.4)}
+.bl{background:#2b3f61;border-radius:40px 40px 40px 8px;padding:22px 36px;font:700 70px/1.15 OS;color:#fff}
+.br{background:var(--teal);color:#0b1626;border-radius:40px 40px 8px 40px;padding:22px 36px;font:700 70px/1.15 OS}
+.pill{display:inline-block;background:var(--pink);color:#fff;font:800 48px BV;padding:12px 34px;border-radius:40px}
+.tag{display:inline-block;background:var(--pink);color:#fff;font:700 80px OS;padding:6px 36px;border-radius:18px;transform:rotate(-3deg)}
 #logo{position:absolute;right:40px;top:150px;width:100px;height:100px;z-index:60;border-radius:50%;box-shadow:0 0 0 5px #fff}
-#src{position:absolute;left:60px;top:1290px;z-index:60;max-width:960px;font:800 24px 'BV';background:var(--brn);color:#fff;padding:8px 18px;border-radius:30px;border:2px solid var(--mus)}
-#src b{color:var(--mus);margin-right:8px}
+#src{position:absolute;left:60px;top:1290px;z-index:60;max-width:960px;font:800 24px 'BV';background:#fff;color:#0b1626;padding:8px 18px;border-radius:30px;border:2px solid var(--teal)}
+#src b{color:var(--pink);margin-right:8px}
 #sub{position:absolute;left:60px;right:60px;bottom:400px;z-index:70;text-align:center}
-#sub span.box{display:inline-block;font:800 56px/1.22 'BV';color:#fff;background:rgba(74,44,23,.94);padding:12px 28px 16px;border-radius:12px;border-left:10px solid var(--mus)}
-#sub i{font-style:normal}#sub i.on{color:var(--mus)}
+#sub span.box{display:inline-block;font:800 56px/1.22 'BV';color:#fff;background:rgba(5,10,20,.92);padding:12px 28px 16px;border-radius:12px;border-left:10px solid var(--teal)}
+#sub i{font-style:normal}#sub i.on{color:var(--yel)}
 </style></head>
 <body><div id="stage"><div id="layers"></div>
 <img id="logo" src="../logo.png"><div id="src" style="display:none"></div><div id="sub"></div></div>
 <script src="engine.js"></script>
 <script>
-function diner(o){o.cam.className='cam dn';add(o,'','','rail');add(o,'','','floor');
- const st=add(o,Array.from({length:6},(_,k)=>`<i style="position:absolute;left:${60+k*170}px;top:${150+(k%2)*30}px;font-size:60px;font-style:normal;opacity:.18">★</i>`).join(''),'left:0;top:0;width:1080px;height:300px');
- o.ticks.push(lt=>{o.cam.style.transform=`scale(${1+.02*lt/o.dur})`})}
+function night(o){o.cam.className='cam nt';
+ const dots=add(o,Array.from({length:22},(_,k)=>`<i style="position:absolute;left:${(k*97)%1080}px;top:${(k*173)%1500}px;width:${8+k%3*6}px;height:${8+k%3*6}px;border-radius:50%;background:#2ee6c5;opacity:.25"></i>`).join(''),'left:0;top:0;width:1080px;height:1920px');const ds=[...dots.children];
+ o.ticks.push(lt=>{ds.forEach((d,k)=>d.style.transform=`translateY(${-((lt*(20+k%4*10))%200)}px)`);o.cam.style.transform=`scale(${1+.02*lt/o.dur})`})}
 function shake(o,t){o.ticks.push(lt=>{const q=lt-t;if(q>0&&q<.45)o.cam.style.transform+=` translateX(${Math.sin(q*90)*16*(1-q/.45)}px)`})}
-function burger(w){return `<svg width="${w}" height="${w*.8}" viewBox="0 0 200 160"><path d="M20 70 Q20 14 100 14 Q180 14 180 70 Z" fill="#e0a040"/><circle cx="70" cy="36" r="3" fill="#fff3d6"/><circle cx="100" cy="28" r="3" fill="#fff3d6"/><circle cx="130" cy="38" r="3" fill="#fff3d6"/><path d="M14 74 Q30 64 46 76 Q62 64 80 76 Q98 64 116 76 Q134 64 152 76 Q170 64 186 74 L186 84 L14 84Z" fill="#3a7d44"/><path d="M20 84 H180 L160 108 L140 90 L120 108 L100 90 L20 90Z" fill="#f4b400"/><rect x="18" y="92" width="164" height="22" rx="11" fill="#6b3a1e"/><path d="M20 120 H180 Q180 148 150 148 H50 Q20 148 20 120Z" fill="#e0a040"/></svg>`}
-function pig(s){return `<svg width="${s}" height="${s*.85}" viewBox="0 0 100 85"><ellipse cx="50" cy="46" rx="40" ry="34" fill="#f6a5b5"/><path d="M22 20 L30 4 L42 16Z M78 20 L70 4 L58 16Z" fill="#f08aa0"/><ellipse cx="50" cy="52" rx="18" ry="13" fill="#f08aa0"/><circle cx="43" cy="52" r="3" fill="#8a2c45"/><circle cx="57" cy="52" r="3" fill="#8a2c45"/><circle cx="34" cy="36" r="4" fill="#4a2c17"/><circle cx="66" cy="36" r="4" fill="#4a2c17"/></svg>`}
-function pin(s){return `<svg width="${s}" height="${s*1.3}" viewBox="0 0 80 104"><path d="M40 100 C10 60 6 44 6 34 A34 34 0 0 1 74 34 C74 44 70 60 40 100Z" fill="#d62828" stroke="#fff" stroke-width="5"/><circle cx="40" cy="34" r="12" fill="#fff"/></svg>`}
-function german(o,x,y,t){const c=add(o,`<div style="font:800 34px BV;color:#fff;background:var(--navy);border-radius:14px;padding:8px 20px">DE</div>`,`left:${x}px;top:${y}px`);o.A(c,'pop',t,.3);return c}
-B.hook=o=>{const s=o.sc.scene;diner(o);
- const k=add(o,esc(s.kw),'left:40px;right:40px;top:300px;text-align:center;font:700 124px/1.05 OS;color:var(--red);text-shadow:0 6px 0 #fff');o.A(k,'slam',0,.4);
- const bg=add(o,burger(300),'left:390px;top:560px');o.A(bg,'pop',.3,.4);
- const b=add(o,`<div class="card" style="display:inline-block;padding:16px 40px;font:800 74px BV;color:#7a6a55"><s style="text-decoration-color:#d62828;text-decoration-thickness:10px">${esc(s.bad)}</s></div>`,'left:0;right:0;top:850px;text-align:center');o.A(b,'pop',s.bad_at,.35);
- const x=add(o,'<span class="tag">✗ SAI RỒI!</span>','left:0;right:0;top:1030px;text-align:center');o.A(x,'stamp',s.wrong_at,.5);shake(o,s.wrong_at+.2);
- const m=add(o,`<div class="card" style="display:inline-block;border-color:#f4b400;padding:20px 36px;font:700 70px/1.15 OS">✓ ${esc(s.mean)}</div>`,'left:50px;right:50px;top:1170px;text-align:center');o.A(m,'up',s.mean_at,.45);
+function dotsTyping(){return '<div class="bl" style="display:inline-block;font-size:60px;letter-spacing:.2em">● ● ●</div>'}
+B.hook=o=>{const s=o.sc.scene;night(o);
+ const k=add(o,esc(s.kw),'left:40px;right:40px;top:300px;text-align:center;font:700 118px/1.05 OS;color:#2ee6c5');o.A(k,'slam',0,.4);
+ const b=add(o,`<div class="br" style="display:inline-block;background:#46556f;color:#fff"><span id="o">${esc(s.old)}</span></div>`,'left:0;right:0;top:700px;text-align:center');o.A(b,'right',s.old_at,.4);
+ const x=add(o,'<span class="tag">👥 AI CŨNG NÓI Y HỆT</span>','left:0;right:0;top:900px;text-align:center;font-size:60px');o.A(x,'stamp',s.stamp_at,.5);shake(o,s.stamp_at+.2);
+ ['Not bad','Can\'t complain','Hanging in there'].forEach((w,i)=>{const e=add(o,`<div class="br" style="display:inline-block;font-size:64px;background:${['#2ee6c5','#ffd23f','#ff9ac0'][i]}">${w}</div>`,`left:${i==1?300:80+i*0}px;top:${1070+i*130}px;${i==0?'left:80px':i==1?'left:200px':'left:320px'}`);o.A(e,'up',s.tips_at+i*.4,.4)});
 };
-B.menu=o=>{const s=o.sc.scene;diner(o);o.src=s.src;
- const mn=add(o,`<div style="font:800 34px BV;color:var(--red);letter-spacing:.2em;text-align:center">★ DINER MENU ★</div><div style="border-top:4px dashed #4a2c17;margin:14px 0"></div><div style="display:flex;justify-content:space-between;align-items:center"><span id="hb" style="font:700 96px OS">Hamburger</span>${burger(130)}</div>`,'left:80px;top:300px;width:920px;padding:30px 36px','card');o.A(mn,'flip',s.menu_at,.5);
- const hb=mn.querySelector('#hb');o.A(hb,'type',s.menu_at+.4,.8);
- const de=add(o,'<span class="pill" style="background:#1d3557">🇩🇪 tiếng Đức: “của Hamburg”</span>','left:0;right:0;top:700px;text-align:center;font-size:44px');o.A(de,'left',s.de_at,.4);
- const pn=add(o,pin(110),'left:140px;top:820px;z-index:3');o.A(pn,'pop',s.city_at,.4);o.ticks.push(lt=>{pn.style.translate=`0 ${Math.abs(Math.sin(lt*5))*-14}px`});
- const ct=add(o,'<div style="font:700 108px OS;color:#d62828">HAMBURG</div><div style="font:800 40px BV">thành phố ở Đức</div>','left:290px;top:820px');o.A(ct,'right',s.city_at+.1,.45);
- const st=add(o,'<div style="font:800 34px BV;color:#d62828;letter-spacing:.08em">ÓN ĐẦU GỌI LÀ</div><div style="font:700 96px/1.05 OS">Hamburg steak</div><div style="font:800 44px BV;color:#7a6a55">thịt băm kiểu Hamburg</div>','left:120px;top:1050px;width:840px;padding:24px 30px;text-align:center','card');o.A(st,'up',s.steak_at,.45);
+B.greet=o=>{const s=o.sc.scene;night(o);o.src=s.src;
+ const h=add(o,'<span style="font:700 130px OS;color:#2ee6c5">How are you?</span>','left:0;right:0;top:300px;text-align:center');o.A(h,'down',0,.4);
+ const g=add(o,'<div style="font:700 110px OS">👋 = lời chào</div><div style="font:800 40px BV;color:#ffd23f;margin-top:6px">không cần trả lời theo nghĩa đen</div>','left:80px;top:520px;width:920px;padding:30px;text-align:center','card');o.A(g,'flip',s.def_at,.5);
+ const w=add(o,'<div style="font:800 34px BV;color:#ff5c8a;letter-spacing:.1em">WIKTIONARY</div><div style="font:700 62px/1.2 OS">An informal greeting, not requiring a literal response</div>','left:80px;top:900px;width:920px;padding:26px 30px','card');o.A(w,'left',s.wik_at,.45);
+ const c=add(o,'<span class="pill" style="background:#2ee6c5;color:#0b1626;font-size:56px">Cambridge · trình độ A1</span>','left:0;right:0;top:1170px;text-align:center');o.A(c,'pop',s.lvl_at,.4);
 };
-B.def=o=>{const s=o.sc.scene;diner(o);o.src=s.src;
- const d=add(o,`<div style="font:800 34px BV;color:var(--red);letter-spacing:.08em">📖 MERRIAM-WEBSTER</div><div style="font:700 112px/1.05 OS;margin:10px 0">hamburger</div><div style="font:800 52px/1.25 BV">${esc(s.def)}</div>`,'left:80px;top:310px;width:920px;padding:30px 40px;text-align:center','card');o.A(d,'down',s.def_at,.45);
- const y=add(o,`<div style="font:800 40px BV;color:#fff;letter-spacing:.12em">LẦN ĐẦU DÙNG TRONG TIẾNG ANH</div><div style="font:700 220px/1 OS;color:#f4b400">${esc(s.year)}</div>`,'left:80px;top:820px;width:920px;text-align:center;background:#d62828;border-radius:26px;padding:24px;box-shadow:10px 12px 0 rgba(74,44,23,.25)');o.A(y,'pop',s.year_at,.5);
+B.chat=o=>{const s=o.sc.scene;night(o);
+ const h=add(o,'<span style="font:800 40px BV;color:#8aa4c8">💼 Đồng nghiệp</span>','left:80px;top:300px');o.A(h,'fade',0,.3);
+ const t=add(o,dotsTyping(),'left:80px;top:380px');o.A(t,'left',0,.3);o.ticks.push(lt=>{t.style.display=lt>s.q_at?'none':''});
+ const q=add(o,`<div class="bl">${esc(s.q)}</div>`,'left:80px;top:380px');o.A(q,'pop',s.q_at,.35);
+ const a=add(o,'<div class="br">Not bad, and you? 👍</div>','right:80px;top:640px');o.A(a,'right',s.short_at,.4);
+ const tg=add(o,'<span class="pill">① ngắn</span>','left:80px;top:900px');o.A(tg,'pop',s.short_at+.2,.35);
+ const tg2=add(o,'<span class="pill" style="background:#ffd23f;color:#0b1626">② hỏi lại</span>','left:400px;top:900px');o.A(tg2,'pop',s.back_at,.35);
+ const sn=add(o,'<span style="font:700 44px BV;color:#8aa4c8">✓✓ Đã xem</span>','right:90px;top:820px');o.A(sn,'fade',s.back_at+.5,.3);
 };
-B.mean=o=>{const s=o.sc.scene;diner(o);o.src=s.src;
- const h=add(o,'<span style="font:800 34px BV;color:#d62828;letter-spacing:.1em">📖 HAMBURGER NGHĨA LÀ GÌ?</span>','left:0;right:0;top:300px;text-align:center');o.A(h,'down',0,.4);
- [[s.m1,'1a',s.m1_at],[s.m2,'1b',s.m2_at],[s.m3,'2',s.m3_at]].forEach((r,k)=>{const e=add(o,`<span style="font:700 64px OS;color:#fff;background:#d62828;border-radius:14px;padding:0 22px;margin-right:24px">${r[1]}</span>${esc(r[0])}`,`left:80px;top:${430+k*190}px;width:920px;padding:28px 30px;font:700 62px/1.15 OS`,'card');o.A(e,k%2?'right':'left',r[2],.45)});
- const p=add(o,pig(200),'left:200px;top:1030px');o.A(p,'pop',s.pig_at,.4);
- const x=add(o,'<span style="font:700 260px OS;color:#d62828">✗</span>','left:560px;top:960px');o.A(x,'stamp',s.pig_at+.4,.5);shake(o,s.pig_at+.6);
+B.opt=o=>{const s=o.sc.scene;night(o);o.src=s.src;
+ const n=add(o,`<div style="width:150px;height:150px;border-radius:50%;background:#ff5c8a;font:700 110px/150px OS;text-align:center">${s.n}</div>`,'left:80px;top:300px');o.A(n,'pop',0,.4);
+ const p=add(o,`<div class="br" style="font-size:88px;display:inline-block">${esc(s.phrase)}</div>`,'left:80px;right:80px;top:520px');o.A(p,'right',s.phrase_at,.45);
+ const v=add(o,`<div style="font:800 34px BV;color:#ff5c8a;letter-spacing:.1em">NGHĨA LÀ</div><div style="font:700 74px/1.2 OS;margin-top:6px">${esc(s.vi)}</div>`,'left:80px;top:830px;width:920px;padding:28px 34px','card');o.A(v,'up',s.vi_at,.45);
+ const sp=add(o,`<div style="font:700 56px OS;color:#ffd23f">🔊 Nói: ${esc(s.phrase)}</div>`,'left:80px;top:1130px');o.A(sp,'fade',s.vi_at+.8,.4);
 };
-B.split=o=>{const s=o.sc.scene;diner(o);o.src=s.src;
- const r=add(o,'<span style="color:#d62828">Hamburg</span><span style="color:#1d3557">+er</span>','left:0;right:0;top:360px;text-align:center;font:700 150px OS');o.A(r,'slam',s.right_at,.45);
- const ok=add(o,'<span class="pill" style="background:#3a7d44">✓ ĐÚNG</span>','left:0;right:0;top:560px;text-align:center');o.A(ok,'pop',s.right_at+.3,.35);
- const w=add(o,'<s style="text-decoration-color:#d62828;text-decoration-thickness:12px;color:#7a6a55">ham+burger</s>','left:0;right:0;top:800px;text-align:center;font:700 150px OS');o.A(w,'left',s.wrong_at,.4);
- const no=add(o,'<span class="tag">✗ SAI</span>','left:0;right:0;top:1010px;text-align:center');o.A(no,'stamp',s.wrong_at+.4,.5);shake(o,s.wrong_at+.6);
- const p=add(o,pig(120),'left:100px;top:1130px');o.A(p,'pop',s.wrong_at+.2,.4);
+B.trap=o=>{const s=o.sc.scene;night(o);o.src=s.src;
+ const t=add(o,'<div style="display:inline-block;background:#ffd23f;color:#0b1626;font:700 100px OS;padding:4px 40px;border-radius:16px">⚠ BẪY</div>','left:0;right:0;top:300px;text-align:center');o.A(t,'slam',0,.4);
+ const a=add(o,`<div class="br" style="font-size:62px">✓ ${esc(s.ok)}</div>`,'right:80px;top:520px');o.A(a,'right',s.ok_at,.4);
+ const b=add(o,`<div class="bl" style="font-size:62px;background:#5c2a3d">✗ ${esc(s.no)}</div>`,'left:80px;top:800px');o.A(b,'left',s.no_at,.4);shake(o,s.no_at+.2);
+ const q=add(o,'<span style="font:700 200px OS;color:#ff5c8a">…</span>','left:430px;top:1010px');o.A(q,'pop',s.no_at+.3,.4);
 };
-B.suffix=o=>{const s=o.sc.scene;diner(o);o.src=s.src;
- const h=add(o,'<span style="color:#7a6a55">ham</span><span style="color:#d62828">burger</span>','left:0;right:0;top:330px;text-align:center;font:700 130px OS');o.A(h,'down',0,.4);
- const q=add(o,'<span class="pill" style="font-size:44px">“-burger” tự thành một từ?</span>','left:0;right:0;top:520px;text-align:center');o.A(q,'pop',s.chip_at,.4);
- const c=add(o,`<div style="font:700 112px OS">cheeseburger</div><div style="font:800 40px BV;color:#d62828">cheese + hamburger · ${esc(s.yr)}</div>`,'left:100px;top:700px;width:880px;padding:24px;text-align:center','card');o.A(c,'flip',s.cheese_at,.5);
- ['chicken burger','veggie burger','fish burger'].forEach((w,k)=>{const e=add(o,esc(w),`left:${130+k*0}px;top:${1010+k*120}px;width:820px;text-align:center;font:700 80px OS;padding:6px;background:#fff;border:5px solid #f4b400;border-radius:20px`);o.A(e,k%2?'right':'left',s.more_at+k*.35,.4)});
-};
-B.trap=o=>{const s=o.sc.scene;diner(o);o.src=s.src;
- const t=add(o,'<div style="display:inline-block;background:#f4b400;color:#4a2c17;font:700 100px OS;padding:4px 40px;border-radius:16px;border:6px solid #4a2c17">⚠ BẪY</div>','left:0;right:0;top:300px;text-align:center');o.A(t,'slam',0,.4);
- const a=add(o,`✓ ${esc(s.ok)}`,'left:80px;top:500px;width:920px;padding:24px 30px;font:800 56px/1.25 BV;border-color:#3a7d44','card');o.A(a,'left',s.ok_at,.4);
- const b=add(o,`✗ ${esc(s.no)}`,'left:80px;top:780px;width:920px;padding:24px 30px;font:800 56px/1.25 BV;border-color:#d62828;color:#d62828','card');o.A(b,'right',s.no_at,.4);shake(o,s.no_at+.2);
- const q=add(o,'<span style="font:700 200px OS;color:#d62828">?</span>','left:430px;top:1060px');o.A(q,'pop',s.no_at+.3,.4);
-};
-B.practice=o=>{const s=o.sc.scene;diner(o);
+B.practice=o=>{const s=o.sc.scene;night(o);
  const h=add(o,'🎯 LUYỆN NÓI','left:0;right:0;top:300px;text-align:center;font:700 92px OS');o.A(h,'slam',0,.4);
- const box=add(o,esc(s.sent).replace('cheeseburger','<span style="color:#d62828">cheeseburger</span>'),'left:80px;right:80px;top:460px;text-align:center;font:700 100px/1.25 OS;padding:34px','card');o.A(box,'up',s.sent_at,.45);
- const bg=add(o,burger(260),'left:410px;top:1010px');o.A(bg,'pop',s.sent_at+.4,.4);o.ticks.push(lt=>{bg.style.rotate=`${Math.sin(lt*4)*6}deg`});
+ const box=add(o,esc(s.sent),'left:80px;right:80px;top:460px;text-align:center;font:700 110px/1.25 OS;padding:40px;color:#2ee6c5','card');o.A(box,'up',s.sent_at,.45);
+ const m=add(o,'<span style="font-size:170px">🎤</span>','left:420px;top:1000px');o.A(m,'pop',s.sent_at+.4,.4);o.ticks.push(lt=>{m.style.rotate=`${Math.sin(lt*4)*6}deg`});
 };
-B.quiz=o=>{const s=o.sc.scene;diner(o);
- const c=add(o,`<div style="font:800 34px BV;color:#d62828;letter-spacing:.1em">🍔 ĐỐ BẠN</div><div style="font:700 80px/1.15 OS;margin-top:8px">Chữ “ham” trong hamburger đến từ đâu?</div>`,'left:80px;top:300px;width:920px;padding:28px 36px;text-align:center','card');o.A(c,'down',s.q_at,.45);
- s.opts.forEach((w,k)=>{const col=k?'#1d3557':'#d62828';const e=add(o,`<div style="display:flex;align-items:center;gap:30px;background:#fff;border:6px solid ${col};border-radius:24px;padding:16px 34px"><span style="font:700 60px OS;color:#fff;background:${col};border-radius:14px;padding:0 24px">${'AB'[k]}</span><span style="font:700 74px OS">${esc(w)}</span></div>`,`left:80px;top:${700+k*180}px;width:920px`);o.A(e,k?'right':'left',s.opts_at+k*.9,.4)});
- const cm=add(o,'<span class="pill" style="font-size:54px">💬 Bình luận đáp án!</span>','left:0;right:0;top:1100px;text-align:center');o.A(cm,'pop',s.cmt_at,.4);
+B.quiz=o=>{const s=o.sc.scene;night(o);
+ const c=add(o,'<div style="font:800 34px BV;color:#ff5c8a;letter-spacing:.1em">💬 ĐỐ BẠN</div><div style="font:700 80px/1.15 OS;margin-top:8px">Câu nào nghĩa là “chẳng có gì để phàn nàn”?</div>','left:80px;top:300px;width:920px;padding:28px 36px;text-align:center','card');o.A(c,'down',s.q_at,.45);
+ s.opts.forEach((w,k)=>{const col=k?'#ffd23f':'#2ee6c5';const e=add(o,`<div style="display:flex;align-items:center;gap:30px;background:${col};color:#0b1626;border-radius:60px;padding:16px 40px"><span style="font:700 64px OS;background:#0b1626;color:${col};border-radius:50%;width:90px;height:90px;text-align:center;line-height:90px">${'AB'[k]}</span><span style="font:700 72px OS">${esc(w)}</span></div>`,`left:80px;top:760px;margin-top:${k*180}px;width:920px`);o.A(e,k?'right':'left',s.opts_at+k*.9,.4)});
+ const cm=add(o,'<span class="pill" style="font-size:54px">💬 Bình luận đáp án!</span>','left:0;right:0;top:1160px;text-align:center');o.A(cm,'pop',s.cmt_at,.4);
 };
-B.cta=o=>{const s=o.sc.scene;diner(o);
- const card=add(o,`<div style="font:800 38px BV;color:#d62828">VIDEO ĐẦY ĐỦ</div><div style="margin:18px auto;width:130px;height:130px;border-radius:50%;background:#d62828;display:flex;align-items:center;justify-content:center"><svg width="64" height="74"><path d="M8 4 L60 37 L8 70 Z" fill="#fff"/></svg></div><div style="font:700 64px/1.15 OS">${esc(s.title)}</div>`,'left:90px;top:300px;width:900px;padding:36px;text-align:center','card');o.A(card,'up',s.title_at-.2,.5);
+B.cta=o=>{const s=o.sc.scene;night(o);
+ const card=add(o,`<div style="font:800 38px BV;color:#ff5c8a">KÊNH TIẾNG ANH KHÔNG KHÓ</div><div style="margin:18px auto;width:130px;height:130px;border-radius:50%;background:#ff5c8a;display:flex;align-items:center;justify-content:center"><svg width="64" height="74"><path d="M8 4 L60 37 L8 70 Z" fill="#fff"/></svg></div><div style="font:700 68px/1.15 OS">${esc(s.title)}</div>`,'left:90px;top:300px;width:900px;padding:36px;text-align:center','card');o.A(card,'up',s.title_at-.2,.5);
  const e1=add(o,esc(s.end1),'left:40px;right:40px;top:900px;text-align:center;font:700 92px/1.15 OS');o.A(e1,'slam',s.end_at,.4);
- const e2=add(o,esc(s.end2),'left:40px;right:40px;top:1030px;text-align:center;font:700 92px/1.2 OS;color:#d62828');o.A(e2,'up',s.end_at+.7,.45);
+ const e2=add(o,esc(s.end2),'left:40px;right:40px;top:1030px;text-align:center;font:700 92px/1.2 OS;color:#2ee6c5');o.A(e2,'up',s.end_at+.7,.45);
 };
 </script>
 <script src="player.js"></script>

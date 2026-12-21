@@ -251,51 +251,12 @@
    "doneAt": "2026-12-09"
   },
   {
-   "date": "2026-12-22",
-   "kind": "video",
-   "status": "done",
-   "approvedAt": "2026-12-20",
-   "approvedVia": "anh Tuấn chốt trong phiên chat",
-   "topic": "Ý nghĩa và nguồn gốc tên tiếng Anh",
-   "primaryKeyword": "ý nghĩa tên tiếng anh",
-   "brief": "data/briefs/keyword-research-2026-12-21.md",
-   "noReward": true,
-   "title": "Tên tiếng Anh của bạn nghĩa là gì? Chuyện sau cái tên",
-   "style": "cây gia phả (không dùng lại Vox giấy)"
-  },
-  {
-   "date": "2026-12-26",
-   "kind": "video",
-   "status": "approved",
-   "approvedAt": "2026-12-20",
-   "approvedVia": "anh Tuấn chốt trong phiên chat",
-   "topic": "Từ viết tắt tiếng Anh: OK, SOS, AM/PM, huyền thoại và sự thật",
-   "primaryKeyword": "các từ viết tắt trong tiếng anh",
-   "brief": "data/briefs/keyword-research-2026-12-21.md",
-   "noReward": true,
-   "title": "OK, SOS, AM/PM viết tắt của gì? Sự thật khác huyền thoại",
-   "style": "gameshow đoán huyền thoại/sự thật"
-  },
-  {
-   "date": "2026-12-22",
-   "kind": "reel",
-   "status": "done",
-   "approvedAt": "2026-12-20",
-   "approvedVia": "anh Tuấn chốt trong phiên chat",
-   "topic": "Hamburger không có ham",
-   "primaryKeyword": "nguồn gốc hamburger",
-   "brief": "data/briefs/keyword-research-2026-12-21.md",
-   "noReward": true,
-   "style": "thực đơn/bếp",
-   "hook": "Hamburger không có ham: vậy ham ở đâu ra?"
-  },
-  {
    "kind": "reel",
    "status": "done",
    "approvedAt": "2026-12-21",
-   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời",
+   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời; kế hoạch cũ (hamburger, tên tiếng Anh, SOS...) bỏ",
    "noReward": true,
-   "date": "2026-12-23",
+   "date": "2026-12-22",
    "topic": "How are you trả lời sao?",
    "primaryKeyword": "how are you trả lời sao"
   },
@@ -303,56 +264,56 @@
    "kind": "reel",
    "status": "approved",
    "approvedAt": "2026-12-21",
-   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời",
+   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời; kế hoạch cũ (hamburger, tên tiếng Anh, SOS...) bỏ",
    "noReward": true,
-   "date": "2026-12-24",
+   "date": "2026-12-23",
    "topic": "Từ chối sếp khéo bằng tiếng Anh: 3 câu",
    "primaryKeyword": "cách từ chối khéo bằng tiếng anh",
-   "note": "Mẫu câu phải đối chiếu từ điển (Cambridge/Merriam-Webster/Oxford/Wiktionary) và dẫn nguồn khi làm; mỗi reel một bộ hình khác."
+   "note": "Mẫu câu phải đối chiếu từ điển và dẫn nguồn; mỗi reel một bộ hình khác."
   },
   {
    "kind": "reel",
    "status": "approved",
    "approvedAt": "2026-12-21",
-   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời",
+   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời; kế hoạch cũ (hamburger, tên tiếng Anh, SOS...) bỏ",
    "noReward": true,
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "topic": "Sorry hay Excuse me? Xin lỗi bằng tiếng Anh",
    "primaryKeyword": "xin lỗi bằng tiếng anh",
-   "note": "Mẫu câu phải đối chiếu từ điển (Cambridge/Merriam-Webster/Oxford/Wiktionary) và dẫn nguồn khi làm; mỗi reel một bộ hình khác."
+   "note": "Mẫu câu phải đối chiếu từ điển và dẫn nguồn; mỗi reel một bộ hình khác."
   },
   {
    "kind": "reel",
    "status": "approved",
    "approvedAt": "2026-12-21",
-   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời",
+   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời; kế hoạch cũ (hamburger, tên tiếng Anh, SOS...) bỏ",
    "noReward": true,
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "topic": "Khen đồng nghiệp bằng tiếng Anh thay vì Good",
    "primaryKeyword": "cách khen bằng tiếng anh",
-   "note": "Mẫu câu phải đối chiếu từ điển (Cambridge/Merriam-Webster/Oxford/Wiktionary) và dẫn nguồn khi làm; mỗi reel một bộ hình khác."
+   "note": "Mẫu câu phải đối chiếu từ điển và dẫn nguồn; mỗi reel một bộ hình khác."
   },
   {
    "kind": "reel",
    "status": "approved",
    "approvedAt": "2026-12-21",
-   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời",
+   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời; kế hoạch cũ (hamburger, tên tiếng Anh, SOS...) bỏ",
    "noReward": true,
-   "date": "2026-12-27",
+   "date": "2026-12-26",
    "topic": "Không nghe kịp trong cuộc họp: 3 câu cứu bạn",
    "primaryKeyword": "họp bằng tiếng anh",
-   "note": "Mẫu câu phải đối chiếu từ điển (Cambridge/Merriam-Webster/Oxford/Wiktionary) và dẫn nguồn khi làm; mỗi reel một bộ hình khác."
+   "note": "Mẫu câu phải đối chiếu từ điển và dẫn nguồn; mỗi reel một bộ hình khác."
   },
   {
    "kind": "reel",
    "status": "approved",
    "approvedAt": "2026-12-21",
-   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời",
+   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời; kế hoạch cũ (hamburger, tên tiếng Anh, SOS...) bỏ",
    "noReward": true,
-   "date": "2026-12-28",
+   "date": "2026-12-27",
    "topic": "Câu nói với khách hàng thay vì Wait",
    "primaryKeyword": "tiếng anh giao tiếp với khách hàng",
-   "note": "Mẫu câu phải đối chiếu từ điển (Cambridge/Merriam-Webster/Oxford/Wiktionary) và dẫn nguồn khi làm; mỗi reel một bộ hình khác."
+   "note": "Mẫu câu phải đối chiếu từ điển và dẫn nguồn; mỗi reel một bộ hình khác."
   }
  ]
 }
