@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-22-reel",
+ "title": "Nguồn gốc hamburger: đừng nghĩ trong đó có ham!",
+ "music_prompt": "Upbeat retro 1950s diner jukebox background music, rockabilly walking bass, brushed snare, bright piano, finger snaps, light playful groove, 112 BPM, no vocals, quiet background",
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Nguồn gốc hamburger: đừng nghĩ trong đó có ham! Nhiều bạn nghĩ ham là thịt giăm bông. Sai rồi! Chữ này bắt nguồn từ Hamburg, một thành phố ở Đức.",
+   "kw": "NGUỒN GỐC HAMBURGER",
+   "bad": "ham = giăm bông 🐖",
+   "bad_at": "thịt giăm bông",
+   "wrong_at": "Sai rồi",
+   "mean": "từ Hamburg, thành phố ở Đức",
+   "mean_at": "bắt nguồn từ"
+  },
+  {
+   "t": "menu",
+   "vo": "Tưởng tượng bạn vào quán ăn và mở thực đơn. Trong tiếng Đức, Hamburger nghĩa là của thành phố Hamburg. Ban đầu món này gọi là Hamburg steak, thịt băm kiểu Hamburg.",
+   "menu_at": "mở thực đơn",
+   "de_at": "tiếng Đức",
+   "city_at": "thành phố Hamburg",
+   "steak_at": "Hamburg steak",
+   "src": "Vocabulary.com “hamburger”"
+  },
+  {
+   "t": "def",
+   "vo": "Từ điển Merriam-Webster ghi rõ: hamburger đến từ tiếng Đức Hamburger, nghĩa là của Hamburg. Lần đầu xuất hiện trong tiếng Anh là năm 1884.",
+   "def": "từ tiếng Đức Hamburger: “của Hamburg”",
+   "def_at": "Từ điển Merriam-Webster",
+   "year": "1884",
+   "year_at": "năm 1884",
+   "src": "Merriam-Webster “hamburger”"
+  },
+  {
+   "t": "mean",
+   "vo": "Merriam-Webster liệt kê ba nghĩa. Một, thịt bò xay. Hai, miếng thịt bò xay nén tròn. Ba, chiếc bánh kẹp thịt. Chẳng thấy thịt giăm bông ở đâu trong định nghĩa cả!",
+   "m1": "thịt bò xay",
+   "m1_at": "Một",
+   "m2": "miếng thịt bò xay nén tròn",
+   "m2_at": "Hai",
+   "m3": "chiếc bánh kẹp thịt",
+   "m3_at": "Ba,",
+   "pig_at": "Chẳng thấy",
+   "src": "Merriam-Webster “hamburger”"
+  },
+  {
+   "t": "split",
+   "vo": "Vì vậy cách tách đúng là Hamburg cộng er. Không phải ham cộng burger!",
+   "right_at": "Hamburg cộng er",
+   "wrong_at": "Không phải",
+   "src": "Wiktionary “hamburger”"
+  },
+  {
+   "t": "suffix",
+   "vo": "Nhưng người ta cứ tưởng burger là một từ riêng. Nên mới có cheeseburger, ghép cheese với hamburger, lần đầu dùng năm 1928. Rồi còn nhiều kiểu burger khác nữa.",
+   "chip_at": "tưởng burger",
+   "cheese_at": "cheeseburger",
+   "yr": "1928",
+   "yr_at": "năm 1928",
+   "more_at": "nhiều kiểu burger",
+   "src": "Merriam-Webster “cheeseburger”; Wiktionary “-burger”"
+  },
+  {
+   "t": "trap",
+   "vo": "Cẩn thận bẫy: đừng tin mọi câu chuyện ai phát minh ra hamburger. Từ điển cho biết tên gọi lấy từ Hamburg, nhưng chưa có bằng chứng ghi lại món ăn thật sự ra đời ở đó.",
+   "ok": "Tên gọi: lấy từ Hamburg",
+   "ok_at": "tên gọi lấy từ",
+   "no": "Món ăn ra đời ở Hamburg: chưa có bằng chứng",
+   "no_at": "chưa có bằng chứng",
+   "src": "Vocabulary.com “hamburger”"
+  },
+  {
+   "t": "practice",
+   "vo": "Giờ luyện nói câu này nha: Can I have a cheeseburger, please?",
+   "sent": "Can I have a cheeseburger, please?",
+   "sent_at": "Can I have"
+  },
+  {
+   "t": "quiz",
+   "vo": "Đố bạn: chữ ham trong hamburger đến từ đâu? A, thịt giăm bông. B, thành phố Hamburg. Bình luận đáp án nha!",
+   "q_at": "Đố bạn",
+   "opts": [
+    "thịt giăm bông",
+    "thành phố Hamburg"
+   ],
+   "opts_at": "A, thịt",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Video đầy đủ, Ý nghĩa tên tiếng Anh, John, Mary, Lucy từ đâu ra, đã có trên kênh Tiếng Anh Không Khó. Học Tiếng Anh Không Khó, Chỉ Cần Nhớ Hamburger Là Người Hamburg!",
+   "title": "Ý nghĩa tên tiếng Anh: John, Mary, Lucy từ đâu ra?",
+   "title_at": "Ý nghĩa tên tiếng Anh",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nhớ Hamburger Là Người Hamburg!",
+   "end_at": "Học Tiếng Anh Không Khó, Chỉ"
+  }
+ ]
+}

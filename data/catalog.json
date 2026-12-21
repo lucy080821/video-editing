@@ -554,5 +554,23 @@
   "duration": 370.76,
   "introSeconds": 13,
   "noReward": true
+ },
+ {
+  "id": "2026-12-22-reel",
+  "date": "2026-12-22",
+  "kind": "reel",
+  "topic": "Nguồn gốc hamburger: từ tiếng Đức Hamburger 'của Hamburg' (Merriam-Webster, lần đầu 1884), ba nghĩa MW (thịt bò xay, miếng thịt nén, bánh kẹp), tách đúng Hamburg+er không phải ham+burger, '-burger' tách riêng và cheeseburger (1928), bẫy: chưa có bằng chứng món ăn ra đời ở Hamburg, luyện Can I have a cheeseburger, please?",
+  "keyword": "nguồn gốc hamburger",
+  "title": "Nguồn gốc hamburger: đừng nghĩ trong đó có ham! #shorts",
+  "motherVideo": "2026-12-22",
+  "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Nhớ Hamburger Là Người Hamburg!",
+  "visual": {
+   "kit": "quán ăn Mỹ thập niên 50: nền kem, viền sọc đỏ trắng, sàn caro đỏ trắng, thẻ thực đơn, bánh burger SVG, ghim bản đồ, heo SVG, tem SAI",
+   "story": "đính chính hiểu lầm: ham là giăm bông? → từ điển nói là Hamburg",
+   "music": "rockabilly diner jukebox 112 BPM",
+   "transitions": "slide, belt, wipe, ink, zoom, page"
+  },
+  "file": "nguon-goc-hamburger-tu-hamburg-khong-phai-ham-short.mp4",
+  "duration": 64.6
  }
 ]
