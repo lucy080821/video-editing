@@ -62,6 +62,7 @@ Cả hai lịch đều chạy ngay trong phiên này.
 - Tên file chuẩn SEO: không dấu, nối bằng gạch ngang.
 - Không dùng tên "Lan".
 - Video dài có phần thưởng ở cuối.
+- **Logo kênh (anh Tuấn chốt 22/12/2026):** mọi video dài luôn có 1 logo kênh nhỏ ở góc phải bên trên trong suốt video, và cảnh cuối có thêm logo kênh lớn ở giữa (phía trên câu kết). Nhãn nguồn trên hình phải đặt lệch trái để không đè logo góc.
 - Mọi dữ kiện đều phải được nghiên cứu, có factCheck và dẫn nguồn (trên hình và trong mô tả).
 - Có SFX ở mọi chuyển cảnh.
 - Không tự đăng lên bất kỳ nền tảng nào.

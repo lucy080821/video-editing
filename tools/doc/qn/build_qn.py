@@ -226,6 +226,21 @@ board('news', "Cách dùng tấm bản đồ này rất đơn giản. Gặp mộ
     L('kẻ mạo danh → dừng một nhịp', 1360, 680, 'dừng lại một nhịp', size=52, kind='red'),
     S('ĐÃ BIẾT SẴN CHỮ CÁI', 960, 880, 'đã biết sẵn', rot=-4, size=64),
 ])
+board('news', "Ví dụ một, với chữ photo. Bạn nhìn thấy ph. Ph thuộc nhóm bạn bè, vì tiếng Việt cũng đọc ph là f, như trong phở. Vậy photo mở đầu bằng âm f, giống chữ phở. Bạn chỉ cần thêm phần còn lại: foto. Không ai phải học lại, vì bạn đã đọc ph như thế từ nhỏ.", [
+    H('VÍ DỤ 1: PHOTO', 960, 170, 760, 'Ví dụ một', size=64),
+    W('photo', 520, 470, 'photo', vi='/ˈfoʊtoʊ/', size=96),
+    N('ph → nhóm bạn bè', 1140, 380, 'nhóm bạn bè', w=520, rot=2, size=44),
+    N('ph = f, như phở', 1240, 560, 'như trong phở', w=520, rot=-2, size=44),
+    S('ĐỌC THEO THÓI QUEN', 960, 830, 'như thế từ nhỏ', rot=-4, size=56),
+], src='Tổng hợp từ Wikipedia "Vietnamese alphabet", "Digraph (orthography)"')
+board('news', "Ví dụ hai, với chữ box. Bạn nhìn thấy x. X thuộc nhóm kẻ mạo danh. Trong tiếng Việt, x đọc gần như s, như trong xe. Nhưng trong box, x đọc là k và s nối nhau. Vì thế box đọc là bóc-s, chứ không phải bô-xơ. Gặp x, hãy dừng một nhịp và đọc k-s.", [
+    H('VÍ DỤ 2: BOX', 960, 170, 700, 'Ví dụ hai', size=64),
+    W('box', 520, 470, 'box', vi='/bɒks/', size=96),
+    N('x → kẻ mạo danh!', 1200, 360, 'kẻ mạo danh', w=520, rot=2, size=44),
+    L('xe: x = s', 1240, 520, 'gần như s', size=44),
+    L('box: x = k + s', 1240, 620, 'k và s nối nhau', size=44, kind='red'),
+    S('DỪNG MỘT NHỊP', 960, 830, 'dừng một nhịp', rot=-4, size=56),
+], src='Tổng hợp từ Wikipedia "Vietnamese phonology", "Vietnamese alphabet"')
 board('news', "Hồ sơ khép lại ở đây. Một bảng chữ cái đã đi từ Rome tới Kent, rồi tới Hội An. Hai ngôn ngữ ấy nhận chữ từ cùng một nguồn, nên khi học tiếng Anh, bạn không bắt đầu từ con số không. Nếu video này hữu ích, hãy đăng ký kênh để xem tiếp những hồ sơ ngôn ngữ khác.", [
     L('Rome → Kent → Hội An', 960, 360, 'từ Rome tới Kent', size=70),
     N('không bắt đầu từ con số không', 960, 600, 'con số không', w=760, rot=-2, size=56),
