@@ -249,6 +249,21 @@
    "noReward": true,
    "note": "Ngoại lệ: KHÔNG có phần thưởng, chỉ riêng video này. Làm đúng brief.",
    "doneAt": "2026-12-09"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "video",
+   "status": "approved",
+   "approvedAt": "2026-12-21",
+   "approvedVia": "anh Tuấn chốt trong phiên chat (trả lời câu hỏi chi tiết)",
+   "category": "Nguồn gốc & văn hóa",
+   "topic": "Nguồn gốc Giáng sinh: Christmas, Xmas, Noel nghĩa là gì",
+   "title": "Nguồn gốc Giáng sinh: Christmas, Xmas, Noel nghĩa là gì? (Học tiếng Anh qua lễ Giáng sinh)",
+   "primaryKeyword": "nguồn gốc giáng sinh",
+   "style": "giấy craft cũ, sổ tay du lịch cổ",
+   "brief": "data/briefs/2026-12-24-nguon-goc-giang-sinh.md",
+   "noIntro": true,
+   "note": "Đăng 24/12 (thứ 5). Không ghép intro. Chúc Giáng sinh ở đầu và cuối video. Dài từ 10 phút."
   }
  ]
 }
