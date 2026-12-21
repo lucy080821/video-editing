@@ -1,0 +1,1709 @@
+{
+ "music_prompt": "Minimal investigative documentary underscore, soft felt piano, gentle muted pizzicato strings, warm marimba, subtle ticking pulse, curious and reflective, 85 BPM, no vocals, quiet, suitable under narration",
+ "id": "2026-12-22",
+ "series": "Tiếng Anh Không Khó",
+ "opening": "Mở đầu: chữ cái bạn đang đọc đến từ đâu?",
+ "thumb": {
+  "text": "PHỞ = PHOTO?",
+  "stamp": "2 NGÔN NGỮ · 1 NGUỒN"
+ },
+ "scenes": [
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Bạn đang đọc những dòng này bằng chữ cái La-tinh. Nhưng suốt hàng nghìn năm, tiếng Việt không được viết như thế. Vậy chữ cái này đến từ đâu? Và vì sao, khi học tiếng Anh, bạn lại thấy nhiều chữ quen mặt đến vậy?",
+   "items": [
+    {
+     "k": "headline",
+     "text": "HỒ SƠ: CHỮ QUỐC NGỮ",
+     "x": 960,
+     "y": 150,
+     "w": 1150,
+     "at": "Bạn đang đọc",
+     "size": 76,
+     "rot": 0
+    },
+    {
+     "k": "word",
+     "en": "phở",
+     "x": 520,
+     "y": 520,
+     "at": "những dòng này",
+     "size": 110,
+     "rot": -3,
+     "vi": "chữ Việt"
+    },
+    {
+     "k": "word",
+     "en": "photo",
+     "x": 1400,
+     "y": 540,
+     "at": "quen mặt",
+     "size": 110,
+     "rot": 2,
+     "vi": "chữ Anh"
+    },
+    {
+     "k": "stamp",
+     "text": "GIỐNG NHAU?",
+     "x": 960,
+     "y": 800,
+     "at": "đến vậy",
+     "rot": -5,
+     "size": 76
+    }
+   ]
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Câu chuyện bắt đầu bằng một điều ít ai ngờ. Tiếng Việt và tiếng Anh, hai ngôn ngữ chẳng họ hàng gì, đều nhận chữ cái từ những nhà truyền giáo châu Âu. Chỉ là cách nhau hơn một nghìn năm.",
+   "items": [
+    {
+     "k": "card",
+     "name": "TIẾNG ANH",
+     "sub": "chữ La-tinh · năm 597",
+     "x": 560,
+     "y": 520,
+     "at": "tiếng Anh",
+     "photo": null,
+     "rot": -3
+    },
+    {
+     "k": "card",
+     "name": "TIẾNG VIỆT",
+     "sub": "chữ La-tinh · khoảng 1620",
+     "x": 1360,
+     "y": 520,
+     "at": "Tiếng Việt",
+     "photo": null,
+     "rot": 3
+    },
+    {
+     "k": "string",
+     "a": [
+      700,
+      430
+     ],
+     "b": [
+      1220,
+      430
+     ],
+     "at": "nhà truyền giáo"
+    },
+    {
+     "k": "note",
+     "text": "cách nhau hơn 1.000 năm",
+     "x": 960,
+     "y": 880,
+     "at": "hơn một nghìn năm",
+     "w": 600,
+     "rot": -2,
+     "size": 50
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Old English Latin alphabet\"; \"Vietnamese alphabet\""
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Hồ sơ này đi qua năm chặng. Những loại chữ có trước. Những người ngồi ghi âm. Cách họ mượn chữ của châu Âu. Hành trình từ nhà thờ ra cả nước. Và cuối cùng là những chữ giống hệt nhau nhưng đọc khác nhau. Ở cuối hồ sơ, bạn sẽ có một tấm bản đồ nối chữ Việt với âm tiếng Anh.",
+   "items": [
+    {
+     "k": "label",
+     "text": "1 · chữ có trước",
+     "x": 480,
+     "y": 240,
+     "at": "Những loại chữ",
+     "rot": -2,
+     "size": 38,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "2 · người ghi âm",
+     "x": 1000,
+     "y": 300,
+     "at": "Những người ngồi",
+     "rot": 2,
+     "size": 38,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "3 · mượn chữ châu Âu",
+     "x": 1500,
+     "y": 250,
+     "at": "Cách họ mượn",
+     "rot": -2,
+     "size": 38,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "4 · từ nhà thờ ra cả nước",
+     "x": 640,
+     "y": 520,
+     "at": "Hành trình từ",
+     "rot": 2,
+     "size": 38,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "5 · cùng chữ, khác âm",
+     "x": 1300,
+     "y": 560,
+     "at": "giống hệt nhau",
+     "rot": -2,
+     "size": 38,
+     "kind": "type"
+    },
+    {
+     "k": "note",
+     "text": "Phần thưởng: bản đồ nối Việt–Anh",
+     "x": 960,
+     "y": 800,
+     "at": "một tấm bản đồ",
+     "w": 700,
+     "rot": -2,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "t": "chapter",
+   "n": 1,
+   "bg": "parch",
+   "vo": "Chương một. Trước khi có chữ cái La-tinh.",
+   "title": "Trước khi có chữ cái La-tinh",
+   "year": "trước 1600"
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Hãy bắt đầu với tiếng Việt. Từ năm một trăm mười một trước Công nguyên, Việt Nam chịu sự cai trị của phương Bắc. Văn bản nhà nước, sách vở, kinh sách đều viết bằng chữ Hán. Đến khoảng thế kỷ mười hai, người Việt bắt đầu viết tiếng mẹ đẻ bằng chữ Nôm, dựa trên chữ Hán nhưng thêm những chữ tự tạo.",
+   "items": [
+    {
+     "k": "stamp",
+     "text": "111 TCN",
+     "x": 400,
+     "y": 230,
+     "at": "năm một trăm mười một",
+     "rot": -6,
+     "size": 84
+    },
+    {
+     "k": "label",
+     "text": "Hán văn: văn bản nhà nước, kinh sách",
+     "x": 1250,
+     "y": 250,
+     "at": "chữ Hán",
+     "rot": 1,
+     "size": 38,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "Thế kỷ XII · chữ Nôm",
+     "x": 560,
+     "y": 520,
+     "at": "thế kỷ mười hai",
+     "rot": 0,
+     "size": 46,
+     "kind": "red"
+    },
+    {
+     "k": "note",
+     "text": "chữ Nôm = chữ Hán + chữ tự tạo",
+     "x": 600,
+     "y": 760,
+     "at": "thêm những chữ tự tạo",
+     "w": 620,
+     "rot": -2,
+     "size": 46
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese alphabet\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Còn tiếng Anh thì sao? Khoảng thế kỷ thứ năm, tiếng Anh cổ được viết bằng chữ rune, những nét khắc thẳng. Rồi năm năm trăm chín mươi bảy, đoàn truyền giáo của Giáo hoàng Grêgôriô đến vùng Kent. Cùng với đạo Kitô là bảng chữ cái La-tinh. Một trong những văn bản tiếng Anh sớm nhất viết bằng chữ La-tinh là bộ luật của vua Æthelberht, năm sáu trăm mười sáu.",
+   "items": [
+    {
+     "k": "label",
+     "text": "Thế kỷ V · chữ rune",
+     "x": 480,
+     "y": 230,
+     "at": "chữ rune",
+     "rot": 0,
+     "size": 46,
+     "kind": "type"
+    },
+    {
+     "k": "stamp",
+     "text": "597",
+     "x": 1000,
+     "y": 230,
+     "at": "năm năm trăm chín mươi bảy",
+     "rot": -6,
+     "size": 96
+    },
+    {
+     "k": "label",
+     "text": "Đoàn truyền giáo · vùng Kent",
+     "x": 1380,
+     "y": 380,
+     "at": "vùng Kent",
+     "rot": 0,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "note",
+     "text": "616 · bộ luật Æthelberht",
+     "x": 1000,
+     "y": 780,
+     "at": "năm sáu trăm mười sáu",
+     "w": 560,
+     "rot": -2,
+     "size": 44
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Old English Latin alphabet\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Vậy là cả hai ngôn ngữ đều từng được viết bằng một loại chữ khác, rồi đổi sang chữ La-tinh nhờ những người từ nơi xa đến. Câu hỏi là: những người ấy đã làm việc đó như thế nào?",
+   "items": [
+    {
+     "k": "headline",
+     "text": "MANH MỐI #1",
+     "x": 960,
+     "y": 240,
+     "w": 700,
+     "at": "Vậy là cả hai",
+     "size": 80,
+     "rot": -1
+    },
+    {
+     "k": "note",
+     "text": "cả hai đều đổi chữ nhờ người từ nơi xa đến",
+     "x": 960,
+     "y": 540,
+     "at": "người từ nơi xa đến",
+     "w": 880,
+     "rot": 2,
+     "size": 54
+    },
+    {
+     "k": "stamp",
+     "text": "NHƯ THẾ NÀO?",
+     "x": 1500,
+     "y": 800,
+     "at": "như thế nào",
+     "rot": -8,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "t": "chapter",
+   "n": 2,
+   "bg": "parch",
+   "vo": "Chương hai. Những người ngồi ghi âm.",
+   "title": "Những người ngồi ghi âm",
+   "year": "1617–1651"
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Năm một nghìn sáu trăm mười bảy, một tu sĩ dòng Tên người Bồ Đào Nha tên là Francisco de Pina đến miền Đàng Trong, và sống ở Hội An. Ông được xem là người châu Âu đầu tiên nói thông thạo tiếng Việt.",
+   "items": [
+    {
+     "k": "card",
+     "name": "Francisco de Pina",
+     "sub": "Bồ Đào Nha · 1585–1625",
+     "x": 560,
+     "y": 520,
+     "at": "Francisco de Pina",
+     "photo": null,
+     "rot": -3
+    },
+    {
+     "k": "stamp",
+     "text": "1617",
+     "x": 1300,
+     "y": 230,
+     "at": "một nghìn sáu trăm mười bảy",
+     "rot": -6,
+     "size": 96
+    },
+    {
+     "k": "label",
+     "text": "Hội An · Đàng Trong",
+     "x": 1350,
+     "y": 440,
+     "at": "sống ở Hội An",
+     "rot": 0,
+     "size": 46,
+     "kind": "type"
+    },
+    {
+     "k": "note",
+     "text": "người châu Âu đầu tiên nói thông thạo tiếng Việt",
+     "x": 1000,
+     "y": 900,
+     "at": "đầu tiên nói thông thạo",
+     "w": 800,
+     "rot": -1,
+     "size": 42
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Francisco de Pina\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Ông không bắt đầu từ con số không. Ở Ma Cao, Pina được tiếp xúc với công trình của một tu sĩ khác, João Rodrigues, người từng ghi tiếng Nhật bằng chữ La-tinh, theo cách phát âm của tiếng Bồ Đào Nha. Cách làm của Pina cũng vậy: nghe thấy âm gì, thì tìm chữ ghi âm ấy.",
+   "items": [
+    {
+     "k": "label",
+     "text": "Ma Cao · 1611–1617",
+     "x": 480,
+     "y": 230,
+     "at": "Ở Ma Cao",
+     "rot": 0,
+     "size": 46,
+     "kind": "type"
+    },
+    {
+     "k": "card",
+     "name": "João Rodrigues",
+     "sub": "ghi tiếng Nhật bằng chữ La-tinh",
+     "x": 480,
+     "y": 560,
+     "at": "João Rodrigues",
+     "photo": null,
+     "rot": -3
+    },
+    {
+     "k": "note",
+     "text": "tiếng Nhật → chữ La-tinh, theo cách đọc Bồ Đào Nha",
+     "x": 1380,
+     "y": 380,
+     "at": "theo cách phát âm",
+     "w": 720,
+     "rot": 2,
+     "size": 44
+    },
+    {
+     "k": "arrow",
+     "pts": [
+      [
+       780,
+       520
+      ],
+      [
+       1080,
+       640
+      ]
+     ],
+     "at": "Cách làm của Pina"
+    },
+    {
+     "k": "note",
+     "text": "tiếng Việt → chữ La-tinh: nghe âm nào, tìm chữ ghi âm ấy",
+     "x": 1400,
+     "y": 760,
+     "at": "nghe thấy âm gì",
+     "w": 780,
+     "rot": -2,
+     "size": 44
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Francisco de Pina\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Học trò nổi tiếng nhất của Pina là Alexandre de Rhodes, người Avignon. Năm một nghìn sáu trăm hai mươi bốn, ông đến Đàng Trong và học tiếng Việt với Pina. Rhodes không làm một mình. Ông dựa vào những từ điển và ghi chép của các tu sĩ trước, như Gaspar do Amaral và António Barbosa.",
+   "items": [
+    {
+     "k": "card",
+     "name": "Alexandre de Rhodes",
+     "sub": "Avignon · 1593–1660",
+     "x": 520,
+     "y": 520,
+     "at": "Alexandre de Rhodes",
+     "photo": null,
+     "rot": -3
+    },
+    {
+     "k": "stamp",
+     "text": "1624",
+     "x": 1250,
+     "y": 230,
+     "at": "một nghìn sáu trăm hai mươi bốn",
+     "rot": -6,
+     "size": 96
+    },
+    {
+     "k": "label",
+     "text": "học tiếng Việt với Pina",
+     "x": 1350,
+     "y": 400,
+     "at": "học tiếng Việt với Pina",
+     "rot": 0,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "Gaspar do Amaral",
+     "x": 1100,
+     "y": 640,
+     "at": "Gaspar do Amaral",
+     "rot": 0,
+     "size": 46,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "António Barbosa",
+     "x": 1500,
+     "y": 740,
+     "at": "António Barbosa",
+     "rot": 0,
+     "size": 46,
+     "kind": "type"
+    },
+    {
+     "k": "string",
+     "a": [
+      760,
+      520
+     ],
+     "b": [
+      1100,
+      640
+     ],
+     "at": "Ông dựa vào"
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Alexandre de Rhodes\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Cuộc đời của Rhodes đầy sóng gió. Ông bị trục xuất khỏi miền Bắc năm một nghìn sáu trăm ba mươi. Ở miền Nam, ông từng bị kết án tử hình, rồi được giảm thành trục xuất. Khoảng năm một nghìn sáu trăm bốn mươi chín, ông trở về Rome.",
+   "items": [
+    {
+     "k": "label",
+     "text": "1630 · bị trục xuất khỏi miền Bắc",
+     "x": 560,
+     "y": 260,
+     "at": "một nghìn sáu trăm ba mươi",
+     "rot": 0,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "miền Nam · bị kết án tử hình",
+     "x": 1300,
+     "y": 380,
+     "at": "kết án tử hình",
+     "rot": 0,
+     "size": 44,
+     "kind": "red"
+    },
+    {
+     "k": "label",
+     "text": "→ giảm thành trục xuất",
+     "x": 1350,
+     "y": 520,
+     "at": "giảm thành trục xuất",
+     "rot": 0,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "stamp",
+     "text": "~1649 · ROME",
+     "x": 700,
+     "y": 700,
+     "at": "trở về Rome",
+     "rot": -6,
+     "size": 72
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Alexandre de Rhodes\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Năm một nghìn sáu trăm năm mươi mốt, tại Rome, cuốn từ điển ba thứ tiếng Việt, Bồ Đào Nha, La-tinh của Rhodes được in, với khoảng tám nghìn mục từ. Ngay trên trang bìa có một lỗi chính tả nhỏ: chữ Annamiticum bị in thừa một chữ n. Chữ cái trong sách này chưa hoàn toàn giống hôm nay: chỉ có hai mươi ba chữ, vì Rhodes coi â, ê, ô là biến thể của a, e, o.",
+   "items": [
+    {
+     "k": "stamp",
+     "text": "1651 · ROME",
+     "x": 1450,
+     "y": 230,
+     "at": "tại Rome",
+     "rot": -6,
+     "size": 80
+    },
+    {
+     "k": "note",
+     "text": "trang bìa in thừa một chữ n: Annamiticum",
+     "x": 1450,
+     "y": 940,
+     "at": "in thừa một chữ n",
+     "w": 640,
+     "rot": 2,
+     "size": 36
+    },
+    {
+     "k": "stat",
+     "text": "~8.000",
+     "sub": "mục từ trong từ điển Việt–Bồ–La",
+     "x": 1450,
+     "y": 470,
+     "at": "tám nghìn mục từ"
+    },
+    {
+     "k": "stat",
+     "text": "23",
+     "sub": "chữ cái trong từ điển 1651 (nay: 29)",
+     "x": 1450,
+     "y": 760,
+     "at": "hai mươi ba chữ"
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Dictionarium Annamiticum Lusitanum et Latinum\"; \"Vietnamese alphabet\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Tiếng Anh cổ cũng từng gặp đúng vấn đề này: chữ La-tinh không đủ chữ cho mọi âm. Người viết tiếng Anh cổ thêm vài ký tự riêng, như thorn và eth, cho âm th. Còn tiếng Việt thêm dấu: ă, â, ê, ô, ơ, ư, đ, cùng năm dấu thanh. Hai ngôn ngữ, hai cách vá cùng một lỗ hổng.",
+   "items": [
+    {
+     "k": "headline",
+     "text": "THIẾU CHỮ → THÊM CHỮ",
+     "x": 960,
+     "y": 190,
+     "w": 1100,
+     "at": "đúng vấn đề này",
+     "size": 68,
+     "rot": 0
+    },
+    {
+     "k": "word",
+     "en": "Þ  Ð",
+     "x": 520,
+     "y": 500,
+     "at": "thorn và eth",
+     "size": 130,
+     "rot": -2,
+     "vi": "tiếng Anh cổ · âm th"
+    },
+    {
+     "k": "word",
+     "en": "ă â ê ô ơ ư đ",
+     "x": 1340,
+     "y": 500,
+     "at": "ă, â, ê, ô, ơ, ư, đ",
+     "size": 96,
+     "rot": 2,
+     "vi": "tiếng Việt · dấu và gạch"
+    },
+    {
+     "k": "note",
+     "text": "+ 5 dấu thanh: ` ´ ̉ ~ ̣",
+     "x": 1340,
+     "y": 760,
+     "at": "năm dấu thanh",
+     "w": 600,
+     "rot": -2,
+     "size": 46
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Old English Latin alphabet\"; \"Vietnamese alphabet\""
+  },
+  {
+   "t": "chapter",
+   "n": 3,
+   "bg": "parch",
+   "vo": "Chương ba. Mượn chữ của châu Âu.",
+   "title": "Mượn chữ của châu Âu",
+   "year": "cách ghép chữ"
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Vậy họ mượn chữ của ai? Wikipedia ghi rõ: cách viết chữ quốc ngữ thừa hưởng từ các ngôn ngữ Rôman như tiếng Bồ Đào Nha, tiếng Ý và tiếng Pháp. Và đây là phần thú vị cho người học tiếng Anh. Chữ g-h và g-i đến từ tiếng Ý, như trong ghetto và Giuseppe. Còn c, k, q-u đến từ Latin và Hy Lạp, giống hệt cách tiếng Anh viết cat, kite, queen.",
+   "items": [
+    {
+     "k": "label",
+     "text": "Bồ Đào Nha · Ý · Pháp",
+     "x": 960,
+     "y": 200,
+     "at": "tiếng Bồ Đào Nha, tiếng Ý",
+     "rot": 0,
+     "size": 50,
+     "kind": "red"
+    },
+    {
+     "k": "word",
+     "en": "gh",
+     "x": 440,
+     "y": 420,
+     "at": "g-h và g-i",
+     "size": 110,
+     "rot": -3,
+     "vi": "tiếng Ý · như ghetto"
+    },
+    {
+     "k": "word",
+     "en": "gi",
+     "x": 960,
+     "y": 450,
+     "at": "Giuseppe",
+     "size": 110,
+     "rot": 2,
+     "vi": "tiếng Ý · như Giuseppe"
+    },
+    {
+     "k": "word",
+     "en": "c · k · qu",
+     "x": 1440,
+     "y": 420,
+     "at": "c, k, q-u",
+     "size": 100,
+     "rot": -2,
+     "vi": "Latin + Hy Lạp"
+    },
+    {
+     "k": "word",
+     "en": "cat · kite · queen",
+     "x": 1380,
+     "y": 760,
+     "at": "cat, kite, queen",
+     "size": 70,
+     "rot": 2,
+     "vi": "tiếng Anh dùng y hệt"
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese alphabet\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Tiếng Việt cũng dùng một mẹo quen thuộc: ghép hai chữ để ghi một âm. Có mười cặp chữ như vậy: ch, gh, gi, kh, ng, nh, ph, qu, th, tr, cộng thêm bộ ba ngh. Tiếng Anh làm y hệt: ch trong church, th trong thin và then, ph trong siphon.",
+   "items": [
+    {
+     "k": "headline",
+     "text": "MỘT ÂM = HAI CHỮ",
+     "x": 960,
+     "y": 180,
+     "w": 1000,
+     "at": "ghép hai chữ",
+     "size": 70,
+     "rot": 0
+    },
+    {
+     "k": "label",
+     "text": "ch  gh  gi  kh  ng  nh  ph  qu  th  tr  +  ngh",
+     "x": 960,
+     "y": 390,
+     "at": "mười cặp chữ",
+     "rot": 0,
+     "size": 64,
+     "kind": "red"
+    },
+    {
+     "k": "label",
+     "text": "tiếng Việt: 10 cặp + 1 bộ ba",
+     "x": 960,
+     "y": 480,
+     "at": "mười cặp chữ",
+     "rot": 0,
+     "size": 36,
+     "kind": "type"
+    },
+    {
+     "k": "word",
+     "en": "church",
+     "x": 440,
+     "y": 700,
+     "at": "ch trong church",
+     "size": 88,
+     "rot": -2,
+     "vi": "ch"
+    },
+    {
+     "k": "word",
+     "en": "thin · then",
+     "x": 960,
+     "y": 740,
+     "at": "th trong thin",
+     "size": 88,
+     "rot": 2,
+     "vi": "th"
+    },
+    {
+     "k": "word",
+     "en": "siphon",
+     "x": 1480,
+     "y": 700,
+     "at": "ph trong siphon",
+     "size": 88,
+     "rot": -2,
+     "vi": "ph"
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese alphabet\"; \"Digraph (orthography)\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Cặp ph đặc biệt thú vị. Bảng chữ cái tiếng Việt không có chữ f, nên dùng ph để ghi âm f, như trong phở. Tiếng Anh cũng dùng ph để ghi âm f trong những từ gốc Hy Lạp, như photo, phone, siphon. Cùng một cách ghép, cùng một âm, từ hai con đường khác nhau.",
+   "items": [
+    {
+     "k": "cross",
+     "x": 260,
+     "y": 330,
+     "w": 240,
+     "h": 240,
+     "at": "không có chữ f"
+    },
+    {
+     "k": "word",
+     "en": "f",
+     "x": 380,
+     "y": 470,
+     "at": "không có chữ f",
+     "size": 170,
+     "rot": -3,
+     "vi": "thiếu trong bảng chữ cái Việt"
+    },
+    {
+     "k": "word",
+     "en": "phở",
+     "x": 960,
+     "y": 400,
+     "at": "như trong phở",
+     "size": 120,
+     "rot": 2,
+     "vi": "ph = âm f"
+    },
+    {
+     "k": "word",
+     "en": "photo · phone",
+     "x": 1460,
+     "y": 560,
+     "at": "photo, phone",
+     "size": 84,
+     "rot": -2,
+     "vi": "ph = âm f (gốc Hy Lạp)"
+    },
+    {
+     "k": "string",
+     "a": [
+      1130,
+      430
+     ],
+     "b": [
+      1300,
+      540
+     ],
+     "at": "Cùng một cách ghép"
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese alphabet\"; \"Digraph (orthography)\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Bốn chữ cái là f, j, w, z vắng mặt trong bảng chữ cái tiếng Việt. Chúng chỉ xuất hiện khi mượn từ nước ngoài. Đó cũng chính là những chữ tiếng Anh mà người học hay phải làm quen. Tiếng Anh cổ cũng từng như vậy: chữ j chưa ra đời, và q, z gần như không dùng.",
+   "items": [
+    {
+     "k": "word",
+     "en": "f",
+     "x": 380,
+     "y": 400,
+     "at": "f, j, w, z",
+     "size": 130,
+     "rot": -3
+    },
+    {
+     "k": "word",
+     "en": "j",
+     "x": 760,
+     "y": 420,
+     "at": "f, j, w, z",
+     "size": 130,
+     "rot": 2
+    },
+    {
+     "k": "word",
+     "en": "w",
+     "x": 1140,
+     "y": 400,
+     "at": "f, j, w, z",
+     "size": 130,
+     "rot": -2
+    },
+    {
+     "k": "word",
+     "en": "z",
+     "x": 1520,
+     "y": 430,
+     "at": "f, j, w, z",
+     "size": 130,
+     "rot": 3
+    },
+    {
+     "k": "stamp",
+     "text": "VẮNG MẶT",
+     "x": 960,
+     "y": 640,
+     "at": "vắng mặt",
+     "rot": -6,
+     "size": 84
+    },
+    {
+     "k": "note",
+     "text": "tiếng Anh cổ: chưa có j · gần như không dùng q, z",
+     "x": 960,
+     "y": 880,
+     "at": "chữ j chưa ra đời",
+     "w": 860,
+     "rot": -1,
+     "size": 42
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese alphabet\"; \"Old English Latin alphabet\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Ngay cả tên các chữ cái cũng kể chuyện. Chữ y trong tiếng Việt có tên là i-cờ-rét, nghe lạ tai, nhưng thật ra mượn từ tiếng Pháp i grec, nghĩa là chữ i Hy Lạp. Còn chữ w, một chữ vắng mặt, có tên gọi là đớp lưu, nghe giống hệt double u của tiếng Anh. Tên chữ cái đi đường vòng qua nhiều ngôn ngữ trước khi đến tai bạn.",
+   "items": [
+    {
+     "k": "word",
+     "en": "y",
+     "x": 400,
+     "y": 430,
+     "at": "Chữ y",
+     "size": 200,
+     "rot": -3,
+     "vi": "i-cờ-rét ← i grec (Pháp)"
+    },
+    {
+     "k": "label",
+     "text": "i grec = chữ i Hy Lạp",
+     "x": 400,
+     "y": 760,
+     "at": "chữ i Hy Lạp",
+     "rot": 0,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "word",
+     "en": "w",
+     "x": 1300,
+     "y": 430,
+     "at": "Còn chữ w",
+     "size": 200,
+     "rot": 2,
+     "vi": "đớp lưu ≈ double u"
+    },
+    {
+     "k": "string",
+     "a": [
+      620,
+      470
+     ],
+     "b": [
+      1080,
+      470
+     ],
+     "at": "mượn từ tiếng Pháp"
+    },
+    {
+     "k": "note",
+     "text": "tên chữ cái đi đường vòng qua nhiều ngôn ngữ",
+     "x": 1300,
+     "y": 800,
+     "at": "đường vòng",
+     "w": 700,
+     "rot": -2,
+     "size": 44
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese alphabet\""
+  },
+  {
+   "t": "board",
+   "bg": "parch",
+   "vo": "Đó là manh mối thứ hai. Những người ghi tiếng Việt năm ấy dùng cùng một bộ công cụ mà tiếng Anh vẫn dùng: ghép chữ, mượn chữ, thêm dấu. Vì thế, khi bạn học tiếng Anh, bạn đang gặp lại những người bạn cũ.",
+   "items": [
+    {
+     "k": "headline",
+     "text": "MANH MỐI #2",
+     "x": 960,
+     "y": 240,
+     "w": 700,
+     "at": "manh mối thứ hai",
+     "size": 80,
+     "rot": -1
+    },
+    {
+     "k": "label",
+     "text": "ghép chữ",
+     "x": 520,
+     "y": 520,
+     "at": "ghép chữ",
+     "rot": 0,
+     "size": 56,
+     "kind": "red"
+    },
+    {
+     "k": "label",
+     "text": "mượn chữ",
+     "x": 960,
+     "y": 580,
+     "at": "mượn chữ",
+     "rot": 0,
+     "size": 56,
+     "kind": "red"
+    },
+    {
+     "k": "label",
+     "text": "thêm dấu",
+     "x": 1400,
+     "y": 520,
+     "at": "thêm dấu",
+     "rot": 0,
+     "size": 56,
+     "kind": "red"
+    },
+    {
+     "k": "note",
+     "text": "bạn đang gặp lại những người bạn cũ",
+     "x": 960,
+     "y": 820,
+     "at": "những người bạn cũ",
+     "w": 820,
+     "rot": 2,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "t": "chapter",
+   "n": 4,
+   "bg": "news",
+   "vo": "Chương bốn. Từ nhà thờ ra cả nước.",
+   "title": "Từ nhà thờ ra cả nước",
+   "year": "1867–1920s"
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Nhưng chữ viết mới này không lan ra ngay. Theo Wikipedia, suốt khoảng hai trăm năm, chữ quốc ngữ chủ yếu được dùng trong cộng đồng Công giáo. Và ngay trong cộng đồng đó, các văn bản viết bằng chữ Nôm còn phổ biến hơn.",
+   "items": [
+    {
+     "k": "stat",
+     "text": "~200 năm",
+     "sub": "chữ quốc ngữ chủ yếu trong cộng đồng Công giáo",
+     "x": 640,
+     "y": 520,
+     "at": "hai trăm năm"
+    },
+    {
+     "k": "note",
+     "text": "chữ Nôm vẫn phổ biến hơn",
+     "x": 1450,
+     "y": 520,
+     "at": "chữ Nôm còn phổ biến hơn",
+     "w": 560,
+     "rot": 3,
+     "size": 52
+    },
+    {
+     "k": "stamp",
+     "text": "CHƯA LAN RỘNG",
+     "x": 1450,
+     "y": 800,
+     "at": "không lan ra ngay",
+     "rot": -7,
+     "size": 70
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese alphabet\""
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Tên gọi chữ quốc ngữ xuất hiện trong tài liệu ít nhất từ năm một nghìn tám trăm sáu mươi bảy, khi học giả Trương Vĩnh Ký xuất bản sách. Năm một nghìn chín trăm lẻ sáu, theo sử gia Liam Kelley, vua Thành Thái ban chiếu cho cha mẹ chọn cho con học Hán văn hay chữ quốc ngữ. Năm một nghìn chín trăm mười, chính quyền thuộc địa Pháp áp dụng chữ quốc ngữ. Và từ thập niên một nghìn chín trăm hai mươi, người Việt chủ yếu dùng nó.",
+   "items": [
+    {
+     "k": "stamp",
+     "text": "1867",
+     "x": 360,
+     "y": 300,
+     "at": "một nghìn tám trăm sáu mươi bảy",
+     "rot": -5,
+     "size": 80
+    },
+    {
+     "k": "label",
+     "text": "Trương Vĩnh Ký xuất bản sách",
+     "x": 360,
+     "y": 430,
+     "at": "Trương Vĩnh Ký",
+     "rot": 0,
+     "size": 36,
+     "kind": "type"
+    },
+    {
+     "k": "stamp",
+     "text": "1906",
+     "x": 780,
+     "y": 600,
+     "at": "một nghìn chín trăm lẻ sáu",
+     "rot": 4,
+     "size": 80
+    },
+    {
+     "k": "label",
+     "text": "chiếu của vua Thành Thái",
+     "x": 780,
+     "y": 730,
+     "at": "vua Thành Thái",
+     "rot": 0,
+     "size": 36,
+     "kind": "type"
+    },
+    {
+     "k": "stamp",
+     "text": "1910",
+     "x": 1200,
+     "y": 300,
+     "at": "một nghìn chín trăm mười",
+     "rot": -4,
+     "size": 80
+    },
+    {
+     "k": "label",
+     "text": "chính quyền Pháp áp dụng",
+     "x": 1200,
+     "y": 430,
+     "at": "chính quyền thuộc địa Pháp",
+     "rot": 0,
+     "size": 36,
+     "kind": "type"
+    },
+    {
+     "k": "stamp",
+     "text": "1920s",
+     "x": 1580,
+     "y": 600,
+     "at": "thập niên một nghìn chín trăm hai mươi",
+     "rot": 5,
+     "size": 80
+    },
+    {
+     "k": "label",
+     "text": "người Việt chủ yếu dùng",
+     "x": 1580,
+     "y": 730,
+     "at": "chủ yếu dùng nó",
+     "rot": 0,
+     "size": 36,
+     "kind": "type"
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese alphabet\""
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Các sử gia còn tranh luận về vai trò của từng bên: chính quyền Pháp, triều Nguyễn, hay các trí thức Nam Kỳ. Video này chỉ nói điều các nguồn nhìn chung đồng ý: chữ quốc ngữ do các tu sĩ châu Âu đặt nền, và sau này trở thành chữ viết chính thức của Việt Nam.",
+   "items": [
+    {
+     "k": "stamp",
+     "text": "CÒN TRANH LUẬN",
+     "x": 960,
+     "y": 260,
+     "at": "còn tranh luận",
+     "rot": -5,
+     "size": 90
+    },
+    {
+     "k": "note",
+     "text": "ai đóng vai trò lớn nhất? Pháp · triều Nguyễn · trí thức Nam Kỳ",
+     "x": 960,
+     "y": 560,
+     "at": "chính quyền Pháp",
+     "w": 900,
+     "rot": 2,
+     "size": 48
+    },
+    {
+     "k": "note",
+     "text": "điều các nguồn đồng ý: các tu sĩ châu Âu đặt nền",
+     "x": 960,
+     "y": 840,
+     "at": "các tu sĩ châu Âu đặt nền",
+     "w": 900,
+     "rot": -2,
+     "size": 44
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese alphabet\"; \"Dictionarium Annamiticum Lusitanum et Latinum\""
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Tiếng Anh cũng từng đổi chính tả khi quyền lực đổi tay. Cuối thế kỷ mười hai, thói quen viết của người Pháp lấn sang, và tiếng Anh cổ chuyển thành tiếng Anh trung đại, như video về lịch sử tiếng Anh trên kênh đã kể.",
+   "items": [
+    {
+     "k": "word",
+     "en": "Old English",
+     "x": 520,
+     "y": 480,
+     "at": "tiếng Anh cổ",
+     "size": 84,
+     "rot": -2,
+     "vi": "đến thế kỷ XII"
+    },
+    {
+     "k": "word",
+     "en": "Middle English",
+     "x": 1380,
+     "y": 480,
+     "at": "tiếng Anh trung đại",
+     "size": 84,
+     "rot": 2,
+     "vi": "chính tả theo kiểu Pháp"
+    },
+    {
+     "k": "string",
+     "a": [
+      760,
+      500
+     ],
+     "b": [
+      1130,
+      500
+     ],
+     "at": "lấn sang"
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Old English Latin alphabet\""
+  },
+  {
+   "t": "chapter",
+   "n": 5,
+   "bg": "news",
+   "vo": "Chương năm. Cùng chữ, khác âm.",
+   "title": "Cùng chữ, khác âm",
+   "year": "ngày nay"
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Bây giờ là phần khiến người học tiếng Anh dễ vấp. Cùng một chữ cái, nhưng hai ngôn ngữ đọc khác nhau. Lấy chữ x. Trong tiếng Việt, x đọc gần như s, như trong xe. Còn trong tiếng Anh, x đọc là k-s, như trong box.",
+   "items": [
+    {
+     "k": "word",
+     "en": "x",
+     "x": 400,
+     "y": 450,
+     "at": "Lấy chữ x",
+     "size": 240,
+     "rot": -3
+    },
+    {
+     "k": "word",
+     "en": "xe",
+     "x": 960,
+     "y": 400,
+     "at": "như trong xe",
+     "size": 100,
+     "rot": 2,
+     "vi": "đọc gần như s"
+    },
+    {
+     "k": "word",
+     "en": "box",
+     "x": 1480,
+     "y": 520,
+     "at": "như trong box",
+     "size": 100,
+     "rot": -2,
+     "vi": "đọc k-s"
+    },
+    {
+     "k": "stamp",
+     "text": "CÙNG CHỮ · KHÁC ÂM",
+     "x": 960,
+     "y": 800,
+     "at": "khác nhau",
+     "rot": -5,
+     "size": 70
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese phonology\"; \"X\""
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Chữ d cũng vậy. Theo mô tả của Wikipedia về giọng Hà Nội, d, gi và r đều đọc giống nhau, là âm z. Âm d của tiếng Anh, trong từ dog, lại gần với chữ đ của tiếng Việt, chữ d có thêm một gạch ngang.",
+   "items": [
+    {
+     "k": "word",
+     "en": "d",
+     "x": 380,
+     "y": 450,
+     "at": "Chữ d",
+     "size": 230,
+     "rot": -3
+    },
+    {
+     "k": "label",
+     "text": "d · gi · r = âm z (giọng Hà Nội)",
+     "x": 1060,
+     "y": 300,
+     "at": "đều đọc giống nhau",
+     "rot": 0,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "word",
+     "en": "dog",
+     "x": 1380,
+     "y": 560,
+     "at": "trong từ dog",
+     "size": 100,
+     "rot": 2,
+     "vi": "âm d tiếng Anh"
+    },
+    {
+     "k": "word",
+     "en": "đ",
+     "x": 960,
+     "y": 700,
+     "at": "chữ đ của tiếng Việt",
+     "size": 130,
+     "rot": -2,
+     "vi": "gần với âm d tiếng Anh"
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese phonology\""
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Tiếng Việt còn có một thứ mà tiếng Anh không có: thanh điệu. Ở giọng chuẩn miền Bắc có sáu thanh, năm trong số đó được ghi bằng dấu trên nguyên âm. Cùng một âm, đổi thanh là đổi nghĩa. Tiếng Anh thì không đổi nghĩa bằng thanh điệu. Thay vào đó, nó dùng trọng âm và ngữ điệu, như lên giọng ở cuối câu hỏi.",
+   "items": [
+    {
+     "k": "stamp",
+     "text": "6 THANH",
+     "x": 420,
+     "y": 300,
+     "at": "sáu thanh",
+     "rot": -6,
+     "size": 96
+    },
+    {
+     "k": "word",
+     "en": "ma má mả mã mà mạ",
+     "x": 1200,
+     "y": 430,
+     "at": "Cùng một âm",
+     "size": 84,
+     "rot": 2,
+     "vi": "cùng một âm, đổi thanh là đổi nghĩa"
+    },
+    {
+     "k": "note",
+     "text": "tiếng Anh: trọng âm + ngữ điệu",
+     "x": 520,
+     "y": 700,
+     "at": "trọng âm và ngữ điệu",
+     "w": 620,
+     "rot": -2,
+     "size": 46
+    },
+    {
+     "k": "label",
+     "text": "How are you? ↗",
+     "x": 1300,
+     "y": 780,
+     "at": "lên giọng ở cuối câu hỏi",
+     "rot": 0,
+     "size": 60,
+     "kind": "red"
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese alphabet\"; \"Vietnamese phonology\""
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Cặp th mới là cái bẫy lớn nhất. Trong tiếng Việt, th ghi một âm t bật hơi, như trong thở. Còn trong tiếng Anh, th là hai âm khác: âm trong thin, và âm trong then, với đầu lưỡi đặt giữa hai hàm răng.",
+   "items": [
+    {
+     "k": "headline",
+     "text": "th: CÁI BẪY LỚN NHẤT",
+     "x": 960,
+     "y": 170,
+     "w": 1100,
+     "at": "cái bẫy lớn nhất",
+     "size": 64,
+     "rot": 0
+    },
+    {
+     "k": "word",
+     "en": "thở",
+     "x": 420,
+     "y": 500,
+     "at": "như trong thở",
+     "size": 110,
+     "rot": -3,
+     "vi": "âm t bật hơi"
+    },
+    {
+     "k": "word",
+     "en": "thin",
+     "x": 960,
+     "y": 560,
+     "at": "trong thin",
+     "size": 110,
+     "rot": 2,
+     "vi": "đầu lưỡi giữa hai hàm răng"
+    },
+    {
+     "k": "word",
+     "en": "then",
+     "x": 1480,
+     "y": 500,
+     "at": "trong then",
+     "size": 110,
+     "rot": -2,
+     "vi": "âm khác, cùng chữ th"
+    },
+    {
+     "k": "stamp",
+     "text": "3 ÂM · 1 CẶP CHỮ",
+     "x": 960,
+     "y": 860,
+     "at": "hai âm khác",
+     "rot": -5,
+     "size": 66
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese phonology\"; \"Digraph (orthography)\""
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Và còn một khác biệt không nằm ở chữ cái, mà ở cách ghép âm. Wikipedia ghi rằng trong tiếng Việt, chỉ có âm w mới ghép được với một phụ âm khác ở đầu âm tiết. Tiếng Anh thì có những cụm như s-t-r trong street. Đó có thể là một lý do khiến các cụm phụ âm tiếng Anh hay là thử thách với người Việt.",
+   "items": [
+    {
+     "k": "word",
+     "en": "street",
+     "x": 600,
+     "y": 450,
+     "at": "trong street",
+     "size": 130,
+     "rot": -2,
+     "vi": "s + t + r liền nhau"
+    },
+    {
+     "k": "stamp",
+     "text": "TIẾNG VIỆT: CHỈ w",
+     "x": 1400,
+     "y": 330,
+     "at": "chỉ có âm w",
+     "rot": -5,
+     "size": 60
+    },
+    {
+     "k": "note",
+     "text": "có thể là lý do cụm phụ âm tiếng Anh khó với người Việt",
+     "x": 1350,
+     "y": 700,
+     "at": "có thể là một lý do",
+     "w": 760,
+     "rot": 2,
+     "size": 44
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese phonology\""
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Và chính chữ quốc ngữ cũng không hoàn hảo. Wikipedia ghi rằng chữ viết được thiết kế từ nhiều thế kỷ trước, trong khi tiếng nói đã thay đổi. Vì vậy, các chữ khác nhau giờ đọc giống nhau: c, k, q cùng một âm, d, gi, r cùng một âm. Chữ viết nào cũng có những góc quanh co, không riêng tiếng Anh.",
+   "items": [
+    {
+     "k": "headline",
+     "text": "AI CŨNG CÓ GÓC QUANH CO",
+     "x": 960,
+     "y": 170,
+     "w": 1300,
+     "at": "không hoàn hảo",
+     "size": 60,
+     "rot": 0
+    },
+    {
+     "k": "label",
+     "text": "c · k · q → cùng một âm /k/",
+     "x": 600,
+     "y": 440,
+     "at": "c, k, q cùng một âm",
+     "rot": 0,
+     "size": 52,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "d · gi · r → cùng một âm (Hà Nội)",
+     "x": 1320,
+     "y": 560,
+     "at": "d, gi, r cùng một âm",
+     "rot": 0,
+     "size": 52,
+     "kind": "type"
+    },
+    {
+     "k": "note",
+     "text": "viết sao đọc vậy? Không hẳn — tiếng Việt cũng thế",
+     "x": 960,
+     "y": 840,
+     "at": "không riêng tiếng Anh",
+     "w": 860,
+     "rot": -2,
+     "size": 46
+    }
+   ],
+   "src": "Nguồn: Wikipedia \"Vietnamese alphabet\""
+  },
+  {
+   "t": "chapter",
+   "n": 6,
+   "bg": "news",
+   "vo": "Phần thưởng. Tấm bản đồ nối chữ Việt với âm tiếng Anh.",
+   "title": "Phần thưởng: bản đồ nối Việt–Anh",
+   "year": "bản đồ"
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Đây là tấm bản đồ. Nhóm một, bạn bè: ph và f, ng như trong sing, qu như trong queen, c và k như trong cat và kite. Nhóm hai, người lạ: nh và kh, hai âm mà tiếng Anh hầu như không có. Nhóm ba, kẻ mạo danh: x, d, th. Cùng chữ nhưng khác âm.",
+   "items": [
+    {
+     "k": "headline",
+     "text": "BẠN BÈ",
+     "x": 440,
+     "y": 170,
+     "w": 520,
+     "at": "Nhóm một",
+     "size": 64,
+     "rot": 0
+    },
+    {
+     "k": "label",
+     "text": "ph = f  ·  ng = sing",
+     "x": 440,
+     "y": 360,
+     "at": "ph và f",
+     "rot": 0,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "qu = queen",
+     "x": 440,
+     "y": 450,
+     "at": "qu như trong queen",
+     "rot": 0,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "c, k = cat, kite",
+     "x": 440,
+     "y": 540,
+     "at": "cat và kite",
+     "rot": 0,
+     "size": 44,
+     "kind": "type"
+    },
+    {
+     "k": "headline",
+     "text": "NGƯỜI LẠ",
+     "x": 960,
+     "y": 170,
+     "w": 520,
+     "at": "Nhóm hai",
+     "size": 64,
+     "rot": 0
+    },
+    {
+     "k": "label",
+     "text": "nh  ·  kh",
+     "x": 960,
+     "y": 380,
+     "at": "nh và kh",
+     "rot": 0,
+     "size": 56,
+     "kind": "type"
+    },
+    {
+     "k": "note",
+     "text": "tiếng Anh hầu như không có",
+     "x": 960,
+     "y": 560,
+     "at": "hầu như không có",
+     "w": 420,
+     "rot": -2,
+     "size": 38
+    },
+    {
+     "k": "headline",
+     "text": "KẺ MẠO DANH",
+     "x": 1480,
+     "y": 170,
+     "w": 560,
+     "at": "Nhóm ba",
+     "size": 64,
+     "rot": 0
+    },
+    {
+     "k": "label",
+     "text": "x  ·  d  ·  th",
+     "x": 1480,
+     "y": 380,
+     "at": "x, d, th",
+     "rot": 0,
+     "size": 56,
+     "kind": "red"
+    },
+    {
+     "k": "stamp",
+     "text": "CÙNG CHỮ · KHÁC ÂM",
+     "x": 1480,
+     "y": 640,
+     "at": "khác âm",
+     "rot": -6,
+     "size": 46
+    }
+   ],
+   "src": "Tổng hợp từ Wikipedia \"Vietnamese alphabet\", \"Vietnamese phonology\", \"Digraph (orthography)\""
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Cách dùng tấm bản đồ này rất đơn giản. Gặp một chữ mới trong tiếng Anh, hãy hỏi: nó thuộc nhóm nào? Nhóm bạn bè thì cứ đọc theo thói quen. Nhóm kẻ mạo danh thì dừng lại một nhịp, vì chính ở đó người Việt hay đọc nhầm nhất. Và bạn không cần học lại chữ cái, vì bạn đã biết sẵn chúng.",
+   "items": [
+    {
+     "k": "note",
+     "text": "gặp chữ mới → nó thuộc nhóm nào?",
+     "x": 960,
+     "y": 300,
+     "at": "nó thuộc nhóm nào",
+     "w": 860,
+     "rot": -2,
+     "size": 54
+    },
+    {
+     "k": "label",
+     "text": "bạn bè → đọc theo thói quen",
+     "x": 560,
+     "y": 600,
+     "at": "Nhóm bạn bè",
+     "rot": 0,
+     "size": 52,
+     "kind": "type"
+    },
+    {
+     "k": "label",
+     "text": "kẻ mạo danh → dừng một nhịp",
+     "x": 1360,
+     "y": 680,
+     "at": "dừng lại một nhịp",
+     "rot": 0,
+     "size": 52,
+     "kind": "red"
+    },
+    {
+     "k": "stamp",
+     "text": "ĐÃ BIẾT SẴN CHỮ CÁI",
+     "x": 960,
+     "y": 880,
+     "at": "đã biết sẵn",
+     "rot": -4,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "t": "board",
+   "bg": "news",
+   "vo": "Hồ sơ khép lại ở đây. Một bảng chữ cái đã đi từ Rome tới Kent, rồi tới Hội An. Hai ngôn ngữ ấy nhận chữ từ cùng một nguồn, nên khi học tiếng Anh, bạn không bắt đầu từ con số không. Nếu video này hữu ích, hãy đăng ký kênh để xem tiếp những hồ sơ ngôn ngữ khác.",
+   "items": [
+    {
+     "k": "label",
+     "text": "Rome → Kent → Hội An",
+     "x": 960,
+     "y": 360,
+     "at": "từ Rome tới Kent",
+     "rot": 0,
+     "size": 70,
+     "kind": "type"
+    },
+    {
+     "k": "note",
+     "text": "không bắt đầu từ con số không",
+     "x": 960,
+     "y": 600,
+     "at": "con số không",
+     "w": 760,
+     "rot": -2,
+     "size": 56
+    },
+    {
+     "k": "label",
+     "text": "Đăng ký kênh Tiếng Anh Không Khó",
+     "x": 960,
+     "y": 840,
+     "at": "hãy đăng ký kênh",
+     "rot": 0,
+     "size": 40,
+     "kind": "red"
+    }
+   ]
+  },
+  {
+   "t": "end",
+   "bg": "news",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Nhớ Cùng Chữ Khác Âm.",
+   "line1": "Học Tiếng Anh Không Khó,",
+   "line2": "Chỉ Cần Nhớ Cùng Chữ Khác Âm",
+   "pause_before": 1.4
+  }
+ ]
+}

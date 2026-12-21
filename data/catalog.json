@@ -572,5 +572,24 @@
   },
   "file": "how-are-you-tra-loi-sao-khong-chi-nhu-im-fine-short.mp4",
   "duration": 66.3
+ },
+ {
+  "id": "2026-12-26-qn",
+  "date": "2026-12-26",
+  "kind": "video",
+  "topic": "Chữ quốc ngữ ra đời và các mối liên kết Việt–Anh (tài liệu, giấy craft cũ, không intro)",
+  "keyword": "chữ quốc ngữ ra đời như thế nào",
+  "title": "Chữ quốc ngữ ra đời như thế nào? Vì sao giống tiếng Anh?",
+  "motherVideo": null,
+  "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Nhớ Cùng Chữ Khác Âm.",
+  "visual": {
+   "kit": "giấy craft cũ kiểu sổ tay du lịch cổ, thẻ giấy ghim dây",
+   "music": "modern"
+  },
+  "file": "chu-quoc-ngu-ra-doi-nhu-the-nao-vi-sao-giong-tieng-anh.mp4",
+  "duration": 622.84,
+  "noIntro": true,
+  "reward": "bản đồ nối Việt–Anh",
+  "status": "made, chưa chốt ngày đăng"
  }
 ]
