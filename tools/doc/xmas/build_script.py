@@ -91,7 +91,7 @@ board('parch', "Nhân tiện, hôm nay, hai mươi bốn tháng mười hai, ti�
 # ---------- CHẶNG 2 ----------
 chapter(2, 'parch', "Chặng hai. Vì sao là ngày hai mươi lăm tháng mười hai?", 'Vì sao là ngày 25/12?', '354')
 board('parch', "Câu hỏi đầu tiên là: Chúa Giê-su sinh ngày nào? Câu trả lời trung thực là không ai biết. Các sách Phúc âm không ghi ngày sinh, và các sử gia cũng chưa thống nhất.", [
-    P('bible', 640, 460, 520, 'Các sách Phúc âm', rot=-2, cap='Kinh Thánh Gutenberg', fix='pin'),
+    P('bible', 640, 500, 380, 'Các sách Phúc âm', rot=-2, cap='Kinh Thánh Gutenberg', fix='pin'),
     S('KHÔNG GHI NGÀY SINH', 1380, 330, 'không ghi ngày sinh', rot=-6, size=56),
     N('các sử gia chưa thống nhất', 1380, 650, 'chưa thống nhất', w=520, rot=3, size=48),
 ], src='Nguồn: National Geographic, "How Christmas has evolved over centuries"')
@@ -103,7 +103,7 @@ board('parch', "Một trong những văn bản sớm nhất còn lại ghi ngày
 ], src='Nguồn: Wikipedia "Chronograph of 354" (Furius Dionysius Filocalus)')
 board('parch', "Giả thuyết thứ nhất: ngày này trùng với một lễ của người La Mã. Chính cuốn lịch ấy cũng ghi, cùng ngày hai mươi lăm tháng mười hai, lễ sinh nhật của Mặt Trời Bất Khuất, tức Sol Invictus. Một số học giả cho rằng giáo hội chọn ngày này để thay cho lễ cũ.", [
     S('GIẢ THUYẾT 1', 330, 230, 'Giả thuyết thứ nhất', rot=-6, size=56),
-    P('aurelian', 560, 500, 360, 'Mặt Trời Bất Khuất', rot=-3, cap='tiền xu La Mã', fix='pin'),
+    P('aurelian', 560, 500, 520, 'Mặt Trời Bất Khuất', rot=-3, cap='đồng aureus của Aurelian', fix='pin'),
     W('Sol Invictus', 1250, 330, 'Sol Invictus', vi='Mặt Trời Bất Khuất', size=96, rot=2),
     N('trùng ngày 25/12 trong cùng cuốn lịch', 1250, 650, 'cùng ngày', w=560, rot=-2, size=44),
 ], src='Nguồn: Wikipedia "Sol Invictus"; National Geographic')
@@ -147,7 +147,7 @@ board('news', "Người Hà Lan gọi ông là Sinterklaas, một cách nói rú
 ], src='Nguồn: PBS NewsHour, "From St. Nick to Santa to Kris Kringle"')
 board('news', "Nhiều người nghĩ bộ đồ đỏ của ông là do một hãng nước ngọt nghĩ ra. Đó là huyền thoại. Họa sĩ Thomas Nast đã vẽ ông mặc đồ đỏ từ khoảng năm một nghìn tám trăm sáu mươi chín, hơn bốn mươi năm trước quảng cáo nổi tiếng ấy.", [
     S('HUYỀN THOẠI?', 460, 260, 'huyền thoại', rot=-8, size=84),
-    P('nast', 1000, 540, 520, 'Thomas Nast', rot=2, cap='Thomas Nast · Harper\'s Weekly', fix='pin'),
+    P('nast', 1000, 540, 380, 'Thomas Nast', rot=2, cap='Santa của Nast · 1863', fix='pin'),
     ST('1869', 'Nast vẽ Santa mặc đồ đỏ', 1560, 400, 'một nghìn tám trăm sáu mươi chín'),
     N('quảng cáo nước ngọt: đầu thập niên 1930', 480, 700, 'quảng cáo nổi tiếng', w=520, rot=-3, size=42),
 ], src='Nguồn: Coca-Cola Company, "The definitive history of Santa Claus"; PBS NewsHour')
@@ -161,7 +161,7 @@ board('news', "Ở Anh, ông còn một cái tên khác: Father Christmas, nghĩ
 # ---------- CHẶNG 4 ----------
 chapter(4, 'parch', "Chặng bốn. Khi Giáng sinh bị cấm.", 'Khi Giáng sinh bị cấm', '1647')
 board('parch', "Có thời, Giáng sinh từng bị cấm. Theo nhiều nguồn, năm một nghìn sáu trăm bốn mươi bảy, Quốc hội nước Anh, khi ấy do những người Thanh giáo, tức Puritan, nắm quyền, ra luật không mừng lễ Giáng sinh nữa. Họ cho rằng ngày này không có căn cứ trong Kinh Thánh và quá phóng túng.", [
-    P('father_christmas', 620, 480, 520, 'Quốc hội nước Anh', rot=-2, cap='truyền đơn 1646 "xét xử" ông Giáng sinh', fix='pin'),
+    P('cromwell', 620, 480, 420, 'Quốc hội nước Anh', rot=-2, cap='Oliver Cromwell · Thanh giáo', fix='pin'),
     S('BỊ CẤM · 1647', 1380, 300, 'năm một nghìn sáu trăm bốn mươi bảy', rot=-7, size=70),
     W('Puritan', 1380, 560, 'Thanh giáo', vi='Thanh giáo · Anh thế kỷ 17', size=84, rot=2),
 ], src='Nguồn: Christian History Institute; History.com (một số nguồn ghi năm 1643)')
@@ -175,19 +175,18 @@ board('parch', "Ở Massachusetts, bên kia đại dương, một đạo luật 
 # ---------- CHẶNG 5 ----------
 chapter(5, 'parch', "Chặng năm. Giáng sinh thời Victoria.", 'Giáng sinh thời Victoria', '1843')
 board('parch', "Năm một nghìn tám trăm bốn mươi ba là một năm đáng nhớ. Nhà văn Charles Dickens xuất bản A Christmas Carol, kể về ông lão keo kiệt tên là Scrooge.", [
-    P('carol_title', 560, 480, 400, 'A Christmas Carol', rot=-3, cap='A Christmas Carol · 1843', fix='pin'),
+    P('dickens', 560, 500, 360, 'A Christmas Carol', rot=-3, cap='Charles Dickens · ảnh 1867', fix='pin'),
     S('1843', 1380, 260, 'một nghìn tám trăm bốn mươi ba', rot=-8, size=100),
     W('Scrooge', 1330, 520, 'Scrooge', vi='ông lão keo kiệt', size=110, rot=2),
-    P('scrooge', 1480, 760, 280, 'ông lão keo kiệt', rot=-3, cap='minh họa John Leech'),
 ], src='Nguồn: English Heritage; V&A')
 board('parch', "Cũng trong năm ấy, ông Henry Cole ở London cho in một nghìn tấm thiệp Giáng sinh đầu tiên, do họa sĩ John Callcott Horsley thiết kế. Từ đó thói quen gửi thiệp lan dần ra.", [
-    P('cole_card', 620, 470, 560, 'tấm thiệp Giáng sinh đầu tiên', rot=2, cap='thiệp Giáng sinh 1843', fix='pin'),
+    P('cole_card', 620, 490, 380, 'tấm thiệp Giáng sinh đầu tiên', rot=2, cap='thiệp Giáng sinh · Prang 1881', fix='pin'),
     ST('1.000', 'tấm thiệp được in', 1380, 340, 'một nghìn tấm thiệp'),
     L('thiết kế: J. C. Horsley', 1380, 600, 'Horsley', size=42),
     N('thói quen gửi thiệp lan ra', 1400, 760, 'lan dần ra', w=520, rot=-2, size=44),
 ], src='Nguồn: V&A, "The first Christmas card"')
 board('parch', "Còn cây thông thì sao? Cụm từ Christmas tree xuất hiện trong tiếng Anh Mỹ từ khoảng năm một nghìn tám trăm ba mươi lăm, dịch từ tiếng Đức Weihnachtsbaum, nghĩa là cây Giáng sinh.", [
-    P('tree1848', 600, 480, 500, 'cây thông', rot=-2, cap='cây Giáng sinh · tranh in thế kỷ 19', fix='pin'),
+    P('tree1848', 600, 500, 380, 'cây thông', rot=-2, cap='Winslow Homer · 1858', fix='pin'),
     W('Christmas tree', 1350, 330, 'Christmas tree', size=84, rot=2),
     W('Weihnachtsbaum', 1350, 560, 'Weihnachtsbaum', vi='tiếng Đức · cây Giáng sinh', size=60, rot=-2),
     L('từ khoảng 1835', 1350, 760, 'ba mươi lăm', size=50, kind='red'),

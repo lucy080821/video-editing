@@ -67,13 +67,13 @@ def noise(w, h, scale, amp):
 def parchment():
     W, H = 1920, 1080
     base = np.zeros((H, W, 3), np.float32); base[:] = (226, 206, 165)
-    n = noise(W, H, 180, 14) + noise(W, H, 40, 7) + noise(W, H, 3, 5)
+    n = noise(W, H, 180, 6) + noise(W, H, 40, 4) + noise(W, H, 3, 5)
     base += n[..., None] * np.array([1, 0.92, 0.75])
     yy, xx = np.mgrid[0:H, 0:W]
     r = np.hypot((xx - W / 2) / (W / 2), (yy - H / 2) / (H / 2))
     base *= (1 - 0.32 * np.clip(r - 0.45, 0, 1) ** 1.4)[..., None]
     blot = noise(W, H, 260, 1.0)  # vết ố loang
-    base *= (1 - 0.07 * np.clip(blot - 0.6, 0, 2))[..., None]
+    base *= (1 - 0.03 * np.clip(blot - 0.6, 0, 2))[..., None]
     fib = noise(W, H, 2, 1.0)  # sợi giấy
     base += (fib * 3)[..., None]
     for y in range(120, H, 64):  # dòng kẻ mực nâu nhạt
@@ -85,7 +85,7 @@ def parchment():
 def newspaper():  # giấy kraft nâu cũ (bìa sổ tay)
     W, H = 1920, 1080
     base = np.zeros((H, W, 3), np.float32); base[:] = (196, 158, 112)
-    base += (noise(W, H, 220, 12) + noise(W, H, 30, 6) + noise(W, H, 2, 7))[..., None] * np.array([1, .9, .7])
+    base += (noise(W, H, 220, 5) + noise(W, H, 30, 3) + noise(W, H, 2, 7))[..., None] * np.array([1, .9, .7])
     yy, xx = np.mgrid[0:H, 0:W]
     for fx in (0.18, 0.51, 0.83):  # nếp gấp
         base *= (1 - np.exp(-((xx - W * fx) ** 2) / 260) * 0.09)[..., None]

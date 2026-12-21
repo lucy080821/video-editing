@@ -56,5 +56,5 @@
 ## 5. Tiến độ dựng (cập nhật 21/12/2026)
 
 - Kịch bản 42 cảnh, giọng đọc, nhạc đã tạo.
-- Đang chờ tải ảnh tư liệu (Wikimedia đang giới hạn tốc độ).
-- Chưa dựng hình, chưa làm thumbnail, chưa làm SEO.
+- Đã dựng xong video 10:28, thumbnail, phụ đề, SEO (21/12/2026). Ảnh từ AIC và The Met (CC0) + 2 ảnh Wikimedia.
+

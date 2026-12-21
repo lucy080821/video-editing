@@ -253,7 +253,7 @@
   {
    "date": "2026-12-24",
    "kind": "video",
-   "status": "approved",
+   "status": "done",
    "approvedAt": "2026-12-21",
    "approvedVia": "anh Tuấn chốt trong phiên chat (trả lời câu hỏi chi tiết)",
    "category": "Nguồn gốc & văn hóa",
@@ -263,7 +263,8 @@
    "style": "giấy craft cũ, sổ tay du lịch cổ",
    "brief": "data/briefs/2026-12-24-nguon-goc-giang-sinh.md",
    "noIntro": true,
-   "note": "Đăng 24/12 (thứ 5). Không ghép intro. Chúc Giáng sinh ở đầu và cuối video. Dài từ 10 phút."
+   "note": "Đăng 24/12 (thứ 5). Không ghép intro. Chúc Giáng sinh ở đầu và cuối video. Dài từ 10 phút.",
+   "doneAt": "2026-12-21"
   }
  ]
 }
