@@ -248,11 +248,20 @@ board('news', "Một câu hỏi nhỏ: nên viết Merry Christmas hay Happy Chr
     W('Merry Xmas', 480, 640, 'Merry Xmas hay', vi='tin nhắn, thiệp', size=84, rot=2),
     W("Season's Greetings", 1380, 640, "Season's Greetings", vi='thiệp trang trọng', size=76, rot=-2),
 ], src='Nguồn: FPT Shop, "Merry Christmas nghĩa là gì"; Cambridge Dictionary')
-board('news', "Cuối cùng, cách viết thiệp. Một tấm thiệp tiếng Anh thường có bốn phần. Một, lời chào, như Dear Mai. Hai, lời chúc, như Merry Christmas and a Happy New Year. Ba, một câu riêng cho người nhận. Bốn, lời ký, như With love, rồi tên bạn.", [
-    N('1 · Dear Mai,', 480, 300, 'Một, lời chào', w=480, rot=-3, size=52),
+board('news', "Cuối cùng, cách viết thiệp. Một tấm thiệp tiếng Anh thường có bốn phần. Một, lời chào, như Dear Lucy. Hai, lời chúc, như Merry Christmas and a Happy New Year. Ba, một câu riêng cho người nhận. Bốn, lời ký, như With love, rồi tên bạn.", [
+    N('1 · Dear Lucy,', 480, 300, 'Một, lời chào', w=480, rot=-3, size=52),
     N('2 · Merry Christmas and a Happy New Year!', 1360, 330, 'Hai, lời chúc', w=640, rot=2, size=48),
     N('3 · một câu riêng cho người nhận', 480, 640, 'Ba, một câu riêng', w=560, rot=2, size=48),
     N('4 · With love, (tên bạn)', 1360, 660, 'Bốn, lời ký', w=520, rot=-3, size=52),
+])
+board('news', "Bây giờ, mình cùng viết một tấm thiệp gửi người thân, tên là Lucy. Dòng đầu: Dear Lucy, nghĩa là Lucy thân mến. Dòng hai: Merry Christmas and a Happy New Year, chúc mừng Giáng sinh và năm mới. Dòng ba: Thank you for always being there for me, cảm ơn vì luôn ở bên cạnh mình. Dòng bốn: Wishing you peace, joy and good health, chúc Lucy bình yên, vui vẻ và khỏe mạnh. Dòng cuối: With love, rồi tên bạn.", [
+    {'k': 'greeting', 'x': 960, 'y': 470, 'w': 1180, 'rot': -1, 'at': 'viết một tấm thiệp', 'lines': [
+        {'t': 'Dear Lucy,', 'at': 'Dòng đầu'},
+        {'t': 'Merry Christmas and a Happy New Year!', 'at': 'Dòng hai'},
+        {'t': 'Thank you for always being there for me.', 'at': 'Dòng ba'},
+        {'t': 'Wishing you peace, joy and good health.', 'at': 'Dòng bốn'},
+        {'t': 'With love,  (tên bạn)', 'at': 'Dòng cuối'}]},
+    L('thiệp gửi người thân: Lucy', 960, 130, 'người thân', size=46, kind='red'),
 ])
 board('news', "Ba mẫu để bạn chép. Gửi bạn bè: Merry Christmas, my friend! Wishing you a year full of joy. Gửi đồng nghiệp: Season's Greetings, and best wishes for the New Year. Gửi gia đình: Merry Christmas! Love you always.", [
     N('Bạn bè: Merry Christmas, my friend! Wishing you a year full of joy.', 480, 400, 'Gửi bạn bè', w=520, rot=-3, size=40),

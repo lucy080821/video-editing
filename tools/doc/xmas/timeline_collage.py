@@ -58,7 +58,7 @@ def collect(o, i, acc):
 
 sfx = []
 KS = {'photo': ('paper', .55), 'label': ('type', .32), 'word': ('paper', .45), 'stamp': ('stamp', .55), 'string': ('pin', .5),
-      'note': ('tape', .42), 'headline': ('paper', .5), 'card': ('paper', .5), 'cross': ('scribble', .45), 'stat': ('stamp', .5), 'arrow': ('marker', .4)}
+      'note': ('tape', .42), 'headline': ('paper', .5), 'card': ('paper', .5), 'cross': ('scribble', .45), 'stat': ('stamp', .5), 'greeting': ('paper', .5), 'arrow': ('marker', .4)}
 for i, s in enumerate(scenes):
     acc = []
     collect(s, i, acc)
@@ -76,6 +76,7 @@ for i, s in enumerate(scenes):
         if k in KS: ev.append((it['at'], *KS[k]))
         if k == 'word': ev.append((it.get('hl_at', it['at'] + 0.35), 'marker', .4))
         if k == 'string': ev.append((it['at'] + 0.33, 'pin', .4))
+        for l in it.get('lines', []): ev.append((l['at'], 'type', .3))
         for sub in it.get('bars', []) + it.get('slices', []): ev.append((sub['at'], 'paper', .4))
     last = -9
     for v, name, vol in sorted(ev):
