@@ -290,56 +290,69 @@
    "hook": "Hamburger không có ham: vậy ham ở đâu ra?"
   },
   {
+   "kind": "reel",
+   "status": "done",
+   "approvedAt": "2026-12-21",
+   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời",
+   "noReward": true,
    "date": "2026-12-23",
-   "kind": "reel",
-   "status": "approved",
-   "approvedAt": "2026-12-20",
-   "approvedVia": "anh Tuấn chốt trong phiên chat",
-   "topic": "Chữ W đọc là double U",
-   "primaryKeyword": "chữ w đọc là gì",
-   "brief": "data/briefs/keyword-research-2026-12-21.md",
-   "noReward": true,
-   "style": "bảo tàng chữ cái/hộp sắp chữ",
-   "hook": "W sao đọc là double U mà không phải double V?"
+   "topic": "How are you trả lời sao?",
+   "primaryKeyword": "how are you trả lời sao"
   },
   {
+   "kind": "reel",
+   "status": "approved",
+   "approvedAt": "2026-12-21",
+   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời",
+   "noReward": true,
    "date": "2026-12-24",
-   "kind": "reel",
-   "status": "approved",
-   "approvedAt": "2026-12-20",
-   "approvedVia": "anh Tuấn chốt trong phiên chat",
-   "topic": "Xmas: chữ X là gì",
-   "primaryKeyword": "xmas là gì",
-   "brief": "data/briefs/keyword-research-2026-12-21.md",
-   "noReward": true,
-   "style": "thiệp Giáng sinh",
-   "hook": "Xmas có phải bỏ Chúa? Chữ X là chữ gì?"
+   "topic": "Từ chối sếp khéo bằng tiếng Anh: 3 câu",
+   "primaryKeyword": "cách từ chối khéo bằng tiếng anh",
+   "note": "Mẫu câu phải đối chiếu từ điển (Cambridge/Merriam-Webster/Oxford/Wiktionary) và dẫn nguồn khi làm; mỗi reel một bộ hình khác."
   },
   {
+   "kind": "reel",
+   "status": "approved",
+   "approvedAt": "2026-12-21",
+   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời",
+   "noReward": true,
    "date": "2026-12-25",
-   "kind": "reel",
-   "status": "approved",
-   "approvedAt": "2026-12-20",
-   "approvedVia": "anh Tuấn chốt trong phiên chat",
-   "topic": "Santa Claus từ tên một vị thánh",
-   "primaryKeyword": "ông già noel tiếng anh là gì",
-   "brief": "data/briefs/keyword-research-2026-12-21.md",
-   "noReward": true,
-   "style": "bản đồ bay/bưu điện",
-   "hook": "Santa Claus đến từ tên một vị thánh"
+   "topic": "Sorry hay Excuse me? Xin lỗi bằng tiếng Anh",
+   "primaryKeyword": "xin lỗi bằng tiếng anh",
+   "note": "Mẫu câu phải đối chiếu từ điển (Cambridge/Merriam-Webster/Oxford/Wiktionary) và dẫn nguồn khi làm; mỗi reel một bộ hình khác."
   },
   {
-   "date": "2026-12-26",
    "kind": "reel",
    "status": "approved",
-   "approvedAt": "2026-12-20",
-   "approvedVia": "anh Tuấn chốt trong phiên chat",
-   "topic": "SOS không phải Save Our Souls",
-   "primaryKeyword": "sos nghĩa là gì",
-   "brief": "data/briefs/keyword-research-2026-12-21.md",
+   "approvedAt": "2026-12-21",
+   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời",
    "noReward": true,
-   "style": "điện tín Morse",
-   "hook": "SOS không phải viết tắt của Save Our Souls"
+   "date": "2026-12-26",
+   "topic": "Khen đồng nghiệp bằng tiếng Anh thay vì Good",
+   "primaryKeyword": "cách khen bằng tiếng anh",
+   "note": "Mẫu câu phải đối chiếu từ điển (Cambridge/Merriam-Webster/Oxford/Wiktionary) và dẫn nguồn khi làm; mỗi reel một bộ hình khác."
+  },
+  {
+   "kind": "reel",
+   "status": "approved",
+   "approvedAt": "2026-12-21",
+   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời",
+   "noReward": true,
+   "date": "2026-12-27",
+   "topic": "Không nghe kịp trong cuộc họp: 3 câu cứu bạn",
+   "primaryKeyword": "họp bằng tiếng anh",
+   "note": "Mẫu câu phải đối chiếu từ điển (Cambridge/Merriam-Webster/Oxford/Wiktionary) và dẫn nguồn khi làm; mỗi reel một bộ hình khác."
+  },
+  {
+   "kind": "reel",
+   "status": "approved",
+   "approvedAt": "2026-12-21",
+   "approvedVia": "anh Tuấn chốt trong phiên chat: reel đợt này đánh vào tiếng Anh giao tiếp, bắt đầu từ how are you trả lời",
+   "noReward": true,
+   "date": "2026-12-28",
+   "topic": "Câu nói với khách hàng thay vì Wait",
+   "primaryKeyword": "tiếng anh giao tiếp với khách hàng",
+   "note": "Mẫu câu phải đối chiếu từ điển (Cambridge/Merriam-Webster/Oxford/Wiktionary) và dẫn nguồn khi làm; mỗi reel một bộ hình khác."
   }
  ]
 }
