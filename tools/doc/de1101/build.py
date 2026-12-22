@@ -55,9 +55,8 @@ if (OUT/'alignment.json').exists():
     T = lambda ci: ST[min(ci, len(ST)-1)]
 else:
     total = len(full) / 15.0; T = lambda ci: ci / 15.0
-subprocess.run(['node','render_states.js',str(OUT/'states_in.json'),str(OUT/'img')]) if False else None
 json.dump({'scenes': [{'id': s['id'], 'top': s['top'], 'top2': s['top2'], 'blocks': s['blocks']} for s in scenes]}, open(OUT/'states_in.json','w'), ensure_ascii=False)
-run(['node','render_states.js',str(OUT/'states_in.json'),str(OUT/'img')])
+if not (OUT/'img'/'boxes.json').exists(): run(['node','render_states.js',str(OUT/'states_in.json'),str(OUT/'img')])  # xoá thư mục img để dựng lại hình
 boxes = json.load(open(OUT/'img'/'boxes.json'))
 sfx_events = []  # (time, file)
 vids = []
@@ -94,18 +93,26 @@ for i, s in enumerate(scenes):
     fc.append(f"{prev}format=yuv420p[vout]")
     outp = OUT / f"sc_{i:03d}.mp4"
     cmd += ['-filter_complex', ';'.join(fc), '-map','[vout]','-t',f'{D:.3f}','-r',str(FPS),'-c:v','libx264','-preset','veryfast','-crf','20', str(outp)]
-    run(cmd); vids.append(outp); sfx_events.append((t0, 'whoosh'))
+    if not outp.exists(): run(cmd)  # xoá sc_*.mp4 để dựng lại cảnh
+    vids.append(outp); sfx_events.append((t0, 'whoosh'))
     print('scene', s['id'], f'{D:.1f}s', len(inputs)-1, 'states')
 (OUT/'v.txt').write_text(''.join(f"file '{v.name}'\n" for v in vids))
 run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',str(OUT/'v.txt'),'-c','copy',str(OUT/'silent.mp4')])
-# audio: voice + sfx
+# audio: voice + sfx (trộn bằng numpy để tránh hàng trăm input ffmpeg)
 if (OUT/'voice.mp3').exists():
-    ins = ['-i', str(OUT/'voice.mp3')]; fl = []; mix = ['[0:a]volume=1.0[va]']; lab = ['[va]']
-    for j, (t, f) in enumerate(sfx_events):
-        ins += ['-i', f'sfx/{f}.mp3']; ms = int(t*1000)
-        fl.append(f"[{j+1}:a]volume={0.5 if f=='marker' else 0.35},adelay={ms}|{ms}[s{j}]"); lab.append(f'[s{j}]')
-    fg = ';'.join(mix + fl + [''.join(lab) + f"amix=inputs={len(lab)}:normalize=0:dropout_transition=0,alimiter=limit=0.95[a]"])
-    run(['ffmpeg','-v','error','-y'] + ins + ['-filter_complex', fg, '-map','[a]','-c:a','aac','-b:a','160k', str(OUT/'mix.m4a')])
+    import numpy as np
+    SR = 44100
+    def load(f):
+        raw = subprocess.check_output(['ffmpeg','-v','error','-i',f'../../sfx/{f}.mp3','-f','f32le','-ac','1','-ar',str(SR),'-'])
+        return np.frombuffer(raw, dtype=np.float32)
+    S = {'marker': load('marker') * 0.5, 'whoosh': load('whoosh') * 0.35}
+    buf = np.zeros(int((total + 3) * SR), dtype=np.float32)
+    for t, f in sfx_events:
+        i = int(t * SR); x = S[f][:len(buf) - i]; buf[i:i + len(x)] += x
+    import wave
+    with wave.open(str(OUT/'sfx.wav'), 'wb') as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(buf, -1, 1) * 32767).astype('<i2').tobytes())
+    run(['ffmpeg','-v','error','-y','-i',str(OUT/'voice.mp3'),'-i',str(OUT/'sfx.wav'),'-filter_complex','[0:a]aresample=44100,aformat=channel_layouts=mono[v];[v][1:a]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.95[a]','-map','[a]','-c:a','aac','-b:a','160k',str(OUT/'mix.m4a')])
     run(['ffmpeg','-v','error','-y','-i',str(OUT/'silent.mp4'),'-i',str(OUT/'mix.m4a'),'-c:v','copy','-c:a','copy','-shortest',str(OUT/'body.mp4')])
     print('body.mp4', round(dur(OUT/'body.mp4'),1), 's')
 else:
