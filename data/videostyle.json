@@ -8,7 +8,8 @@
   "Hình chuyển động liên tục: không để một khung đứng yên quá 4–5 giây; mỗi câu đọc có ít nhất một chuyển động khớp lời (chip trượt, tô vàng, dấu tick...).",
   "Đa dạng hình minh họa và hiệu ứng giữa các phần, không lặp đúng một cảnh suốt video.",
   "Thumbnail cũng dùng nền bảng phấn xanh + khung gỗ, chữ phấn to, từ khóa vàng, con dấu SAI/ĐÚNG.",
-  "Ghi style:\"chalkboard\" và trường visual (kit, palette, animations, transitions, images, fonts, music) vào document video."
+  "Ghi style:\"chalkboard\" và trường visual (kit, palette, animations, transitions, images, fonts, music) vào document video.",
+  "HOOK LUÂN PHIÊN (anh Tuấn chốt 16/12/2026): mỗi video/reel phải đổi kiểu hook, không trùng và không lặp style. Trước khi viết, đọc visual.hook và 10 mục gần nhất trong data/catalog.json; KHÔNG dùng lại kiểu hook, mẫu câu mở đầu hay cấu trúc 'Đừng đọc/viết X nữa!' của 10 video gần nhất. Xoay các kiểu: câu hỏi gây tò mò, nghịch lý, đố vui đếm ngược, tình huống/nhân vật, con số có nguồn thật, nghe-đoán, thử thách, bóc mẹo sai, kể chuyện mở; đổi cả cách hình/âm mở đầu. Vẫn giữ: từ khóa chính trong 3 giây đầu (reel) / 15 giây đầu (video dài), không bịa số liệu. Ghi kiểu hook vào visual.hook của catalog để lần sau đối chiếu."
  ],
  "look": {
   "animations": [
