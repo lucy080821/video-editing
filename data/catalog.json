@@ -592,5 +592,27 @@
   "reward": "bản đồ nối Việt–Anh + 2 ví dụ (photo, box)",
   "status": "made, chưa chốt ngày đăng",
   "logo": "góc phải trên + logo lớn giữa cảnh cuối"
+ },
+ {
+  "id": "2026-12-23-reel",
+  "date": "2026-12-23",
+  "kind": "reel",
+  "topic": "Từ chối khéo sếp bằng tiếng Anh: I'm afraid I can't / I'd love to, but I'm swamped with work / Unfortunately, I can't take that on today; mẹo thêm đề nghị khác",
+  "keyword": "cách từ chối khéo bằng tiếng anh",
+  "title": "Cách từ chối khéo bằng tiếng Anh: 3 câu lịch sự #shorts",
+  "motherVideo": null,
+  "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Mở Bằng: I'm Afraid.",
+  "visual": {
+   "kit": "bảng ghim bần: giấy note dán nhiều màu, ghim đỏ, băng keo, nhãn trắng",
+   "story": "sếp nhắn → ba note câu từ chối → mẹo thêm đề nghị khác",
+   "music": "office comedy pizzicato 112 BPM",
+   "transitions": "crack, belt, page, zoom, slide, iris"
+  },
+  "sources": [
+   "Cambridge: I'm afraid, love, unfortunately",
+   "Merriam-Webster: swamp (verb)"
+  ],
+  "file": "cach-tu-choi-kheo-bang-tieng-anh-3-cau-lich-su-short.mp4",
+  "duration": 72.28
  }
 ]

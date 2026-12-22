@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-23-reel",
+ "title": "Cách từ chối khéo bằng tiếng Anh: 3 câu lịch sự #shorts",
+ "music_prompt": "Upbeat quirky office comedy background music, pizzicato strings, light clapping, bouncy bass, playful and bright, 112 BPM, no vocals, quiet background",
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Sếp nhờ làm thêm việc, mà bạn chỉ biết nói No? Cách từ chối khéo bằng tiếng Anh thật ra rất đơn giản. Mình có ba câu lịch sự, nghe là sếp hiểu ngay.",
+   "kw": "TỪ CHỐI KHÉO BẰNG TIẾNG ANH",
+   "boss": "Can you take this on today?",
+   "boss_at": "Sếp nhờ",
+   "old": "No.",
+   "old_at": "chỉ biết nói",
+   "tag_at": "Cách từ chối khéo",
+   "tips_at": "ba câu lịch sự"
+  },
+  {
+   "t": "opt",
+   "vo": "Câu một: I'm afraid I can't. Cambridge ghi I'm afraid dùng để báo tin không vui hoặc không đồng ý một cách lịch sự, và xếp ở trình độ A2.",
+   "n": "1",
+   "phrase": "I'm afraid I can't.",
+   "phrase_at": "I'm afraid I can't",
+   "vi": "Rất tiếc, mình không làm được",
+   "vi_at": "Cambridge ghi",
+   "lvl": "A2 · báo tin không vui một cách lịch sự",
+   "lvl_at": "trình độ A2",
+   "src": "Cambridge Dictionary “I'm afraid”"
+  },
+  {
+   "t": "opt",
+   "vo": "Câu hai: I'd love to, but I'm swamped with work. Cambridge ghi I'd love dùng để nói bạn rất muốn điều gì. Còn Merriam-Webster giải thích swamped with work là bị quá nhiều việc ập đến.",
+   "n": "2",
+   "phrase": "I'd love to, but I'm swamped with work.",
+   "phrase_at": "I'd love to, but I'm swamped",
+   "vi": "Mình muốn lắm, nhưng đang ngập việc",
+   "vi_at": "Merriam-Webster giải thích",
+   "lvl": "swamped = bị quá nhiều việc dồn đến",
+   "lvl_at": "bị quá nhiều việc",
+   "src": "Cambridge Dictionary “love”; Merriam-Webster “swamp” (verb)"
+  },
+  {
+   "t": "opt",
+   "vo": "Câu ba: Unfortunately, I can't take that on today. Cambridge ghi unfortunately dùng để nói điều gì đó đáng buồn hoặc gây thất vọng, trình độ A2.",
+   "n": "3",
+   "phrase": "Unfortunately, I can't take that on today.",
+   "phrase_at": "Unfortunately, I can't take",
+   "vi": "Tiếc là hôm nay mình không nhận thêm được",
+   "vi_at": "Cambridge ghi",
+   "lvl": "A2 · nói điều đáng tiếc, gây thất vọng",
+   "lvl_at": "đáng buồn",
+   "src": "Cambridge Dictionary “unfortunately”"
+  },
+  {
+   "t": "tip",
+   "vo": "Mẹo nhỏ: từ chối xong, đừng bỏ lửng. Thêm một đề nghị khác, ví dụ: How about tomorrow morning? Như vậy sếp thấy bạn vẫn muốn giúp.",
+   "no": "No.",
+   "no_at": "đừng bỏ lửng",
+   "ok": "I'd love to, but I'm swamped. How about tomorrow morning?",
+   "ok_at": "Thêm một đề nghị",
+   "note": "mẹo luyện nói của kênh"
+  },
+  {
+   "t": "practice",
+   "vo": "Giờ luyện nói theo mình nha. Một, hai, ba: I'm afraid I can't. Nói thêm lần nữa cho quen miệng: I'm afraid I can't.",
+   "sent": "I'm afraid I can't.",
+   "sent_at": "I'm afraid I can't"
+  },
+  {
+   "t": "quiz",
+   "vo": "Đố bạn: cụm nào dùng để báo tin không vui một cách lịch sự? A, I'm afraid. B, Of course. Bình luận đáp án nha!",
+   "opts": [
+    "I'm afraid …",
+    "Of course!"
+   ],
+   "q_at": "Đố bạn",
+   "opts_at": "A, I'm afraid",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Lưu video này lại để dùng khi sếp nhờ lần sau nha. Theo dõi kênh Tiếng Anh Không Khó để học thêm câu giao tiếp mỗi ngày. Học Tiếng Anh Không Khó, Chỉ Cần Mở Bằng: I'm Afraid.",
+   "title": "Câu giao tiếp mỗi ngày",
+   "title_at": "Theo dõi",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Mở Bằng: I'm Afraid",
+   "end_at": "Học Tiếng Anh Không Khó, Chỉ"
+  }
+ ]
+}
