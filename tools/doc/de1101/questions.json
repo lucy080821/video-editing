@@ -1,48 +1,1171 @@
 {
  "exam": "Kỳ thi tốt nghiệp THPT 2025, môn Tiếng Anh, mã đề 1101 (thi ngày 27/6/2025)",
  "keySources": "Bảng ELSA Speak (user gửi) + gợi ý đáp án Tuyensinh247 đăng trên Znews/Zingnews 27/6/2025 + Claude tự giải. Không phải đáp án chính thức của Bộ.",
- "keyNote": "Câu 27: Znews ghi D ([III]) và Claude tự giải cũng ra D; bảng ELSA (theo ảnh user gửi) đọc ra C. Cần user xác nhận trước khi dựng. Các câu còn lại 3 nguồn khớp.",
+ "keyNote": "Câu 27: user chốt C ([I]) theo bảng ELSA (26/12). Znews ghi D, Claude tự giải ra D; lời giải câu 27 cần viết lại khớp C và kiểm lại vị trí ký hiệu [I]-[IV] trên đề gốc trước khi dựng. 39 câu còn lại 3 nguồn khớp.",
  "ipaTodo": "Phiên âm trong file là từ trí nhớ, PHẢI đối chiếu Cambridge/Oxford trước khi lên hình.",
  "q": {
-  "1": {"ans":"D","star":false,"type":"cloze-passage","vi":"Mọi kỳ nghỉ đều có yếu tố rủi ro: bệnh, thời tiết xấu, không mua được thứ mình muốn nếu đặt chậm, hoặc (1) không chắc về sản phẩm cho tới khi tận mắt thấy.","why":"Sau 'or' là chuỗi các rủi ro song song: illness, bad weather, being unable to... Chỗ trống phải là cụm V-ing/danh từ cùng dạng: 'being uncertain about the product until seeing it directly'.","wrong":{"A":"'for a certain product to be seen' là cụm bị động, không song song, nghĩa cũng sai (certain = chắc chắn).","B":"'what the products we will be...' là mệnh đề, sai cấu trúc và thừa 'certainly'.","C":"'until we certainly see...' là mệnh đề, không nối được sau 'or' với chuỗi cụm danh/V-ing."},"tip":"Thấy 'A, B, or ___' thì nhìn dạng từ của A, B rồi chọn đáp án cùng dạng (song song).","vocab":[["delay","v","hoãn, chậm trễ","We delayed booking."],["uncertain","adj","không chắc chắn","I'm uncertain about the plan."],["occurrence","n","sự xảy ra","a high likelihood of occurrence"]],"grammar":"Cấu trúc song song (parallelism) sau and/or."},
-  "2": {"ans":"C","star":false,"type":"cloze-passage","vi":"Một số du khách thích chút rủi ro vì nó thêm hứng khởi cho kỳ nghỉ, (2) nên sự hiện diện của rủi ro tự nó không phải rào cản đối với du lịch.","why":"Vế trước nói rủi ro đem lại hứng khởi, vế sau là kết quả: 'so the presence of risk is not in itself a barrier to tourism'.","wrong":{"A":"'but do not present any risks' mâu thuẫn với ý 'có chút rủi ro'.","B":"'if the barrier ... is not in the presence of risk' sai logic và lủng củng.","D":"'and tourism itself does not present any barriers' không liên kết với ý hứng khởi, phủ nhận quá mạnh."},"tip":"Chỗ trống sau dấu phẩy: tự hỏi vế sau là kết quả (so), đối lập (but) hay bổ sung (and).","vocab":[["relish","v","thích thú, tận hưởng","relish a challenge"],["barrier","n","rào cản","a language barrier"],["in itself","idiom","tự nó","Money in itself isn't the problem."]],"grammar":"so + mệnh đề chỉ kết quả."},
-  "3": {"ans":"A","star":true,"type":"cloze-passage","vi":"Rõ ràng, mức độ quan trọng của rủi ro là yếu tố then chốt. (3) Vì vậy, người ta sẽ lo về rủi ro thời tiết xấu ít hơn nhiều so với rủi ro tội phạm.","why":"Câu trước: 'mức độ quan trọng của rủi ro là yếu tố then chốt'. Hậu quả của tội phạm nghiêm trọng hơn thời tiết xấu, nên kết luận hợp lý là lo về thời tiết ít hơn: mở bằng 'As a result'.","wrong":{"B":"'Similarly' (tương tự) không có ý nào phía trước để so sánh tương tự.","C":"'As earlier mentioned' sai vì trước đó chưa hề nhắc tội phạm.","D":"'By contrast' cần có ý đối lập phía trước; ở đây là quan hệ kết quả."},"tip":"Từ nối (As a result / Similarly / By contrast) phải khớp quan hệ với câu TRƯỚC. Gạch chân câu trước rồi mới chọn.","vocab":[["significance","n","tầm quan trọng","the significance of the risk"],["consequence","n","hậu quả","serious consequences"],["much less ... than","","ít hơn nhiều so với","much less concern than"]],"grammar":"much/far + so sánh hơn để nhấn mạnh."},
-  "4": {"ans":"C","star":false,"type":"cloze-passage","vi":"(4) Rủi ro cũng là một yếu tố trong phương thức khách chọn để đặt kỳ nghỉ. Có bằng chứng cho thấy sự ngần ngại kéo dài với việc đặt qua nhà cung cấp trên mạng...","why":"Câu sau nói về sự ngần ngại khi đặt tour qua Internet, tức nói về PHƯƠNG THỨC đặt. Câu C mở chủ đề 'phương thức đặt' và gắn với rủi ro.","wrong":{"A":"'without risk' đặt cả ý ngược lại với mạch rủi ro.","B":"'methods without risky factors' không dẫn tới ý ngần ngại ở câu sau.","D":"Nói phương thức 'risky' nhưng sai trật tự, và không bắt cầu nối tốt sang câu sau."},"tip":"Câu kế tiếp luôn gợi ý chủ đề cho chỗ trống: tìm từ khoá chung (methods, booking).","vocab":[["reluctance","n","sự miễn cưỡng","reluctance to book online"],["method","n","phương pháp","booking methods"]],"grammar":"also đứng giữa chủ ngữ và động từ to be."},
-  "5": {"ans":"A","star":false,"type":"cloze-passage","vi":"...có thể do một phần thiếu tiếp xúc trực tiếp với đại lý du lịch đáng tin, và một phần (5) do sự nghi ngờ rằng thông tin trên Internet có thể thiên vị, nên họ nghiêng về nhà cung cấp thông tin.","why":"'attributed to, in part, the lack of... and, in part, (5)' cần một cụm danh từ song song với 'the lack of': 'the suspicion that information received through the Internet will be biased'.","wrong":{"B":"'due to the Internet, through which...' không phải cụm danh từ song song.","C":"Nói 'thông tin thiên vị sẽ đáng ngờ': đảo quan hệ, không còn là lý do của sự ngần ngại.","D":"'thanks to' mang nghĩa nhờ vào, sai nghĩa."},"tip":"Sau 'attributed to' phải là danh từ/cụm danh từ; song song với 'the lack of'.","vocab":[["biased","adj","thiên vị","biased information"],["suspicion","n","sự nghi ngờ","the suspicion that..."],["in favour of","phr","nghiêng về, ủng hộ","reluctance in favour of..."]],"grammar":"the suspicion that + mệnh đề (đồng vị ngữ)."},
-  "6": {"ans":"B","star":false,"type":"reading","vi":"Đoạn 1: công nghệ như GPS, cảm biến, drone, phân tích dữ liệu giúp nông dân canh tác tối ưu. Dữ liệu thời gian thực về điều kiện đất, mô hình thời tiết, sự phát triển cây trồng giúp ra quyết định nhanh.","why":"Các loại dữ liệu thời gian thực được kể: soil conditions, weather patterns, plant growth. 'data analytics' là công nghệ phân tích, không phải loại dữ liệu.","wrong":{"A":"plant growth: có nêu.","C":"soil conditions: có nêu.","D":"weather patterns: có nêu."},"tip":"Câu NOT: gạch từng đáp án trong đoạn, đáp án nào không xuất hiện là đáp án.","vocab":[["real-time","adj","thời gian thực","real-time data"],["optimise","v","tối ưu hoá","optimise practices"],["wastage","n","sự lãng phí","resource wastage"]],"grammar":""},
-  "7": {"ans":"D","star":false,"type":"reading-vocab","vi":"Từ 'accelerate' ở đoạn 1 có thể thay bằng...","why":"accelerate the decision-making process = làm quá trình ra quyết định nhanh hơn, tức 'speed (up)'.","wrong":{"A":"guide: dẫn đường","B":"require: yêu cầu","C":"install: cài đặt"},"tip":"Thế từng đáp án vào câu rồi đọc lại.","vocab":[["accelerate","v","tăng tốc","accelerate growth"],["speed up","phr v","làm nhanh hơn","speed up the process"]],"grammar":""},
-  "8": {"ans":"A","star":false,"type":"reading-vocab","vi":"Từ 'curb' ở đoạn 2 TRÁI nghĩa với...","why":"curb = kiềm chế, hạn chế (curb chemical runoff). Trái nghĩa: increase.","wrong":{"B":"monitor: theo dõi","C":"reduce: đồng nghĩa với curb","D":"limit: đồng nghĩa với curb"},"tip":"Đọc kỹ đề: OPPOSITE hay CLOSEST. Hai đáp án cùng nghĩa (reduce, limit) thường là bẫy.","vocab":[["curb","v","kiềm chế","curb pollution"],["runoff","n","nước chảy tràn","chemical runoff"]],"grammar":""},
-  "9": {"ans":"C","star":false,"type":"reading-ref","vi":"Từ 'it' ở đoạn 3 chỉ...","why":"'give each zone exactly the water it needs': 'it' thay cho 'zone' (cần nước).","wrong":{"A":"weather: không phải thứ cần nước","B":"equipment: ở xa","D":"dryness: không thể 'cần nước'"},"tip":"Đại từ thường thay cho danh từ gần nhất hợp nghĩa và hợp số.","vocab":[["irrigation","n","sự tưới tiêu","smart irrigation"],["approaching","adj","đang đến gần","approaching clouds"]],"grammar":""},
-  "10": {"ans":"B","star":true,"type":"reading-paraphrase","vi":"Câu gạch chân: 'On dry continents, such savings keep projects economically viable.' (Ở các lục địa khô hạn, khoản tiết kiệm đó giúp dự án còn khả thi về kinh tế.)","why":"B diễn đạt lại đúng: 'Money saved thanks to smart irrigation maintains the economic practicality of projects in dry areas.'","wrong":{"A":"'huge budget gained' là thêm thắt, câu gốc chỉ nói tiết kiệm.","C":"'most likely to enjoy financial benefits' so sánh nhất, câu gốc không nói.","D":"'hot weather' không có trong câu gốc (khô hạn không đồng nghĩa nóng)."},"tip":"Paraphrase: giữ nguyên ý, loại đáp án thêm thông tin mới hoặc đổi mức độ (huge, most likely).","vocab":[["viable","adj","khả thi","economically viable"],["practicality","n","tính thực tiễn","economic practicality"]],"grammar":"such + N: như vậy (such savings)."},
-  "11": {"ans":"A","star":false,"type":"reading-detail","vi":"Điều nào ĐÚNG theo đoạn 4? Công cụ phân tích kết hợp dữ liệu nhiều mùa để dự báo nhu cầu, nên nông dân dự đoán được nhu cầu thị trường.","why":"A khớp: 'Analytic tools combine seasons of records to forecast demand... allows project farmers to anticipate market demand'.","wrong":{"B":"Khách thấy dữ liệu blockchain là đáng tin, không phải 'untrustworthy'.","C":"Dấu vết số 'does not stop at the farm gate': không dừng sau thu hoạch.","D":"Người dự báo là nông dân, không phải 'processors'."},"tip":"Câu TRUE: loại đáp án đảo nghĩa hoặc đổi chủ thể.","vocab":[["forecast","v","dự báo","forecast demand"],["anticipate","v","đoán trước","anticipate demand"]],"grammar":""},
-  "12": {"ans":"C","star":false,"type":"reading-locate","vi":"Đoạn nào nhắc việc theo dõi nông sản theo thời gian thực?","why":"Đoạn 4: nhập khối lượng thu hoạch, nhiệt độ lưu trữ, thời điểm giao hàng ngay khi thay đổi.","wrong":{"A":"Đoạn 1: công nghệ chung","B":"Đoạn 2: GPS, bẫy ảnh","D":"Đoạn 3: tưới tiêu"},"tip":"Dùng từ khoá: 'the moment they change' = real time.","vocab":[["blockchain","n","chuỗi khối","blockchain records"],["workflow","n","quy trình làm việc","weak points in the workflow"]],"grammar":""},
-  "13": {"ans":"C","star":false,"type":"reading-locate","vi":"Đoạn nào nhắc biện pháp phòng ngừa mối đe dọa sinh học?","why":"Đoạn 2: bẫy ảnh cảnh báo sớm côn trùng, nên không cần xử lý cả ruộng.","wrong":{"A":"Đoạn 4: chuỗi cung ứng","B":"Đoạn 3: tưới tiêu","D":"Đoạn 1: công nghệ chung"},"tip":"'biological threats' = insects (côn trùng) paraphrase.","vocab":[["camera trap","n","bẫy ảnh","camera traps"],["preventive","adj","mang tính phòng ngừa","preventive measure"]],"grammar":""},
-  "14": {"ans":"C","star":false,"type":"arrange","vi":"Sắp xếp: e → c → d → b → a.","why":"e mở đầu (thập kỷ qua, Marvelli chuyển mình, dân số tăng, hạ tầng giao thông quá tải) → c 'To accommodate this growth' (nhà ở) → d 'Recognising increasing traffic congestion' (đường) → b 'These vital improvements' (tóm các cải thiện) → a kết luận 'now become more dynamic and prosperous'.","wrong":{"A":"a-b-d-e-c: a là câu kết luận","B":"e-d-c-a-b: c 'this growth' phải đứng ngay sau e","D":"a-d-b-c-e: a là câu kết"},"tip":"Tìm câu mở đầu (giới thiệu thời gian/chủ đề), câu kết (now, therefore), và đại từ 'This/These' để nối.","vocab":[["accommodate","v","đáp ứng, cung cấp chỗ ở","accommodate growth"],["congestion","n","tắc nghẽn","traffic congestion"],["prosperous","adj","thịnh vượng","a prosperous city"]],"grammar":"This/These + N tham chiếu ý trước."},
-  "15": {"ans":"A","star":false,"type":"arrange","vi":"Sắp xếp hội thoại: d → a → c → b → e.","why":"Louis hỏi 'What do you do to keep fit?' (d) → Susan kể (a) và hỏi lại 'How about you?' → Louis trả lời (c) → Susan khen (b) → Louis đồng tình (e).","wrong":{"B":"c-a-d-b-e: c là câu trả lời, không thể mở đầu","C":"e-a-d-b-c: e là câu kết","D":"c-b-e-a-d: c không thể mở đầu"},"tip":"Câu hỏi đứng trước câu trả lời; 'How about you?' cần được đáp ngay sau.","vocab":[["keep fit","phr","giữ dáng","How do you keep fit?"],["well-being","n","sức khoẻ tinh thần và thể chất","physical well-being"]],"grammar":""},
-  "16": {"ans":"C","star":false,"type":"arrange","vi":"c → b → a: hỏi đường → chỉ đường → cảm ơn.","why":"Mary hỏi đường (c), John chỉ (b), Mary cảm ơn (a).","wrong":{"A":"c-a-b: cảm ơn trước khi được chỉ","B":"a-b-c: cảm ơn trước","D":"a-c-b: cảm ơn trước"},"tip":"Cảm ơn luôn đứng cuối.","vocab":[["roundabout","n","bùng binh","go straight on to the roundabout"],["exit","n","lối ra","take the second exit"]],"grammar":""},
-  "17": {"ans":"A","star":true,"type":"arrange","vi":"Sắp xếp đoạn văn: d → b → c → e → a.","why":"d nêu trải nghiệm 'hai tuần ở trang trại' (câu chủ đề) → b 'chưa từng nghĩ nông nghiệp nặng nhọc thế' → c kể việc nặng cụ thể → e hệ quả 'ra mồ hôi, sụt cân' → a kết 'as a result... biết ơn nông dân, hiểu no pain, no gain'.","wrong":{"B":"e-c-a-b-d: a (kết) ở giữa","C":"d-e-b-a-c: c phải đi trước e","D":"e-a-d-c-b: kết ở vị trí thứ hai"},"tip":"Tìm câu kết có 'as a result'. Tìm câu mở có thông tin nền.","vocab":[["hands-on","adj","thực hành trực tiếp","hands-on experience"],["appreciative","adj","biết ơn, trân trọng","appreciative of farming"],["no pain, no gain","idiom","có làm mới có ăn","..."]],"grammar":""},
-  "18": {"ans":"B","star":false,"type":"arrange","vi":"Thư ngân hàng: e → d → b → c → a.","why":"e thông báo thẻ từ được thay bằng thẻ chip → d 'Should you have received... please use it' → b 'This will automatically deactivate your magnetic stripe card' (this = việc dùng thẻ chip) → c thẻ từ hết hạn 31/8 → a trường hợp chưa nhận: liên hệ.","wrong":{"A":"c-e-a-b-d: c phải đứng sau b","C":"e-a-b-d-c: b phải đứng sau d","D":"c-e-d-a-b: c không thể mở"},"tip":"Thư: câu thông báo chính trước, hướng dẫn sau, liên hệ cuối.","vocab":[["deactivate","v","vô hiệu hoá","deactivate a card"],["conversion","n","sự chuyển đổi","system conversion"],["on delivery","phr","đang được giao","has been on delivery"]],"grammar":"Should + S + have p.p (đảo ngữ điều kiện loại 1 trang trọng)."},
-  "19": {"ans":"B","star":false,"type":"reading","vi":"Theo đoạn 1, 'decarbonisation' thật sự thì...","why":"Đoạn 1: cần 'bruising boardroom discussions, huge capital outlays, a complete redesign' nên tốn kém và đòi hỏi nhiều.","wrong":{"A":"hire an expert agency là việc của greenwashing","C":"physically injures: hiểu sai 'bruising' (gay gắt)","D":"overlooked: không nói"},"tip":"Từ khoá 'huge capital outlays' = costly.","vocab":[["decarbonisation","n","khử carbon","genuine decarbonisation"],["outlay","n","khoản chi","capital outlays"],["bruising","adj","gay gắt, căng thẳng","bruising discussions"]],"grammar":""},
-  "20": {"ans":"B","star":false,"type":"reading-summary","vi":"Tóm tắt đoạn 1: các doanh nghiệp phát thải lớn thích gắn nhãn 'net-zero' hơn là khử carbon thật.","why":"Ý chính đoạn: giám đốc thuê công ty quảng cáo dán nhãn xanh thay vì thật sự cắt giảm.","wrong":{"A":"'greenwashing wisely': đoạn không khuyên","C":"ý kiến giám đốc chia rẽ: không nói","D":"'exponential growth': không phải ý chính"},"tip":"Câu tóm tắt: nhìn ý chung, loại đáp án có chi tiết nhỏ hoặc khẳng định lạ.","vocab":[["greenwashing","n","tẩy xanh","a boom in greenwashing"],["emitter","n","bên phát thải","high-emitting firms"]],"grammar":""},
-  "21": {"ans":"A","star":false,"type":"reading-detail","vi":"Ví dụ KHÔNG được nêu là sản phẩm bị tẩy xanh?","why":"Đoạn 2 nêu: chuyến bay không tội lỗi, xăng 'zero-impact', thịt xông khói 'net-zero'. Không có đồ điện tử không phân huỷ.","wrong":{"B":"zero-impact fuel: có","C":"guilt-free flights: có","D":"net-zero bacon: có"},"tip":"Dạng NOT: gạch lần lượt ba ví dụ trong đoạn.","vocab":[["guilt-free","adj","không thấy tội lỗi","guilt-free flights"],["non-degradable","adj","không phân huỷ","non-degradable plastic"]],"grammar":""},
-  "22": {"ans":"D","star":false,"type":"reading-vocab","vi":"'glossy' (PR bóng bẩy) nghĩa gần nhất là...","why":"'glossy PR' = quảng bá hào nhoáng, hấp dẫn nhưng bề ngoài: appealing but superficial.","wrong":{"A":"costly but ineffective","B":"expensive but essential","C":"confusing but engaging"},"tip":"Đoán nghĩa theo vế đối: 'glossy PR' đối lập 'structural reform' (cải cách thực chất).","vocab":[["glossy","adj","bóng bẩy, hào nhoáng","glossy PR"],["superficial","adj","hời hợt","a superficial change"]],"grammar":""},
-  "23": {"ans":"B","star":false,"type":"reading-ref","vi":"'They' ở đoạn 2 chỉ...","why":"'oil and gas giants have grasped that direct denial is reputationally toxic. They have therefore swapped...' 'They' = oil and gas giants.","wrong":{"A":"the United States","C":"claims","D":"regulators in Europe"},"tip":"Đại từ thay cho chủ ngữ của câu liền trước.","vocab":[["swap","v","đổi","swapped denial for green paint"],["toxic","adj","độc hại","reputationally toxic"]],"grammar":""},
-  "24": {"ans":"D","star":true,"type":"reading-paraphrase","vi":"'Exposing this deception is essential if clichés are to be replaced by real, measurable emission cuts.' (Vạch trần sự lừa dối này là thiết yếu nếu muốn thay lời sáo rỗng bằng cắt giảm thật.)","why":"D: nỗ lực giảm phát thải thật không thể thay thế lời lẽ hoa mỹ nếu greenwashing chưa bị phơi bày.","wrong":{"A":"'Not until genuine efforts are recognised...' đảo trình tự nhân quả.","B":"'No sooner had empty resolutions...' sai nghĩa.","C":"'Were it not for genuine efforts...' ý khác."},"tip":"Đáp án cấu trúc đảo ngữ khó: tách ý chính trước (cần phơi bày thì mới có cắt giảm thật).","vocab":[["expose","v","vạch trần","expose a deception"],["cliché","n","lời sáo rỗng","replace clichés"]],"grammar":"if clichés are to be replaced: if + be to + V3 (mục đích)."},
-  "25": {"ans":"C","star":false,"type":"reading","vi":"Theo bài, việc các hãng nhiên liệu hoá thạch dùng lớp sơn 'xanh' được nêu như...","why":"Đoạn 2: 'The fossil-fuel sector exemplifies the issue' = ví dụ cụ thể của greenwashing.","wrong":{"A":"phản ứng nhanh với nhu cầu","B":"cách tranh cãi các tuyên bố","D":"ứng dụng khoa học khí hậu"},"tip":"exemplify = là ví dụ.","vocab":[["exemplify","v","là ví dụ điển hình","exemplifies the issue"],["token","adj","mang tính hình thức","token investments"]],"grammar":""},
-  "26": {"ans":"A","star":true,"type":"reading-inference","vi":"Có thể suy ra gì từ bài?","why":"A: công chúng lo ngại môi trường nhưng dễ tin nhãn 'thân thiện', giúp greenwashing nở rộ. Bài nói greenwashing 'lulls the public' và bùng phát khi lo ngại tăng.","wrong":{"B":"Cơ quan quản lý có đủ công cụ: sai, bài nói enforcement lags behind.","C":"Lợi nhuận dùng tái đầu tư vào năng lượng tái tạo: bài chỉ nói 'token investments'.","D":"Chưa có bằng chứng bài nói greenwashing 'nhấn mạnh sự cấp thiết đổi thay'; bài nói nó làm trì hoãn."},"tip":"Suy luận: đáp án phải được bài ngầm ủng hộ, không phải điều bài chỉ nhắc thoáng qua hay trái ngược.","vocab":[["complacency","n","sự tự mãn, thờ ơ","public complacency"],["infer","v","suy ra","It can be inferred that..."]],"grammar":""},
-  "27": {"ans":"D","star":true,"type":"insert-sentence","vi":"Chèn: 'Yet greenwashing is arguably more insidious.' (Thế nhưng greenwashing có lẽ còn xảo quyệt hơn.)","why":"Vị trí [III]: sau câu 'Greenwashing and climate denial share a core objective: to postpone the emission cuts...'; câu 'Yet...' đối lập nhẹ, và câu sau 'Whereas denial invites opposition, greenwashing lulls the public' giải thích vì sao xảo quyệt hơn.","wrong":{"A":"[II]: trước đó nói cải cách, 'Yet' không khớp","B":"[IV]: câu sau là kết, đã nói greenwashing là 'soothing lullaby'","C":"[I]: trước đó là ví dụ quảng cáo, chưa nói phủ nhận khí hậu để so sánh"},"tip":"Câu cần chèn có 'Yet/Whereas/Thus': đọc câu trước và sau, câu sau phải giải thích hoặc nối tiếp.","vocab":[["insidious","adj","xảo quyệt, ngấm ngầm","insidious effects"],["arguably","adv","có thể cho là","arguably the best"]],"grammar":"Yet đầu câu = nhưng/tuy nhiên."},
-  "28": {"ans":"B","star":true,"type":"reading-summary","vi":"Tóm tắt cả bài: làn sóng greenwashing mới cho phép doanh nghiệp che giấu ô nhiễm sau nhãn sinh thái, đánh lạc hướng khỏi việc cắt giảm phát thải nhanh mà các nhà khoa học cho là then chốt.","why":"B bao quát 4 đoạn: greenwashing (đoạn 1-2), vì sao quan trọng (đoạn 3), cắt giảm thật là cần thiết.","wrong":{"A":"chỉ nói 'chọn greenwashing thay phủ nhận'","C":"'pervading everyday products' và 'sustainable developments' lệch ý","D":"'attracting attention of policymakers' không có"},"tip":"Câu tóm tắt: chọn đáp án có ý chính của MỌI đoạn, tránh chi tiết hẹp.","vocab":[["divert","v","đánh lạc hướng","divert scrutiny"],["scrutiny","n","sự soi xét","public scrutiny"]],"grammar":""},
-  "29": {"ans":"B","star":false,"type":"cloze-ad","vi":"over 100 famous galleries (29) which are derived from global art capitals...","why":"Mệnh đề quan hệ thay cho 'galleries' (vật), làm chủ ngữ của 'are derived': 'which'.","wrong":{"A":"who: chỉ người","C":"whom: tân ngữ chỉ người","D":"whose: cần danh từ theo sau"},"tip":"Chọn đại từ quan hệ theo (1) người/vật (2) chức năng.","vocab":[["derive","v","bắt nguồn","derived from"],["showcase","v","trưng bày","showcase 100 galleries"]],"grammar":"which = đại từ quan hệ chỉ vật, làm chủ ngữ."},
-  "30": {"ans":"B","star":false,"type":"cloze-ad","vi":"...alongside Vietnam's (30) leading art institutions.","why":"leading + N = hàng đầu; collocation 'leading art institutions'.","wrong":{"A":"heading: tiêu đề","C":"flying","D":"rating: xếp hạng"},"tip":"Collocation: leading institutions/companies.","vocab":[["leading","adj","hàng đầu","leading institutions"],["alongside","prep","bên cạnh","alongside famous galleries"]],"grammar":""},
-  "31": {"ans":"A","star":false,"type":"cloze-ad","vi":"...a wide (31) range of oil paintings...","why":"'a wide range of' = nhiều loại.","wrong":{"B":"deal: a great deal of + không đếm được","C":"number: a large number of","D":"amount: a large amount of"},"tip":"Cụm cố định: a wide range of.","vocab":[["a wide range of","phr","nhiều loại","a wide range of styles"],["mixed media","n","phối hợp chất liệu","mixed media art"]],"grammar":""},
-  "32": {"ans":"D","star":false,"type":"cloze-ad","vi":"...insightful discussions (32) held by famous artists and curators...","why":"Rút gọn mệnh đề quan hệ bị động: discussions (which are) held by → discussions held by.","wrong":{"A":"have held","B":"be holding","C":"holding: chủ động, sai nghĩa"},"tip":"Sau danh từ + by + người: rút gọn bị động bằng V3.","vocab":[["curator","n","người phụ trách triển lãm","curators of the museum"],["insightful","adj","sâu sắc","insightful discussions"]],"grammar":"Rút gọn mệnh đề quan hệ bị động bằng V3."},
-  "33": {"ans":"C","star":false,"type":"cloze-ad","vi":"...unique opportunity for (33) collectors, investors, and art enthusiasts...","why":"Sau 'for' cần danh từ người song song với investors, enthusiasts: collectors.","wrong":{"A":"collectively: trạng từ","B":"collect: động từ","D":"collective: tính từ/danh từ tập thể"},"tip":"Dạng từ song song: collectors, investors, enthusiasts.","vocab":[["collector","n","nhà sưu tầm","art collector"],["enthusiast","n","người đam mê","art enthusiasts"]],"grammar":""},
-  "34": {"ans":"C","star":false,"type":"cloze-ad","vi":"...discover emerging talents and (34) pick up some artworks.","why":"'pick up' ở đây = mua được, sở hữu (tác phẩm). Song song 'discover ... and pick up ...'.","wrong":{"A":"fill up: làm đầy","B":"come up: xuất hiện","D":"get up: thức dậy"},"tip":"Phrasal verb: dùng nghĩa từng cụm để loại.","vocab":[["pick up","phr v","mua được, nhặt","pick up a bargain"],["emerging","adj","mới nổi","emerging talents"]],"grammar":""},
-  "35": {"ans":"C","star":false,"type":"cloze-leaflet","vi":"several tips to help you make a routine (35) of being active.","why":"routine of + V-ing: một thói quen về việc.","wrong":{"A":"at","B":"to","D":"in"},"tip":"Cụm: routine of doing something.","vocab":[["routine","n","thói quen","daily routine"]],"grammar":""},
-  "36": {"ans":"D","star":false,"type":"cloze-leaflet","vi":"Track your progress using a health app (36) or a paper checklist.","why":"Hai lựa chọn tương đương: 'or'.","wrong":{"A":"nor: phủ định","B":"but: đối lập","C":"so: kết quả"},"tip":"Hai công cụ thay thế nhau: or.","vocab":[["track","v","theo dõi","track progress"],["checklist","n","danh sách kiểm","paper checklist"]],"grammar":""},
-  "37": {"ans":"D","star":false,"type":"cloze-leaflet","vi":"...carrying (37) heavy grocery bags and climbing the stairs.","why":"Trật tự: tính từ + danh từ ghép: heavy grocery bags.","wrong":{"A":"heavy bags grocery","B":"bags grocery heavy","C":"bags heavy grocery"},"tip":"Trật tự: tính từ (heavy) + danh từ bổ nghĩa (grocery) + danh từ chính (bags).","vocab":[["grocery","n","hàng tạp hoá","grocery bags"],["strength-building","adj","tăng sức mạnh","strength-building activities"]],"grammar":"Danh từ ghép."},
-  "38": {"ans":"D","star":false,"type":"cloze-leaflet","vi":"Invite friends and (38) other family members to join in.","why":"other + danh từ số nhiều: other family members.","wrong":{"A":"another + N số ít","B":"others: đại từ, không đi với N","C":"the others: đại từ"},"tip":"other + N số nhiều; others = đại từ.","vocab":[["join in","phr v","tham gia","join in the game"]],"grammar":"other/another/others."},
-  "39": {"ans":"C","star":false,"type":"cloze-leaflet","vi":"...try (39) engaging everyone's competitive side with challenges...","why":"'engage' = thu hút, khơi dậy: try engaging everyone's competitive side.","wrong":{"A":"replacing","B":"contrasting","D":"comparing"},"tip":"Thế nghĩa: khơi dậy tính ganh đua.","vocab":[["engage","v","khơi dậy, thu hút","engage the audience"],["competitive","adj","ganh đua","competitive side"]],"grammar":"try + V-ing (thử làm)."},
-  "40": {"ans":"D","star":false,"type":"cloze-leaflet","vi":"...if your plan works (40) wonders to maintain your motivation.","why":"idiom 'work wonders': có hiệu quả kỳ diệu.","wrong":{"A":"values","B":"legends","C":"marvels"},"tip":"Cụm cố định: work wonders.","vocab":[["work wonders","idiom","có hiệu quả tuyệt vời","Exercise works wonders."],["motivation","n","động lực","maintain motivation"]],"grammar":""}
+  "1": {
+   "ans": "D",
+   "star": false,
+   "type": "cloze-passage",
+   "vi": "Mọi kỳ nghỉ đều có yếu tố rủi ro: bệnh, thời tiết xấu, không mua được thứ mình muốn nếu đặt chậm, hoặc (1) không chắc về sản phẩm cho tới khi tận mắt thấy.",
+   "why": "Sau 'or' là chuỗi các rủi ro song song: illness, bad weather, being unable to... Chỗ trống phải là cụm V-ing/danh từ cùng dạng: 'being uncertain about the product until seeing it directly'.",
+   "wrong": {
+    "A": "'for a certain product to be seen' là cụm bị động, không song song, nghĩa cũng sai (certain = chắc chắn).",
+    "B": "'what the products we will be...' là mệnh đề, sai cấu trúc và thừa 'certainly'.",
+    "C": "'until we certainly see...' là mệnh đề, không nối được sau 'or' với chuỗi cụm danh/V-ing."
+   },
+   "tip": "Thấy 'A, B, or ___' thì nhìn dạng từ của A, B rồi chọn đáp án cùng dạng (song song).",
+   "vocab": [
+    [
+     "delay",
+     "v",
+     "hoãn, chậm trễ",
+     "We delayed booking."
+    ],
+    [
+     "uncertain",
+     "adj",
+     "không chắc chắn",
+     "I'm uncertain about the plan."
+    ],
+    [
+     "occurrence",
+     "n",
+     "sự xảy ra",
+     "a high likelihood of occurrence"
+    ]
+   ],
+   "grammar": "Cấu trúc song song (parallelism) sau and/or."
+  },
+  "2": {
+   "ans": "C",
+   "star": false,
+   "type": "cloze-passage",
+   "vi": "Một số du khách thích chút rủi ro vì nó thêm hứng khởi cho kỳ nghỉ, (2) nên sự hiện diện của rủi ro tự nó không phải rào cản đối với du lịch.",
+   "why": "Vế trước nói rủi ro đem lại hứng khởi, vế sau là kết quả: 'so the presence of risk is not in itself a barrier to tourism'.",
+   "wrong": {
+    "A": "'but do not present any risks' mâu thuẫn với ý 'có chút rủi ro'.",
+    "B": "'if the barrier ... is not in the presence of risk' sai logic và lủng củng.",
+    "D": "'and tourism itself does not present any barriers' không liên kết với ý hứng khởi, phủ nhận quá mạnh."
+   },
+   "tip": "Chỗ trống sau dấu phẩy: tự hỏi vế sau là kết quả (so), đối lập (but) hay bổ sung (and).",
+   "vocab": [
+    [
+     "relish",
+     "v",
+     "thích thú, tận hưởng",
+     "relish a challenge"
+    ],
+    [
+     "barrier",
+     "n",
+     "rào cản",
+     "a language barrier"
+    ],
+    [
+     "in itself",
+     "idiom",
+     "tự nó",
+     "Money in itself isn't the problem."
+    ]
+   ],
+   "grammar": "so + mệnh đề chỉ kết quả."
+  },
+  "3": {
+   "ans": "A",
+   "star": true,
+   "type": "cloze-passage",
+   "vi": "Rõ ràng, mức độ quan trọng của rủi ro là yếu tố then chốt. (3) Vì vậy, người ta sẽ lo về rủi ro thời tiết xấu ít hơn nhiều so với rủi ro tội phạm.",
+   "why": "Câu trước: 'mức độ quan trọng của rủi ro là yếu tố then chốt'. Hậu quả của tội phạm nghiêm trọng hơn thời tiết xấu, nên kết luận hợp lý là lo về thời tiết ít hơn: mở bằng 'As a result'.",
+   "wrong": {
+    "B": "'Similarly' (tương tự) không có ý nào phía trước để so sánh tương tự.",
+    "C": "'As earlier mentioned' sai vì trước đó chưa hề nhắc tội phạm.",
+    "D": "'By contrast' cần có ý đối lập phía trước; ở đây là quan hệ kết quả."
+   },
+   "tip": "Từ nối (As a result / Similarly / By contrast) phải khớp quan hệ với câu TRƯỚC. Gạch chân câu trước rồi mới chọn.",
+   "vocab": [
+    [
+     "significance",
+     "n",
+     "tầm quan trọng",
+     "the significance of the risk"
+    ],
+    [
+     "consequence",
+     "n",
+     "hậu quả",
+     "serious consequences"
+    ],
+    [
+     "much less ... than",
+     "",
+     "ít hơn nhiều so với",
+     "much less concern than"
+    ]
+   ],
+   "grammar": "much/far + so sánh hơn để nhấn mạnh."
+  },
+  "4": {
+   "ans": "C",
+   "star": false,
+   "type": "cloze-passage",
+   "vi": "(4) Rủi ro cũng là một yếu tố trong phương thức khách chọn để đặt kỳ nghỉ. Có bằng chứng cho thấy sự ngần ngại kéo dài với việc đặt qua nhà cung cấp trên mạng...",
+   "why": "Câu sau nói về sự ngần ngại khi đặt tour qua Internet, tức nói về PHƯƠNG THỨC đặt. Câu C mở chủ đề 'phương thức đặt' và gắn với rủi ro.",
+   "wrong": {
+    "A": "'without risk' đặt cả ý ngược lại với mạch rủi ro.",
+    "B": "'methods without risky factors' không dẫn tới ý ngần ngại ở câu sau.",
+    "D": "Nói phương thức 'risky' nhưng sai trật tự, và không bắt cầu nối tốt sang câu sau."
+   },
+   "tip": "Câu kế tiếp luôn gợi ý chủ đề cho chỗ trống: tìm từ khoá chung (methods, booking).",
+   "vocab": [
+    [
+     "reluctance",
+     "n",
+     "sự miễn cưỡng",
+     "reluctance to book online"
+    ],
+    [
+     "method",
+     "n",
+     "phương pháp",
+     "booking methods"
+    ]
+   ],
+   "grammar": "also đứng giữa chủ ngữ và động từ to be."
+  },
+  "5": {
+   "ans": "A",
+   "star": false,
+   "type": "cloze-passage",
+   "vi": "...có thể do một phần thiếu tiếp xúc trực tiếp với đại lý du lịch đáng tin, và một phần (5) do sự nghi ngờ rằng thông tin trên Internet có thể thiên vị, nên họ nghiêng về nhà cung cấp thông tin.",
+   "why": "'attributed to, in part, the lack of... and, in part, (5)' cần một cụm danh từ song song với 'the lack of': 'the suspicion that information received through the Internet will be biased'.",
+   "wrong": {
+    "B": "'due to the Internet, through which...' không phải cụm danh từ song song.",
+    "C": "Nói 'thông tin thiên vị sẽ đáng ngờ': đảo quan hệ, không còn là lý do của sự ngần ngại.",
+    "D": "'thanks to' mang nghĩa nhờ vào, sai nghĩa."
+   },
+   "tip": "Sau 'attributed to' phải là danh từ/cụm danh từ; song song với 'the lack of'.",
+   "vocab": [
+    [
+     "biased",
+     "adj",
+     "thiên vị",
+     "biased information"
+    ],
+    [
+     "suspicion",
+     "n",
+     "sự nghi ngờ",
+     "the suspicion that..."
+    ],
+    [
+     "in favour of",
+     "phr",
+     "nghiêng về, ủng hộ",
+     "reluctance in favour of..."
+    ]
+   ],
+   "grammar": "the suspicion that + mệnh đề (đồng vị ngữ)."
+  },
+  "6": {
+   "ans": "B",
+   "star": false,
+   "type": "reading",
+   "vi": "Đoạn 1: công nghệ như GPS, cảm biến, drone, phân tích dữ liệu giúp nông dân canh tác tối ưu. Dữ liệu thời gian thực về điều kiện đất, mô hình thời tiết, sự phát triển cây trồng giúp ra quyết định nhanh.",
+   "why": "Các loại dữ liệu thời gian thực được kể: soil conditions, weather patterns, plant growth. 'data analytics' là công nghệ phân tích, không phải loại dữ liệu.",
+   "wrong": {
+    "A": "plant growth: có nêu.",
+    "C": "soil conditions: có nêu.",
+    "D": "weather patterns: có nêu."
+   },
+   "tip": "Câu NOT: gạch từng đáp án trong đoạn, đáp án nào không xuất hiện là đáp án.",
+   "vocab": [
+    [
+     "real-time",
+     "adj",
+     "thời gian thực",
+     "real-time data"
+    ],
+    [
+     "optimise",
+     "v",
+     "tối ưu hoá",
+     "optimise practices"
+    ],
+    [
+     "wastage",
+     "n",
+     "sự lãng phí",
+     "resource wastage"
+    ]
+   ],
+   "grammar": ""
+  },
+  "7": {
+   "ans": "D",
+   "star": false,
+   "type": "reading-vocab",
+   "vi": "Từ 'accelerate' ở đoạn 1 có thể thay bằng...",
+   "why": "accelerate the decision-making process = làm quá trình ra quyết định nhanh hơn, tức 'speed (up)'.",
+   "wrong": {
+    "A": "guide: dẫn đường",
+    "B": "require: yêu cầu",
+    "C": "install: cài đặt"
+   },
+   "tip": "Thế từng đáp án vào câu rồi đọc lại.",
+   "vocab": [
+    [
+     "accelerate",
+     "v",
+     "tăng tốc",
+     "accelerate growth"
+    ],
+    [
+     "speed up",
+     "phr v",
+     "làm nhanh hơn",
+     "speed up the process"
+    ]
+   ],
+   "grammar": ""
+  },
+  "8": {
+   "ans": "A",
+   "star": false,
+   "type": "reading-vocab",
+   "vi": "Từ 'curb' ở đoạn 2 TRÁI nghĩa với...",
+   "why": "curb = kiềm chế, hạn chế (curb chemical runoff). Trái nghĩa: increase.",
+   "wrong": {
+    "B": "monitor: theo dõi",
+    "C": "reduce: đồng nghĩa với curb",
+    "D": "limit: đồng nghĩa với curb"
+   },
+   "tip": "Đọc kỹ đề: OPPOSITE hay CLOSEST. Hai đáp án cùng nghĩa (reduce, limit) thường là bẫy.",
+   "vocab": [
+    [
+     "curb",
+     "v",
+     "kiềm chế",
+     "curb pollution"
+    ],
+    [
+     "runoff",
+     "n",
+     "nước chảy tràn",
+     "chemical runoff"
+    ]
+   ],
+   "grammar": ""
+  },
+  "9": {
+   "ans": "C",
+   "star": false,
+   "type": "reading-ref",
+   "vi": "Từ 'it' ở đoạn 3 chỉ...",
+   "why": "'give each zone exactly the water it needs': 'it' thay cho 'zone' (cần nước).",
+   "wrong": {
+    "A": "weather: không phải thứ cần nước",
+    "B": "equipment: ở xa",
+    "D": "dryness: không thể 'cần nước'"
+   },
+   "tip": "Đại từ thường thay cho danh từ gần nhất hợp nghĩa và hợp số.",
+   "vocab": [
+    [
+     "irrigation",
+     "n",
+     "sự tưới tiêu",
+     "smart irrigation"
+    ],
+    [
+     "approaching",
+     "adj",
+     "đang đến gần",
+     "approaching clouds"
+    ]
+   ],
+   "grammar": ""
+  },
+  "10": {
+   "ans": "B",
+   "star": true,
+   "type": "reading-paraphrase",
+   "vi": "Câu gạch chân: 'On dry continents, such savings keep projects economically viable.' (Ở các lục địa khô hạn, khoản tiết kiệm đó giúp dự án còn khả thi về kinh tế.)",
+   "why": "B diễn đạt lại đúng: 'Money saved thanks to smart irrigation maintains the economic practicality of projects in dry areas.'",
+   "wrong": {
+    "A": "'huge budget gained' là thêm thắt, câu gốc chỉ nói tiết kiệm.",
+    "C": "'most likely to enjoy financial benefits' so sánh nhất, câu gốc không nói.",
+    "D": "'hot weather' không có trong câu gốc (khô hạn không đồng nghĩa nóng)."
+   },
+   "tip": "Paraphrase: giữ nguyên ý, loại đáp án thêm thông tin mới hoặc đổi mức độ (huge, most likely).",
+   "vocab": [
+    [
+     "viable",
+     "adj",
+     "khả thi",
+     "economically viable"
+    ],
+    [
+     "practicality",
+     "n",
+     "tính thực tiễn",
+     "economic practicality"
+    ]
+   ],
+   "grammar": "such + N: như vậy (such savings)."
+  },
+  "11": {
+   "ans": "A",
+   "star": false,
+   "type": "reading-detail",
+   "vi": "Điều nào ĐÚNG theo đoạn 4? Công cụ phân tích kết hợp dữ liệu nhiều mùa để dự báo nhu cầu, nên nông dân dự đoán được nhu cầu thị trường.",
+   "why": "A khớp: 'Analytic tools combine seasons of records to forecast demand... allows project farmers to anticipate market demand'.",
+   "wrong": {
+    "B": "Khách thấy dữ liệu blockchain là đáng tin, không phải 'untrustworthy'.",
+    "C": "Dấu vết số 'does not stop at the farm gate': không dừng sau thu hoạch.",
+    "D": "Người dự báo là nông dân, không phải 'processors'."
+   },
+   "tip": "Câu TRUE: loại đáp án đảo nghĩa hoặc đổi chủ thể.",
+   "vocab": [
+    [
+     "forecast",
+     "v",
+     "dự báo",
+     "forecast demand"
+    ],
+    [
+     "anticipate",
+     "v",
+     "đoán trước",
+     "anticipate demand"
+    ]
+   ],
+   "grammar": ""
+  },
+  "12": {
+   "ans": "C",
+   "star": false,
+   "type": "reading-locate",
+   "vi": "Đoạn nào nhắc việc theo dõi nông sản theo thời gian thực?",
+   "why": "Đoạn 4: nhập khối lượng thu hoạch, nhiệt độ lưu trữ, thời điểm giao hàng ngay khi thay đổi.",
+   "wrong": {
+    "A": "Đoạn 1: công nghệ chung",
+    "B": "Đoạn 2: GPS, bẫy ảnh",
+    "D": "Đoạn 3: tưới tiêu"
+   },
+   "tip": "Dùng từ khoá: 'the moment they change' = real time.",
+   "vocab": [
+    [
+     "blockchain",
+     "n",
+     "chuỗi khối",
+     "blockchain records"
+    ],
+    [
+     "workflow",
+     "n",
+     "quy trình làm việc",
+     "weak points in the workflow"
+    ]
+   ],
+   "grammar": ""
+  },
+  "13": {
+   "ans": "C",
+   "star": false,
+   "type": "reading-locate",
+   "vi": "Đoạn nào nhắc biện pháp phòng ngừa mối đe dọa sinh học?",
+   "why": "Đoạn 2: bẫy ảnh cảnh báo sớm côn trùng, nên không cần xử lý cả ruộng.",
+   "wrong": {
+    "A": "Đoạn 4: chuỗi cung ứng",
+    "B": "Đoạn 3: tưới tiêu",
+    "D": "Đoạn 1: công nghệ chung"
+   },
+   "tip": "'biological threats' = insects (côn trùng) paraphrase.",
+   "vocab": [
+    [
+     "camera trap",
+     "n",
+     "bẫy ảnh",
+     "camera traps"
+    ],
+    [
+     "preventive",
+     "adj",
+     "mang tính phòng ngừa",
+     "preventive measure"
+    ]
+   ],
+   "grammar": ""
+  },
+  "14": {
+   "ans": "C",
+   "star": false,
+   "type": "arrange",
+   "vi": "Sắp xếp: e → c → d → b → a.",
+   "why": "e mở đầu (thập kỷ qua, Marvelli chuyển mình, dân số tăng, hạ tầng giao thông quá tải) → c 'To accommodate this growth' (nhà ở) → d 'Recognising increasing traffic congestion' (đường) → b 'These vital improvements' (tóm các cải thiện) → a kết luận 'now become more dynamic and prosperous'.",
+   "wrong": {
+    "A": "a-b-d-e-c: a là câu kết luận",
+    "B": "e-d-c-a-b: c 'this growth' phải đứng ngay sau e",
+    "D": "a-d-b-c-e: a là câu kết"
+   },
+   "tip": "Tìm câu mở đầu (giới thiệu thời gian/chủ đề), câu kết (now, therefore), và đại từ 'This/These' để nối.",
+   "vocab": [
+    [
+     "accommodate",
+     "v",
+     "đáp ứng, cung cấp chỗ ở",
+     "accommodate growth"
+    ],
+    [
+     "congestion",
+     "n",
+     "tắc nghẽn",
+     "traffic congestion"
+    ],
+    [
+     "prosperous",
+     "adj",
+     "thịnh vượng",
+     "a prosperous city"
+    ]
+   ],
+   "grammar": "This/These + N tham chiếu ý trước."
+  },
+  "15": {
+   "ans": "A",
+   "star": false,
+   "type": "arrange",
+   "vi": "Sắp xếp hội thoại: d → a → c → b → e.",
+   "why": "Louis hỏi 'What do you do to keep fit?' (d) → Susan kể (a) và hỏi lại 'How about you?' → Louis trả lời (c) → Susan khen (b) → Louis đồng tình (e).",
+   "wrong": {
+    "B": "c-a-d-b-e: c là câu trả lời, không thể mở đầu",
+    "C": "e-a-d-b-c: e là câu kết",
+    "D": "c-b-e-a-d: c không thể mở đầu"
+   },
+   "tip": "Câu hỏi đứng trước câu trả lời; 'How about you?' cần được đáp ngay sau.",
+   "vocab": [
+    [
+     "keep fit",
+     "phr",
+     "giữ dáng",
+     "How do you keep fit?"
+    ],
+    [
+     "well-being",
+     "n",
+     "sức khoẻ tinh thần và thể chất",
+     "physical well-being"
+    ]
+   ],
+   "grammar": ""
+  },
+  "16": {
+   "ans": "C",
+   "star": false,
+   "type": "arrange",
+   "vi": "c → b → a: hỏi đường → chỉ đường → cảm ơn.",
+   "why": "Mary hỏi đường (c), John chỉ (b), Mary cảm ơn (a).",
+   "wrong": {
+    "A": "c-a-b: cảm ơn trước khi được chỉ",
+    "B": "a-b-c: cảm ơn trước",
+    "D": "a-c-b: cảm ơn trước"
+   },
+   "tip": "Cảm ơn luôn đứng cuối.",
+   "vocab": [
+    [
+     "roundabout",
+     "n",
+     "bùng binh",
+     "go straight on to the roundabout"
+    ],
+    [
+     "exit",
+     "n",
+     "lối ra",
+     "take the second exit"
+    ]
+   ],
+   "grammar": ""
+  },
+  "17": {
+   "ans": "A",
+   "star": true,
+   "type": "arrange",
+   "vi": "Sắp xếp đoạn văn: d → b → c → e → a.",
+   "why": "d nêu trải nghiệm 'hai tuần ở trang trại' (câu chủ đề) → b 'chưa từng nghĩ nông nghiệp nặng nhọc thế' → c kể việc nặng cụ thể → e hệ quả 'ra mồ hôi, sụt cân' → a kết 'as a result... biết ơn nông dân, hiểu no pain, no gain'.",
+   "wrong": {
+    "B": "e-c-a-b-d: a (kết) ở giữa",
+    "C": "d-e-b-a-c: c phải đi trước e",
+    "D": "e-a-d-c-b: kết ở vị trí thứ hai"
+   },
+   "tip": "Tìm câu kết có 'as a result'. Tìm câu mở có thông tin nền.",
+   "vocab": [
+    [
+     "hands-on",
+     "adj",
+     "thực hành trực tiếp",
+     "hands-on experience"
+    ],
+    [
+     "appreciative",
+     "adj",
+     "biết ơn, trân trọng",
+     "appreciative of farming"
+    ],
+    [
+     "no pain, no gain",
+     "idiom",
+     "có làm mới có ăn",
+     "..."
+    ]
+   ],
+   "grammar": ""
+  },
+  "18": {
+   "ans": "B",
+   "star": false,
+   "type": "arrange",
+   "vi": "Thư ngân hàng: e → d → b → c → a.",
+   "why": "e thông báo thẻ từ được thay bằng thẻ chip → d 'Should you have received... please use it' → b 'This will automatically deactivate your magnetic stripe card' (this = việc dùng thẻ chip) → c thẻ từ hết hạn 31/8 → a trường hợp chưa nhận: liên hệ.",
+   "wrong": {
+    "A": "c-e-a-b-d: c phải đứng sau b",
+    "C": "e-a-b-d-c: b phải đứng sau d",
+    "D": "c-e-d-a-b: c không thể mở"
+   },
+   "tip": "Thư: câu thông báo chính trước, hướng dẫn sau, liên hệ cuối.",
+   "vocab": [
+    [
+     "deactivate",
+     "v",
+     "vô hiệu hoá",
+     "deactivate a card"
+    ],
+    [
+     "conversion",
+     "n",
+     "sự chuyển đổi",
+     "system conversion"
+    ],
+    [
+     "on delivery",
+     "phr",
+     "đang được giao",
+     "has been on delivery"
+    ]
+   ],
+   "grammar": "Should + S + have p.p (đảo ngữ điều kiện loại 1 trang trọng)."
+  },
+  "19": {
+   "ans": "B",
+   "star": false,
+   "type": "reading",
+   "vi": "Theo đoạn 1, 'decarbonisation' thật sự thì...",
+   "why": "Đoạn 1: cần 'bruising boardroom discussions, huge capital outlays, a complete redesign' nên tốn kém và đòi hỏi nhiều.",
+   "wrong": {
+    "A": "hire an expert agency là việc của greenwashing",
+    "C": "physically injures: hiểu sai 'bruising' (gay gắt)",
+    "D": "overlooked: không nói"
+   },
+   "tip": "Từ khoá 'huge capital outlays' = costly.",
+   "vocab": [
+    [
+     "decarbonisation",
+     "n",
+     "khử carbon",
+     "genuine decarbonisation"
+    ],
+    [
+     "outlay",
+     "n",
+     "khoản chi",
+     "capital outlays"
+    ],
+    [
+     "bruising",
+     "adj",
+     "gay gắt, căng thẳng",
+     "bruising discussions"
+    ]
+   ],
+   "grammar": ""
+  },
+  "20": {
+   "ans": "B",
+   "star": false,
+   "type": "reading-summary",
+   "vi": "Tóm tắt đoạn 1: các doanh nghiệp phát thải lớn thích gắn nhãn 'net-zero' hơn là khử carbon thật.",
+   "why": "Ý chính đoạn: giám đốc thuê công ty quảng cáo dán nhãn xanh thay vì thật sự cắt giảm.",
+   "wrong": {
+    "A": "'greenwashing wisely': đoạn không khuyên",
+    "C": "ý kiến giám đốc chia rẽ: không nói",
+    "D": "'exponential growth': không phải ý chính"
+   },
+   "tip": "Câu tóm tắt: nhìn ý chung, loại đáp án có chi tiết nhỏ hoặc khẳng định lạ.",
+   "vocab": [
+    [
+     "greenwashing",
+     "n",
+     "tẩy xanh",
+     "a boom in greenwashing"
+    ],
+    [
+     "emitter",
+     "n",
+     "bên phát thải",
+     "high-emitting firms"
+    ]
+   ],
+   "grammar": ""
+  },
+  "21": {
+   "ans": "A",
+   "star": false,
+   "type": "reading-detail",
+   "vi": "Ví dụ KHÔNG được nêu là sản phẩm bị tẩy xanh?",
+   "why": "Đoạn 2 nêu: chuyến bay không tội lỗi, xăng 'zero-impact', thịt xông khói 'net-zero'. Không có đồ điện tử không phân huỷ.",
+   "wrong": {
+    "B": "zero-impact fuel: có",
+    "C": "guilt-free flights: có",
+    "D": "net-zero bacon: có"
+   },
+   "tip": "Dạng NOT: gạch lần lượt ba ví dụ trong đoạn.",
+   "vocab": [
+    [
+     "guilt-free",
+     "adj",
+     "không thấy tội lỗi",
+     "guilt-free flights"
+    ],
+    [
+     "non-degradable",
+     "adj",
+     "không phân huỷ",
+     "non-degradable plastic"
+    ]
+   ],
+   "grammar": ""
+  },
+  "22": {
+   "ans": "D",
+   "star": false,
+   "type": "reading-vocab",
+   "vi": "'glossy' (PR bóng bẩy) nghĩa gần nhất là...",
+   "why": "'glossy PR' = quảng bá hào nhoáng, hấp dẫn nhưng bề ngoài: appealing but superficial.",
+   "wrong": {
+    "A": "costly but ineffective",
+    "B": "expensive but essential",
+    "C": "confusing but engaging"
+   },
+   "tip": "Đoán nghĩa theo vế đối: 'glossy PR' đối lập 'structural reform' (cải cách thực chất).",
+   "vocab": [
+    [
+     "glossy",
+     "adj",
+     "bóng bẩy, hào nhoáng",
+     "glossy PR"
+    ],
+    [
+     "superficial",
+     "adj",
+     "hời hợt",
+     "a superficial change"
+    ]
+   ],
+   "grammar": ""
+  },
+  "23": {
+   "ans": "B",
+   "star": false,
+   "type": "reading-ref",
+   "vi": "'They' ở đoạn 2 chỉ...",
+   "why": "'oil and gas giants have grasped that direct denial is reputationally toxic. They have therefore swapped...' 'They' = oil and gas giants.",
+   "wrong": {
+    "A": "the United States",
+    "C": "claims",
+    "D": "regulators in Europe"
+   },
+   "tip": "Đại từ thay cho chủ ngữ của câu liền trước.",
+   "vocab": [
+    [
+     "swap",
+     "v",
+     "đổi",
+     "swapped denial for green paint"
+    ],
+    [
+     "toxic",
+     "adj",
+     "độc hại",
+     "reputationally toxic"
+    ]
+   ],
+   "grammar": ""
+  },
+  "24": {
+   "ans": "D",
+   "star": true,
+   "type": "reading-paraphrase",
+   "vi": "'Exposing this deception is essential if clichés are to be replaced by real, measurable emission cuts.' (Vạch trần sự lừa dối này là thiết yếu nếu muốn thay lời sáo rỗng bằng cắt giảm thật.)",
+   "why": "D: nỗ lực giảm phát thải thật không thể thay thế lời lẽ hoa mỹ nếu greenwashing chưa bị phơi bày.",
+   "wrong": {
+    "A": "'Not until genuine efforts are recognised...' đảo trình tự nhân quả.",
+    "B": "'No sooner had empty resolutions...' sai nghĩa.",
+    "C": "'Were it not for genuine efforts...' ý khác."
+   },
+   "tip": "Đáp án cấu trúc đảo ngữ khó: tách ý chính trước (cần phơi bày thì mới có cắt giảm thật).",
+   "vocab": [
+    [
+     "expose",
+     "v",
+     "vạch trần",
+     "expose a deception"
+    ],
+    [
+     "cliché",
+     "n",
+     "lời sáo rỗng",
+     "replace clichés"
+    ]
+   ],
+   "grammar": "if clichés are to be replaced: if + be to + V3 (mục đích)."
+  },
+  "25": {
+   "ans": "C",
+   "star": false,
+   "type": "reading",
+   "vi": "Theo bài, việc các hãng nhiên liệu hoá thạch dùng lớp sơn 'xanh' được nêu như...",
+   "why": "Đoạn 2: 'The fossil-fuel sector exemplifies the issue' = ví dụ cụ thể của greenwashing.",
+   "wrong": {
+    "A": "phản ứng nhanh với nhu cầu",
+    "B": "cách tranh cãi các tuyên bố",
+    "D": "ứng dụng khoa học khí hậu"
+   },
+   "tip": "exemplify = là ví dụ.",
+   "vocab": [
+    [
+     "exemplify",
+     "v",
+     "là ví dụ điển hình",
+     "exemplifies the issue"
+    ],
+    [
+     "token",
+     "adj",
+     "mang tính hình thức",
+     "token investments"
+    ]
+   ],
+   "grammar": ""
+  },
+  "26": {
+   "ans": "A",
+   "star": true,
+   "type": "reading-inference",
+   "vi": "Có thể suy ra gì từ bài?",
+   "why": "A: công chúng lo ngại môi trường nhưng dễ tin nhãn 'thân thiện', giúp greenwashing nở rộ. Bài nói greenwashing 'lulls the public' và bùng phát khi lo ngại tăng.",
+   "wrong": {
+    "B": "Cơ quan quản lý có đủ công cụ: sai, bài nói enforcement lags behind.",
+    "C": "Lợi nhuận dùng tái đầu tư vào năng lượng tái tạo: bài chỉ nói 'token investments'.",
+    "D": "Chưa có bằng chứng bài nói greenwashing 'nhấn mạnh sự cấp thiết đổi thay'; bài nói nó làm trì hoãn."
+   },
+   "tip": "Suy luận: đáp án phải được bài ngầm ủng hộ, không phải điều bài chỉ nhắc thoáng qua hay trái ngược.",
+   "vocab": [
+    [
+     "complacency",
+     "n",
+     "sự tự mãn, thờ ơ",
+     "public complacency"
+    ],
+    [
+     "infer",
+     "v",
+     "suy ra",
+     "It can be inferred that..."
+    ]
+   ],
+   "grammar": ""
+  },
+  "27": {
+   "ans": "C",
+   "star": true,
+   "type": "insert-sentence",
+   "vi": "Chèn: 'Yet greenwashing is arguably more insidious.' (Thế nhưng greenwashing có lẽ còn xảo quyệt hơn.)",
+   "why": "Đáp án chốt: C, vị trí [I] (sau các ví dụ quảng cáo như chuyến bay 'guilt-free', xăng 'zero-impact', thịt 'net-zero' và trước câu 'Advertising trickery is ancient, yet...'). 'Yet greenwashing is arguably more insidious' đặt ngay sau chuỗi ví dụ để nhấn mạnh mức độ xảo quyệt, rồi các câu sau giải thích. TODO: kiểm lại vị trí ký hiệu [I]-[IV] trên đề gốc trước khi lên hình.",
+   "wrong": {
+    "A": "[II]: (cần đối chiếu đề gốc)",
+    "B": "[IV]: (cần đối chiếu đề gốc)",
+    "D": "[III]: Znews ghi D; nếu đề gốc cho thấy [III] hợp lý hơn thì báo user."
+   },
+   "tip": "Câu cần chèn có 'Yet/Whereas/Thus': đọc câu trước và sau, câu sau phải giải thích hoặc nối tiếp.",
+   "vocab": [
+    [
+     "insidious",
+     "adj",
+     "xảo quyệt, ngấm ngầm",
+     "insidious effects"
+    ],
+    [
+     "arguably",
+     "adv",
+     "có thể cho là",
+     "arguably the best"
+    ]
+   ],
+   "grammar": "Yet đầu câu = nhưng/tuy nhiên.",
+   "flag": "Mâu thuẫn nguồn: ELSA (C) vs Znews và Claude (D). User chốt C."
+  },
+  "28": {
+   "ans": "B",
+   "star": true,
+   "type": "reading-summary",
+   "vi": "Tóm tắt cả bài: làn sóng greenwashing mới cho phép doanh nghiệp che giấu ô nhiễm sau nhãn sinh thái, đánh lạc hướng khỏi việc cắt giảm phát thải nhanh mà các nhà khoa học cho là then chốt.",
+   "why": "B bao quát 4 đoạn: greenwashing (đoạn 1-2), vì sao quan trọng (đoạn 3), cắt giảm thật là cần thiết.",
+   "wrong": {
+    "A": "chỉ nói 'chọn greenwashing thay phủ nhận'",
+    "C": "'pervading everyday products' và 'sustainable developments' lệch ý",
+    "D": "'attracting attention of policymakers' không có"
+   },
+   "tip": "Câu tóm tắt: chọn đáp án có ý chính của MỌI đoạn, tránh chi tiết hẹp.",
+   "vocab": [
+    [
+     "divert",
+     "v",
+     "đánh lạc hướng",
+     "divert scrutiny"
+    ],
+    [
+     "scrutiny",
+     "n",
+     "sự soi xét",
+     "public scrutiny"
+    ]
+   ],
+   "grammar": ""
+  },
+  "29": {
+   "ans": "B",
+   "star": false,
+   "type": "cloze-ad",
+   "vi": "over 100 famous galleries (29) which are derived from global art capitals...",
+   "why": "Mệnh đề quan hệ thay cho 'galleries' (vật), làm chủ ngữ của 'are derived': 'which'.",
+   "wrong": {
+    "A": "who: chỉ người",
+    "C": "whom: tân ngữ chỉ người",
+    "D": "whose: cần danh từ theo sau"
+   },
+   "tip": "Chọn đại từ quan hệ theo (1) người/vật (2) chức năng.",
+   "vocab": [
+    [
+     "derive",
+     "v",
+     "bắt nguồn",
+     "derived from"
+    ],
+    [
+     "showcase",
+     "v",
+     "trưng bày",
+     "showcase 100 galleries"
+    ]
+   ],
+   "grammar": "which = đại từ quan hệ chỉ vật, làm chủ ngữ."
+  },
+  "30": {
+   "ans": "B",
+   "star": false,
+   "type": "cloze-ad",
+   "vi": "...alongside Vietnam's (30) leading art institutions.",
+   "why": "leading + N = hàng đầu; collocation 'leading art institutions'.",
+   "wrong": {
+    "A": "heading: tiêu đề",
+    "C": "flying",
+    "D": "rating: xếp hạng"
+   },
+   "tip": "Collocation: leading institutions/companies.",
+   "vocab": [
+    [
+     "leading",
+     "adj",
+     "hàng đầu",
+     "leading institutions"
+    ],
+    [
+     "alongside",
+     "prep",
+     "bên cạnh",
+     "alongside famous galleries"
+    ]
+   ],
+   "grammar": ""
+  },
+  "31": {
+   "ans": "A",
+   "star": false,
+   "type": "cloze-ad",
+   "vi": "...a wide (31) range of oil paintings...",
+   "why": "'a wide range of' = nhiều loại.",
+   "wrong": {
+    "B": "deal: a great deal of + không đếm được",
+    "C": "number: a large number of",
+    "D": "amount: a large amount of"
+   },
+   "tip": "Cụm cố định: a wide range of.",
+   "vocab": [
+    [
+     "a wide range of",
+     "phr",
+     "nhiều loại",
+     "a wide range of styles"
+    ],
+    [
+     "mixed media",
+     "n",
+     "phối hợp chất liệu",
+     "mixed media art"
+    ]
+   ],
+   "grammar": ""
+  },
+  "32": {
+   "ans": "D",
+   "star": false,
+   "type": "cloze-ad",
+   "vi": "...insightful discussions (32) held by famous artists and curators...",
+   "why": "Rút gọn mệnh đề quan hệ bị động: discussions (which are) held by → discussions held by.",
+   "wrong": {
+    "A": "have held",
+    "B": "be holding",
+    "C": "holding: chủ động, sai nghĩa"
+   },
+   "tip": "Sau danh từ + by + người: rút gọn bị động bằng V3.",
+   "vocab": [
+    [
+     "curator",
+     "n",
+     "người phụ trách triển lãm",
+     "curators of the museum"
+    ],
+    [
+     "insightful",
+     "adj",
+     "sâu sắc",
+     "insightful discussions"
+    ]
+   ],
+   "grammar": "Rút gọn mệnh đề quan hệ bị động bằng V3."
+  },
+  "33": {
+   "ans": "C",
+   "star": false,
+   "type": "cloze-ad",
+   "vi": "...unique opportunity for (33) collectors, investors, and art enthusiasts...",
+   "why": "Sau 'for' cần danh từ người song song với investors, enthusiasts: collectors.",
+   "wrong": {
+    "A": "collectively: trạng từ",
+    "B": "collect: động từ",
+    "D": "collective: tính từ/danh từ tập thể"
+   },
+   "tip": "Dạng từ song song: collectors, investors, enthusiasts.",
+   "vocab": [
+    [
+     "collector",
+     "n",
+     "nhà sưu tầm",
+     "art collector"
+    ],
+    [
+     "enthusiast",
+     "n",
+     "người đam mê",
+     "art enthusiasts"
+    ]
+   ],
+   "grammar": ""
+  },
+  "34": {
+   "ans": "C",
+   "star": false,
+   "type": "cloze-ad",
+   "vi": "...discover emerging talents and (34) pick up some artworks.",
+   "why": "'pick up' ở đây = mua được, sở hữu (tác phẩm). Song song 'discover ... and pick up ...'.",
+   "wrong": {
+    "A": "fill up: làm đầy",
+    "B": "come up: xuất hiện",
+    "D": "get up: thức dậy"
+   },
+   "tip": "Phrasal verb: dùng nghĩa từng cụm để loại.",
+   "vocab": [
+    [
+     "pick up",
+     "phr v",
+     "mua được, nhặt",
+     "pick up a bargain"
+    ],
+    [
+     "emerging",
+     "adj",
+     "mới nổi",
+     "emerging talents"
+    ]
+   ],
+   "grammar": ""
+  },
+  "35": {
+   "ans": "C",
+   "star": false,
+   "type": "cloze-leaflet",
+   "vi": "several tips to help you make a routine (35) of being active.",
+   "why": "routine of + V-ing: một thói quen về việc.",
+   "wrong": {
+    "A": "at",
+    "B": "to",
+    "D": "in"
+   },
+   "tip": "Cụm: routine of doing something.",
+   "vocab": [
+    [
+     "routine",
+     "n",
+     "thói quen",
+     "daily routine"
+    ]
+   ],
+   "grammar": ""
+  },
+  "36": {
+   "ans": "D",
+   "star": false,
+   "type": "cloze-leaflet",
+   "vi": "Track your progress using a health app (36) or a paper checklist.",
+   "why": "Hai lựa chọn tương đương: 'or'.",
+   "wrong": {
+    "A": "nor: phủ định",
+    "B": "but: đối lập",
+    "C": "so: kết quả"
+   },
+   "tip": "Hai công cụ thay thế nhau: or.",
+   "vocab": [
+    [
+     "track",
+     "v",
+     "theo dõi",
+     "track progress"
+    ],
+    [
+     "checklist",
+     "n",
+     "danh sách kiểm",
+     "paper checklist"
+    ]
+   ],
+   "grammar": ""
+  },
+  "37": {
+   "ans": "D",
+   "star": false,
+   "type": "cloze-leaflet",
+   "vi": "...carrying (37) heavy grocery bags and climbing the stairs.",
+   "why": "Trật tự: tính từ + danh từ ghép: heavy grocery bags.",
+   "wrong": {
+    "A": "heavy bags grocery",
+    "B": "bags grocery heavy",
+    "C": "bags heavy grocery"
+   },
+   "tip": "Trật tự: tính từ (heavy) + danh từ bổ nghĩa (grocery) + danh từ chính (bags).",
+   "vocab": [
+    [
+     "grocery",
+     "n",
+     "hàng tạp hoá",
+     "grocery bags"
+    ],
+    [
+     "strength-building",
+     "adj",
+     "tăng sức mạnh",
+     "strength-building activities"
+    ]
+   ],
+   "grammar": "Danh từ ghép."
+  },
+  "38": {
+   "ans": "D",
+   "star": false,
+   "type": "cloze-leaflet",
+   "vi": "Invite friends and (38) other family members to join in.",
+   "why": "other + danh từ số nhiều: other family members.",
+   "wrong": {
+    "A": "another + N số ít",
+    "B": "others: đại từ, không đi với N",
+    "C": "the others: đại từ"
+   },
+   "tip": "other + N số nhiều; others = đại từ.",
+   "vocab": [
+    [
+     "join in",
+     "phr v",
+     "tham gia",
+     "join in the game"
+    ]
+   ],
+   "grammar": "other/another/others."
+  },
+  "39": {
+   "ans": "C",
+   "star": false,
+   "type": "cloze-leaflet",
+   "vi": "...try (39) engaging everyone's competitive side with challenges...",
+   "why": "'engage' = thu hút, khơi dậy: try engaging everyone's competitive side.",
+   "wrong": {
+    "A": "replacing",
+    "B": "contrasting",
+    "D": "comparing"
+   },
+   "tip": "Thế nghĩa: khơi dậy tính ganh đua.",
+   "vocab": [
+    [
+     "engage",
+     "v",
+     "khơi dậy, thu hút",
+     "engage the audience"
+    ],
+    [
+     "competitive",
+     "adj",
+     "ganh đua",
+     "competitive side"
+    ]
+   ],
+   "grammar": "try + V-ing (thử làm)."
+  },
+  "40": {
+   "ans": "D",
+   "star": false,
+   "type": "cloze-leaflet",
+   "vi": "...if your plan works (40) wonders to maintain your motivation.",
+   "why": "idiom 'work wonders': có hiệu quả kỳ diệu.",
+   "wrong": {
+    "A": "values",
+    "B": "legends",
+    "C": "marvels"
+   },
+   "tip": "Cụm cố định: work wonders.",
+   "vocab": [
+    [
+     "work wonders",
+     "idiom",
+     "có hiệu quả tuyệt vời",
+     "Exercise works wonders."
+    ],
+    [
+     "motivation",
+     "n",
+     "động lực",
+     "maintain motivation"
+    ]
+   ],
+   "grammar": ""
+  }
  }
 }
