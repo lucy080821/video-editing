@@ -560,7 +560,7 @@
    "ans": "B",
    "star": false,
    "type": "reading",
-   "vi": "Theo đoạn 1, 'decarbonisation' thật sự thì...",
+   "vi": "Khử carbon thật sự đòi hỏi những cuộc thảo luận căng thẳng ở phòng họp, khoản chi vốn khổng lồ và thiết kế lại hoàn toàn mô hình của công ty.",
    "why": "Đoạn 1: cần 'bruising boardroom discussions, huge capital outlays, a complete redesign' nên tốn kém và đòi hỏi nhiều.",
    "wrong": {
     "A": "hire an expert agency là việc của greenwashing",
@@ -594,7 +594,7 @@
    "ans": "B",
    "star": false,
    "type": "reading-summary",
-   "vi": "Tóm tắt đoạn 1: các doanh nghiệp phát thải lớn thích gắn nhãn 'net-zero' hơn là khử carbon thật.",
+   "vi": "Dễ hơn nhiều là thuê một công ty quảng cáo sáng tạo dán lên sản phẩm các nhãn như 'trung hoà carbon' hay 'net-zero', trấn an giới phê bình, nhà đầu tư và cả trẻ em quan tâm môi trường, trong khi khí thải vẫn không được giải quyết.",
    "why": "Ý chính đoạn: giám đốc thuê công ty quảng cáo dán nhãn xanh thay vì thật sự cắt giảm.",
    "wrong": {
     "A": "'greenwashing wisely': đoạn không khuyên",
@@ -622,7 +622,7 @@
    "ans": "A",
    "star": false,
    "type": "reading-detail",
-   "vi": "Ví dụ KHÔNG được nêu là sản phẩm bị tẩy xanh?",
+   "vi": "Website hàng không hứa hẹn chuyến bay không tội lỗi, trạm xăng khoe nhiên liệu không tác động, và cả thịt xông khói siêu thị cũng được quảng cáo là net-zero.",
    "why": "Đoạn 2 nêu: chuyến bay không tội lỗi, xăng 'zero-impact', thịt xông khói 'net-zero'. Không có đồ điện tử không phân huỷ.",
    "wrong": {
     "B": "zero-impact fuel: có",
@@ -650,7 +650,7 @@
    "ans": "D",
    "star": false,
    "type": "reading-vocab",
-   "vi": "'glossy' (PR bóng bẩy) nghĩa gần nhất là...",
+   "vi": "Trước sự soi xét ngày càng tăng, nhiều hội đồng quản trị thích quảng bá PR ______ hơn là cải cách cơ cấu.",
    "why": "'glossy PR' = quảng bá hào nhoáng, hấp dẫn nhưng bề ngoài: appealing but superficial.",
    "wrong": {
     "A": "costly but ineffective",
@@ -678,7 +678,7 @@
    "ans": "B",
    "star": false,
    "type": "reading-ref",
-   "vi": "'They' ở đoạn 2 chỉ...",
+   "vi": "Các ông lớn dầu khí nhận ra rằng phủ nhận trắng trợn là độc hại về danh tiếng. ______ vì vậy đã đổi chiến thuật phủ nhận sang một lớp sơn 'xanh'.",
    "why": "'oil and gas giants have grasped that direct denial is reputationally toxic. They have therefore swapped...' 'They' = oil and gas giants.",
    "wrong": {
     "A": "the United States",
@@ -706,7 +706,7 @@
    "ans": "D",
    "star": true,
    "type": "reading-paraphrase",
-   "vi": "'Exposing this deception is essential if clichés are to be replaced by real, measurable emission cuts.' (Vạch trần sự lừa dối này là thiết yếu nếu muốn thay lời sáo rỗng bằng cắt giảm thật.)",
+   "vi": "Vạch trần sự lừa dối này là thiết yếu nếu muốn thay lời sáo rỗng bằng những đợt cắt giảm phát thải thật và đo lường được.",
    "why": "D: nỗ lực giảm phát thải thật không thể thay thế lời lẽ hoa mỹ nếu greenwashing chưa bị phơi bày.",
    "wrong": {
     "A": "'Not until genuine efforts are recognised...' đảo trình tự nhân quả.",
@@ -734,7 +734,7 @@
    "ans": "C",
    "star": false,
    "type": "reading",
-   "vi": "Theo bài, việc các hãng nhiên liệu hoá thạch dùng lớp sơn 'xanh' được nêu như...",
+   "vi": "Ngành nhiên liệu hoá thạch chuyển sang 'sơn xanh', khoe những khoản đầu tư mang tính hình thức vào năng lượng tái tạo trong khi mở rộng khai thác. Bài nhắc điều này như thế nào?",
    "why": "Đoạn 2: 'The fossil-fuel sector exemplifies the issue' = ví dụ cụ thể của greenwashing.",
    "wrong": {
     "A": "phản ứng nhanh với nhu cầu",
@@ -762,7 +762,7 @@
    "ans": "A",
    "star": true,
    "type": "reading-inference",
-   "vi": "Có thể suy ra gì từ bài?",
+   "vi": "Hãy tìm ý mà bài ngầm cho thấy, không chỉ nhắc thoáng qua và không trái với bài.",
    "why": "A: công chúng lo ngại môi trường nhưng dễ tin nhãn 'thân thiện', giúp greenwashing nở rộ. Bài nói greenwashing 'lulls the public' và bùng phát khi lo ngại tăng.",
    "wrong": {
     "B": "Cơ quan quản lý có đủ công cụ: sai, bài nói enforcement lags behind.",
@@ -790,14 +790,14 @@
    "ans": "C",
    "star": true,
    "type": "insert-sentence",
-   "vi": "Chèn: 'Yet greenwashing is arguably more insidious.' (Thế nhưng greenwashing có lẽ còn xảo quyệt hơn.)",
-   "why": "Đáp án chốt: C, vị trí [I] (sau các ví dụ quảng cáo như chuyến bay 'guilt-free', xăng 'zero-impact', thịt 'net-zero' và trước câu 'Advertising trickery is ancient, yet...'). 'Yet greenwashing is arguably more insidious' đặt ngay sau chuỗi ví dụ để nhấn mạnh mức độ xảo quyệt, rồi các câu sau giải thích. TODO: kiểm lại vị trí ký hiệu [I]-[IV] trên đề gốc trước khi lên hình.",
+   "vi": "Chèn câu 'Thế nhưng greenwashing có lẽ còn xảo quyệt hơn' vào đúng chỗ trong bài.",
+   "why": "Theo đáp án chốt là C, vị trí [I], ngay sau chuỗi ví dụ quảng cáo ở đầu đoạn hai (chuyến bay, xăng, thịt xông khói gắn nhãn xanh). Câu cần chèn nói greenwashing có lẽ còn xảo quyệt hơn, vì nó len vào cả những món đồ thường ngày.",
    "wrong": {
-    "A": "[II]: (cần đối chiếu đề gốc)",
-    "B": "[IV]: (cần đối chiếu đề gốc)",
-    "D": "[III]: Znews ghi D; nếu đề gốc cho thấy [III] hợp lý hơn thì báo user."
+    "A": "Vị trí hai, đứng giữa đoạn nói về cải cách và áp lực quản lý, chưa có ý nào để 'Yet' đối lập.",
+    "B": "Vị trí bốn, nằm cuối bài, nơi tác giả đã kết luận, nên không còn chỗ cho ý 'xảo quyệt hơn'.",
+    "D": "Vị trí ba, nơi bài đang so sánh greenwashing với phủ nhận khí hậu, dễ gây nhầm."
    },
-   "tip": "Câu cần chèn có 'Yet/Whereas/Thus': đọc câu trước và sau, câu sau phải giải thích hoặc nối tiếp.",
+   "tip": "Câu cần chèn có Yet, However hay This thì đọc câu ngay trước và ngay sau vị trí, xem câu trước có ý để đối lập hoặc tiếp nối không.",
    "vocab": [
     [
      "insidious",
@@ -819,7 +819,7 @@
    "ans": "B",
    "star": true,
    "type": "reading-summary",
-   "vi": "Tóm tắt cả bài: làn sóng greenwashing mới cho phép doanh nghiệp che giấu ô nhiễm sau nhãn sinh thái, đánh lạc hướng khỏi việc cắt giảm phát thải nhanh mà các nhà khoa học cho là then chốt.",
+   "vi": "Chọn câu tóm tắt đầy đủ ý chính của cả bài.",
    "why": "B bao quát 4 đoạn: greenwashing (đoạn 1-2), vì sao quan trọng (đoạn 3), cắt giảm thật là cần thiết.",
    "wrong": {
     "A": "chỉ nói 'chọn greenwashing thay phủ nhận'",
@@ -847,7 +847,7 @@
    "ans": "B",
    "star": false,
    "type": "cloze-ad",
-   "vi": "over 100 famous galleries (29) which are derived from global art capitals...",
+   "vi": "Triển lãm trưng bày hơn 100 phòng tranh nổi tiếng (29) ______ đến từ các thủ đô nghệ thuật thế giới, bên cạnh các cơ sở nghệ thuật (30) ______ của Việt Nam.",
    "why": "Mệnh đề quan hệ thay cho 'galleries' (vật), làm chủ ngữ của 'are derived': 'which'.",
    "wrong": {
     "A": "who: chỉ người",
@@ -875,7 +875,7 @@
    "ans": "B",
    "star": false,
    "type": "cloze-ad",
-   "vi": "...alongside Vietnam's (30) leading art institutions.",
+   "vi": "...bên cạnh các cơ sở nghệ thuật (30) ______ của Việt Nam.",
    "why": "leading + N = hàng đầu; collocation 'leading art institutions'.",
    "wrong": {
     "A": "heading: tiêu đề",
@@ -903,7 +903,7 @@
    "ans": "A",
    "star": false,
    "type": "cloze-ad",
-   "vi": "...a wide (31) range of oil paintings...",
+   "vi": "Khách tham quan sẽ được tiếp xúc với (31) ______ tranh sơn dầu, điêu khắc, nghệ thuật số và chất liệu tổng hợp, kết hợp phong cách truyền thống và đương đại.",
    "why": "'a wide range of' = nhiều loại.",
    "wrong": {
     "B": "deal: a great deal of + không đếm được",
@@ -931,7 +931,7 @@
    "ans": "D",
    "star": false,
    "type": "cloze-ad",
-   "vi": "...insightful discussions (32) held by famous artists and curators...",
+   "vi": "Sự kiện có trình diễn nghệ thuật trực tiếp và các buổi thảo luận sâu sắc (32) ______ bởi các nghệ sĩ và giám tuyển nổi tiếng.",
    "why": "Rút gọn mệnh đề quan hệ bị động: discussions (which are) held by → discussions held by.",
    "wrong": {
     "A": "have held",
@@ -959,7 +959,7 @@
    "ans": "C",
    "star": false,
    "type": "cloze-ad",
-   "vi": "...unique opportunity for (33) collectors, investors, and art enthusiasts...",
+   "vi": "Đây là cơ hội độc đáo cho (33) ______, nhà đầu tư và người đam mê nghệ thuật khám phá tài năng mới nổi.",
    "why": "Sau 'for' cần danh từ người song song với investors, enthusiasts: collectors.",
    "wrong": {
     "A": "collectively: trạng từ",
@@ -987,7 +987,7 @@
    "ans": "C",
    "star": false,
    "type": "cloze-ad",
-   "vi": "...discover emerging talents and (34) pick up some artworks.",
+   "vi": "...khám phá tài năng mới nổi và (34) ______ vài tác phẩm. Đừng bỏ lỡ lễ hội nghệ thuật tuyệt vời này!",
    "why": "'pick up' ở đây = mua được, sở hữu (tác phẩm). Song song 'discover ... and pick up ...'.",
    "wrong": {
     "A": "fill up: làm đầy",
@@ -1015,7 +1015,7 @@
    "ans": "C",
    "star": false,
    "type": "cloze-leaflet",
-   "vi": "several tips to help you make a routine (35) of being active.",
+   "vi": "Nếu bạn không vốn thích thể thao, đây là vài mẹo giúp bạn tạo thói quen (35) ______ việc năng động.",
    "why": "routine of + V-ing: một thói quen về việc.",
    "wrong": {
     "A": "at",
@@ -1037,7 +1037,7 @@
    "ans": "D",
    "star": false,
    "type": "cloze-leaflet",
-   "vi": "Track your progress using a health app (36) or a paper checklist.",
+   "vi": "Theo dõi tiến độ bằng ứng dụng sức khoẻ (36) ______ danh sách kiểm trên giấy.",
    "why": "Hai lựa chọn tương đương: 'or'.",
    "wrong": {
     "A": "nor: phủ định",
@@ -1065,7 +1065,7 @@
    "ans": "D",
    "star": false,
    "type": "cloze-leaflet",
-   "vi": "...carrying (37) heavy grocery bags and climbing the stairs.",
+   "vi": "Tận dụng mọi cơ hội làm các hoạt động tăng sức mạnh như xách (37) ______ và leo cầu thang.",
    "why": "Trật tự: tính từ + danh từ ghép: heavy grocery bags.",
    "wrong": {
     "A": "heavy bags grocery",
@@ -1093,7 +1093,7 @@
    "ans": "D",
    "star": false,
    "type": "cloze-leaflet",
-   "vi": "Invite friends and (38) other family members to join in.",
+   "vi": "Rủ bạn bè và (38) ______ thành viên gia đình tham gia.",
    "why": "other + danh từ số nhiều: other family members.",
    "wrong": {
     "A": "another + N số ít",
@@ -1115,7 +1115,7 @@
    "ans": "C",
    "star": false,
    "type": "cloze-leaflet",
-   "vi": "...try (39) engaging everyone's competitive side with challenges...",
+   "vi": "Thử (39) ______ tính hiếu thắng của mọi người bằng thử thách như xem ai đi nhiều bước nhất trong ngày.",
    "why": "'engage' = thu hút, khơi dậy: try engaging everyone's competitive side.",
    "wrong": {
     "A": "replacing",
@@ -1143,7 +1143,7 @@
    "ans": "D",
    "star": false,
    "type": "cloze-leaflet",
-   "vi": "...if your plan works (40) wonders to maintain your motivation.",
+   "vi": "Thưởng cho mình một món như chương trình TV yêu thích nếu kế hoạch (40) ______ để giữ động lực.",
    "why": "idiom 'work wonders': có hiệu quả kỳ diệu.",
    "wrong": {
     "A": "values",

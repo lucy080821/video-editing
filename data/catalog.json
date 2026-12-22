@@ -547,8 +547,22 @@
   "title": "Giải chi tiết đề Tiếng Anh tốt nghiệp THPT 2025 mã đề 1101 | Phần 1: câu 1-18",
   "motherVideo": null,
   "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Đọc Trước Sau Rồi Mới Chọn!",
-  "note": "Chưa có ngày đăng (anh Tuấn duyệt rồi mới đăng). Không ghép intro 13s (anh Tuấn yêu cầu 22/12). Chia 2 phần vì quota ElevenLabs; phần 2 (câu 19-40) chưa làm. Đáp án 27 = C theo anh Tuấn (ELSA); Znews và Claude giải ra D.",
+  "note": "Chưa có ngày đăng (anh Tuấn duyệt rồi mới đăng). Không ghép intro 13s (anh Tuấn yêu cầu 22/12). Chia 2 phần vì quota ElevenLabs; phần 2 (câu 19-40) chưa làm. Đáp án 27 = C theo anh Tuấn (ELSA); Znews và Claude giải ra D. Đã bỏ cảnh mở đầu (22/12).",
   "file": "giai-chi-tiet-de-tieng-anh-tot-nghiep-thpt-2025-ma-de-1101-phan-1-cau-1-18.mp4",
-  "duration": 1864.1
+  "duration": 1821.4
+ },
+ {
+  "id": "2026-12-22-de1101-p2",
+  "date": null,
+  "kind": "video",
+  "variant": "scribe-giai-de",
+  "topic": "Giải chi tiết đề Tiếng Anh tốt nghiệp THPT 2025 mã đề 1101, phần 2 (câu 19-40): đọc hiểu greenwashing, chèn câu, tóm tắt, điền thông báo triển lãm, điền tờ rơi; phần thưởng bảng 40 từ, mẹo 3 dạng, chiến lược 50 phút",
+  "keyword": "giải chi tiết đề tiếng anh thpt 2025",
+  "title": "Giải chi tiết đề Tiếng Anh tốt nghiệp THPT 2025 mã đề 1101 | Phần 2: câu 19-40",
+  "motherVideo": "2026-12-22-de1101-p1",
+  "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Gạch Từ Khóa Rồi Mới Chọn!",
+  "note": "Chưa có ngày đăng. Không ghép intro 13s, đã bỏ cảnh mở đầu (22/12). Câu 27 = C theo anh Tuấn (ELSA); Znews và Claude giải ra D. Lời giải câu 27 chỉ là tạm.",
+  "file": "giai-chi-tiet-de-tieng-anh-tot-nghiep-thpt-2025-ma-de-1101-phan-2-cau-19-40.mp4",
+  "duration": 2046.7
  }
 ]
