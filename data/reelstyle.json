@@ -11,6 +11,7 @@
    "Thumbnail Shorts, SEO 3 nền tảng, nội dung chính xác"
   ],
   "rules": [
+   "Từ 24/12/2026 (anh Tuấn chốt): phong cách, bảng màu, font và chất giấy GIỮ NGUYÊN như video Tam Giác Đều. Đa dạng giờ nằm ở: kiểu hook, dạng kể chuyện, đồ vật cắt dán hợp chủ đề, bố cục, chuyển cảnh và nhạc. Các quy tắc bên dưới về xoay vòng bộ hình, nền, bảng màu, font hết hiệu lực; phần còn lại vẫn áp dụng.",
    "KHÔNG dùng lại nguyên khuôn vox.html/vox_build.py của reel trước rồi chỉ thay chữ. voxTemplate/voxBuild chỉ là điểm xuất phát kỹ thuật (render HTML → Playwright → ffmpeg, đồng bộ giọng/phụ đề/SFX); mỗi reel phải thiết kế lại cảnh, bố cục và chuyển động cho hợp chủ đề.",
    "So sánh với trường \"visual\" của 5 reel gần nhất trong posts: KHÔNG lặp lại cùng bộ (nền + bảng màu), cùng dạng kể chuyện, cùng kiểu hook, cùng thể loại nhạc. Reel đầu tiên áp dụng (chưa có visual) thì phải khác rõ nền giấy kem + bút dạ vàng + thanh nhịp của các reel Vox trước.",
    "Bộ hình (chọn 1, xoay vòng): giấy kem + bút dạ (Vox cũ); bảng phấn xanh đen + chữ phấn; vở kẻ ô/kẻ dòng + bút bi đỏ chấm bài; bảng trắng + bút lông nhiều màu; nền tối neon; bản vẽ kỹ thuật blueprint; bảng ghim giấy note dán; giao diện điện thoại/tin nhắn chat; phong cách tờ đề thi trắc nghiệm; truyện tranh khung + bong bóng thoại; bản đồ/hành trình; màn hình game/quiz show. Có thể tự nghĩ thêm.",
@@ -39,7 +40,7 @@
   "Nhãn các từ nhấn trong cảnh thanh nhịp còn hơi nhỏ trên điện thoại",
   "Cảnh bars/chips/weakcards được viết cho chủ đề trọng âm và từ chức năng; chủ đề khác cần cảnh mới"
  ],
- "rule": "Từ nay mọi reel làm theo phong cách Vox (nền giấy kem, bút dạ vàng quét chữ, gạch chân/khoanh tròn vẽ tay, thanh nhịp, phụ đề to tô từng từ, logo nhỏ ở góc). Không dùng khuôn tools/reel/reel.html nữa. Không dùng logo, nhạc hay cảnh của Vox, chỉ học phong cách. Thêm style:\"vox\" vào document reel. TÊN FILE CHUẨN SEO (anh Tuấn chốt 12/11/2026, BẮT BUỘC): mọi file video reel/short, phụ đề và thumbnail khi tạo xong phải đặt tên chứa từ khóa chính, viết không dấu, chữ thường, nối bằng gạch ngang, có thể thêm hậu tố loại file; vd từ khóa \"viết lại câu với must\" → viet-lai-cau-voi-must-short.mp4, viet-lai-cau-voi-must-short.srt, viet-lai-cau-voi-must-thumbnail.png. KHÔNG dùng tên chung chung như reel.mp4, video.mp4, thumbnail.png, subtitles.srt hay chỉ có ngày. Đổi tên file TRƯỚC khi tải lên trang duyệt (asset) và trước khi gửi bằng SendUserFile; ghi đúng tên này vào trường filename của document. CẤM DÙNG TÊN \"LAN\" (anh Tuấn chốt 25/11/2026, BẮT BUỘC, KHÔNG có ngoại lệ): mọi reel, video, thumbnail, phụ đề, caption, mô tả SEO, câu ví dụ, câu luyện tập, đáp án, nhân vật SVG/hội thoại đều KHÔNG được dùng tên \"Lan\" (kể cả Mrs Lan, Ms Lan, chị Lan…). Dùng tên khác (vd Mai, Nam, Vy, Linh, Minh, Hoa, Tom, Anna). Trước khi tải lên phải tìm chữ \"Lan\" trong kịch bản, phụ đề, SEO và chữ trên hình; nếu có thì sửa và dựng lại.",
+ "rule": "PHONG CÁCH CỐ ĐỊNH, ƯU TIÊN CAO NHẤT (anh Tuấn chốt 24/12/2026): mọi video dài và reel làm từ nay dùng đúng phong cách Vox cắt giấy hiện đại như video 26/12/2026 (Tam Giác Đều). Chi tiết ở CLAUDE.md mục 'Phong cách hình ảnh cố định', công cụ ở tools/doc/tamgiac/. Mọi quy định cũ về nền, bộ hình, bảng màu khác (giấy kem, bảng phấn, blueprint, neon...) hết hiệu lực. Quy định cũ (chỉ còn giá trị ở phần không nói về phong cách hình): Từ nay mọi reel làm theo phong cách Vox (nền giấy kem, bút dạ vàng quét chữ, gạch chân/khoanh tròn vẽ tay, thanh nhịp, phụ đề to tô từng từ, logo nhỏ ở góc). Không dùng khuôn tools/reel/reel.html nữa. Không dùng logo, nhạc hay cảnh của Vox, chỉ học phong cách. Thêm style:\"vox\" vào document reel. TÊN FILE CHUẨN SEO (anh Tuấn chốt 12/11/2026, BẮT BUỘC): mọi file video reel/short, phụ đề và thumbnail khi tạo xong phải đặt tên chứa từ khóa chính, viết không dấu, chữ thường, nối bằng gạch ngang, có thể thêm hậu tố loại file; vd từ khóa \"viết lại câu với must\" → viet-lai-cau-voi-must-short.mp4, viet-lai-cau-voi-must-short.srt, viet-lai-cau-voi-must-thumbnail.png. KHÔNG dùng tên chung chung như reel.mp4, video.mp4, thumbnail.png, subtitles.srt hay chỉ có ngày. Đổi tên file TRƯỚC khi tải lên trang duyệt (asset) và trước khi gửi bằng SendUserFile; ghi đúng tên này vào trường filename của document. CẤM DÙNG TÊN \"LAN\" (anh Tuấn chốt 25/11/2026, BẮT BUỘC, KHÔNG có ngoại lệ): mọi reel, video, thumbnail, phụ đề, caption, mô tả SEO, câu ví dụ, câu luyện tập, đáp án, nhân vật SVG/hội thoại đều KHÔNG được dùng tên \"Lan\" (kể cả Mrs Lan, Ms Lan, chị Lan…). Dùng tên khác (vd Mai, Nam, Vy, Linh, Minh, Hoa, Tom, Anna). Trước khi tải lên phải tìm chữ \"Lan\" trong kịch bản, phụ đề, SEO và chữ trên hình; nếu có thì sửa và dựng lại.",
  "sampleScript": {
   "end": "Chỉ cần nhấn đúng từ",
   "id": "2026-11-02-vox",
@@ -241,7 +242,7 @@
    "fruit"
   ]
  },
- "style": "vox",
+ "style": "vox-cat-giay",
  "voxAll": {
   "check": "Trước khi tải lên: xem khung hình mỗi 2–3 giây và kiểm tra có SFX ở từng chuyển cảnh/highlight/chuyển động (liệt kê mốc SFX vào reel_meta/video_meta); xem thumbnail reel bằng Read.",
   "decidedAt": "2026-11-03",

@@ -33,6 +33,20 @@ Cả hai lịch đều chạy ngay trong phiên này.
 - Bộ công cụ dựng video nằm trong `tools/`, xem `tools/README.md`.
 - **Sau mỗi video:** nối thêm một mục vào `data/catalog.json` và vào file covered tương ứng, đổi mục trong `data/plan.json` (nếu có) sang `done`, rồi commit và push lên nhánh `claude/determined-gauss-dry0g1`. Không commit file video.
 
+## Phong cách hình ảnh cố định (anh Tuấn chốt 24/12/2026, ưu tiên cao nhất)
+
+**Mọi video dài và reel từ nay làm y chang phong cách video 26/12/2026 "Nguyên lý Tam Giác Đều".** Mẫu và công cụ ở `tools/doc/tamgiac/`, đọc `README.md` trong đó trước khi làm. Mục này thay mọi quy định cũ về nền, bộ hình, bảng màu trong `data/videostyle.json` và `data/reelstyle.json`.
+
+- **Vox cắt giấy hiện đại:** nền giấy màu tươi phẳng (vàng, xanh trời, đỏ cam, xanh lá, hồng, xanh dương, trắng, đen), đổi màu theo từng cảnh.
+- **Không** dùng giấy kraft, giấy da, giấy báo cũ, tông nâu hay kiểu hồ sơ lịch sử.
+- Đồ vật là ảnh thật dạng chấm halftone đen trắng, viền trắng, bóng cứng. Chữ nằm trên miếng giấy cắt lệch.
+- **Hạn chế vẽ người.** Nhân vật thể hiện bằng đồ vật (ví dụ Nam là mũ bảo hộ).
+- **Motion graphic chuyển động liên tục:** mảnh giấy luôn trôi, máy quay luôn lia, mỗi ý trong lời đọc có một miếng giấy bay vào đúng nhịp. Không cảnh nào mở đầu trống quá 0,9 giây (kiểm tra bằng `gap.js`).
+- Phụ đề nền đen, từ đang đọc tô vàng. Logo nhỏ ở góc suốt video, logo lớn ở cảnh cuối. Thumbnail cùng phong cách.
+- **Giọng có cảm xúc:** đặt thẻ như `[excited]`, `[sighs]`, `[curious]`, `[warmly]` trong lời đọc, tốc độ 0,94, bỏ thẻ khỏi phụ đề.
+- Vẫn phải đổi giữa các video: kiểu hook, cách kể chuyện, đồ vật, bố cục, nhạc. "Khác bộ hình" giữa hai short nghĩa là khác đồ vật và bố cục, không phải khác phong cách.
+- Các reel đã làm xong (tới 30/01/2027) giữ nguyên, không làm lại.
+
 ## SEO bắt buộc cho mỗi video
 
 1. Tiêu đề phải chứa từ khóa SEO chính, lấy từ gợi ý tìm kiếm của YouTube hoặc Google.

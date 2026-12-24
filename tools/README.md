@@ -1,5 +1,7 @@
 # Bộ công cụ dựng video (phiên 26/11/2026)
 
+> **Từ 24/12/2026, mọi video dài và reel dùng phong cách trong `tools/doc/tamgiac/` (đọc README ở đó). Phần dưới chỉ để tham khảo kỹ thuật cũ.**
+
 Video mẫu: posts/2026-11-28, "Học từ vựng tiếng Anh qua bài đọc", phong cách documentary-vox-motion, khung 1920×1080.
 
 ## Khôi phục môi trường dựng
