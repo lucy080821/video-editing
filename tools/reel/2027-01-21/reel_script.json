@@ -1,0 +1,132 @@
+{
+ "id": "2027-01-21",
+ "date": "2027-01-21",
+ "keyword": "clothes phát âm",
+ "slug": "clothes-phat-am-short",
+ "title": "Clothes phát âm thế nào? Một tiếng, không phải \"clo-thes\" #shorts",
+ "topic": "Clothes chỉ có một âm tiết; có thể đọc giống động từ close; phân biệt cloth và clothes.",
+ "covered": "clothes /kloʊðz/ một âm tiết, chữ e trong đuôi không đọc; cách đọc: close (the door) thêm th hữu thanh nhẹ trước z; biến thể /kloʊz/ giống động từ close; cloth /klɒθ/ = vải, miếng vải, nguyên âm khác, th vô thanh; Wipe the table with a cloth; clothes luôn số nhiều; an item of clothing = một món đồ; câu luyện Close the door and wash your clothes; đố My clothes ___ wet (is/are)",
+ "sources": [
+  "Merriam-Webster “clothes”: danh từ số nhiều, ghi hai cách đọc ˈklōz và ˈklōt͟hz. https://www.merriam-webster.com/dictionary/clothes (đã mở)",
+  "Wiktionary “clothes”: /kləʊ(ð)z/ (Anh), /kloʊ(ð)z/ (Mỹ), một âm tiết; đồng âm với động từ close khi bỏ /ð/; plural only; \"Items of clothing; apparel\". https://en.wiktionary.org/wiki/clothes (đã mở)",
+  "Rachel's English “Cloth vs. Clothe vs. Clothes”: cloth có TH vô thanh; clothes là OH + THZ; người Mỹ có thể bỏ hẳn TH, nghe y như close trong close the door. https://rachelsenglish.com/cloth-vs-clothe-vs-clothes/ (đã mở)",
+  "Wiktionary “cloth”: /klɒθ/ (Anh), /klɔθ/ (Mỹ); vải, miếng vải dùng cho một việc cụ thể. https://en.wiktionary.org/wiki/cloth (đã mở)"
+ ],
+ "visual": {
+  "kit": "tiệm giặt là: máy giặt quay, dây phơi, bong bóng xà phòng, kẹp gỗ",
+  "hook": "nghe đoán: máy giặt quay, hai kẹp gỗ 1 tiếng / 2 tiếng trên dây phơi, sóng âm chữ clothes"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Clothes phát âm mấy tiếng, một hay hai? Lắng tai nghe nhé: clothes. Nếu bạn vẫn đọc tách thành hai tiếng thì sai rồi!",
+   "kw": "CLOTHES PHÁT ÂM",
+   "opt1": "1 tiếng",
+   "opt2": "2 tiếng",
+   "opts_at": "một hay hai",
+   "word": "clothes",
+   "big_at": "nghe nhé",
+   "bad": "clo-thes",
+   "bad_at": "sai rồi"
+  },
+  {
+   "t": "one_beat",
+   "vo": "Clothes, quần áo, chỉ có đúng một âm tiết. Chữ e gần cuối chỉ để viết, không đọc ra.",
+   "word": "clothes",
+   "ipa": "/kloʊðz/",
+   "vi": "quần áo",
+   "big_at": "quần áo",
+   "rule": "1 âm tiết",
+   "stamp_at": "đúng một",
+   "silent": "cloth(e)s",
+   "hl_at": "Chữ e",
+   "src": "Wiktionary “clothes”"
+  },
+  {
+   "t": "mix_sound",
+   "vo": "Cách đọc: lấy chữ close trong close the door, rồi chèn một âm th thật nhẹ, có rung cổ, ngay trước âm z cuối. Clothes.",
+   "base": "close /kloʊz/",
+   "base_at": "close the door",
+   "add": "+ /ð/ nhẹ",
+   "add_at": "âm th",
+   "word": "clothes /kloʊðz/",
+   "good_at": "Clothes",
+   "src": "Rachel's English “Cloth vs. Clothe vs. Clothes”"
+  },
+  {
+   "t": "good_news",
+   "vo": "Bất ngờ chưa: bỏ luôn âm th cũng được! Từ điển Merriam-Webster ghi cả cách đọc clothes giống hệt động từ close.",
+   "pair": "clothes = close (động từ)",
+   "ipa": "/kloʊz/",
+   "stamp_at": "cũng được",
+   "big_at": "giống hệt",
+   "src": "Merriam-Webster “clothes”"
+  },
+  {
+   "t": "cloth_line",
+   "vo": "Nhưng đừng lẫn với cloth. Cloth là vải, hay miếng vải. Nguyên âm khác hẳn, và âm th ở cuối không rung.",
+   "word": "cloth",
+   "ipa": "/klɒθ/",
+   "vi": "vải, miếng vải",
+   "big_at": "Cloth là",
+   "note": "th không rung /θ/",
+   "hl_at": "không rung",
+   "src": "Wiktionary “cloth”"
+  },
+  {
+   "t": "mini_quiz",
+   "vo": "Đố nhanh: Wipe the table with a chỗ trống. Lau bàn đi! Cloth hay clothes?",
+   "sent": "Wipe the table with a ____.",
+   "q_at": "Wipe the table",
+   "opts": [
+    "cloth",
+    "clothes"
+   ],
+   "opts_at": "Cloth hay"
+  },
+  {
+   "t": "mini_answer",
+   "pause_before": 3.5,
+   "vo": "A cloth, một miếng vải! Còn clothes luôn là số nhiều, nên không đi với a. Một món đồ thì nói: an item of clothing.",
+   "right": "a cloth",
+   "right_at": "A cloth",
+   "wrong": "a clothes",
+   "wrong_at": "không đi với a",
+   "more": "an item of clothing",
+   "vi": "một món quần áo",
+   "text_at": "an item",
+   "src": "Wiktionary “clothes”"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình nhé, để ý hai từ gần giống nhau: Close the door and wash your clothes.",
+   "sent": "Close the door and wash your clothes.",
+   "vi": "Đóng cửa lại rồi giặt quần áo của bạn đi.",
+   "text_at": "Close the door",
+   "hl_at": "wash your"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: My clothes chỗ trống wet. Quần áo của tôi ướt rồi. Is hay are? Bình luận đáp án nha!",
+   "sent": "My clothes ____ wet.",
+   "vi": "Quần áo của tôi ướt rồi.",
+   "q_at": "My clothes",
+   "opts": [
+    "is",
+    "are"
+   ],
+   "opts_at": "Is hay are",
+   "cmt_at": "Bình luận",
+   "answer": "are (clothes luôn là số nhiều)"
+  },
+  {
+   "t": "cta",
+   "vo": "Nhớ nhé, một tiếng thôi! Học Tiếng Anh Không Khó, Chỉ Cần Đọc Clothes Gần Như Close!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Đọc Clothes Gần Như Close!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 335.388 lượt xem"
+}

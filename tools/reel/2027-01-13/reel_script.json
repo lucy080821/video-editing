@@ -1,0 +1,119 @@
+{
+ "id": "2027-01-13",
+ "date": "2027-01-13",
+ "keyword": "to v và ving",
+ "slug": "to-v-va-ving-stop-to-drink-hay-stop-drinking-short",
+ "title": "To V và Ving: stop to drink hay stop drinking coffee?",
+ "topic": "Động từ stop đổi nghĩa: stop + V-ing là ngừng hẳn việc đó, stop + to V là dừng lại để làm việc khác.",
+ "covered": "stop + to V = dừng lại để làm gì (I stopped to drink coffee); stop + V-ing = việc đó không diễn ra nữa (I stopped drinking coffee); mẹo dịch thử \"dừng lại để\"; câu đố I stopped to answer the phone / answering the phone; câu chứa cả hai I stopped eating to answer the phone; luyện nói I stopped working to have a cup of tea; câu đố cuối It stopped ___ (raining / to rain)",
+ "sources": [
+  "British Council LearnEnglish “Verbs followed by -ing or infinitive to change meaning”: \"Stop + -ing means the action is not happening any more\"; \"Stop + to + infinitive means that someone or something stops an activity so that they can do something else\"; ví dụ của nhóm LearnEnglish \"I stopped to answer the phone.\" https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/verbs-followed-ing-or-infinitive-change-meaning (đã mở)"
+ ],
+ "visual": {
+  "kit": "quán cà phê ngày mưa: cửa kính đọng nước, ly bốc khói, biển STOP",
+  "hook": "đố hai tranh: hai khung cửa kính cạnh nhau, tranh 1 ly cà phê gạch chéo, tranh 2 người dừng xe cầm ly bốc khói"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "To V và V-ing: cùng chữ stop mà hai bức tranh! Tranh một: bỏ hẳn cà phê. Tranh hai: dừng lại uống cà phê. I stopped to drink coffee là tranh nào?",
+   "kw": "TO V VÀ V-ING",
+   "pic1": "bỏ hẳn cà phê",
+   "pic1_at": "Tranh một",
+   "pic2": "dừng lại uống cà phê",
+   "pic2_at": "Tranh hai",
+   "q": "I stopped to drink coffee.",
+   "q_at": "I stopped to"
+  },
+  {
+   "t": "toV",
+   "vo": "Là tranh hai! Dừng việc đang làm, để uống cà phê. Chữ to ở đây hiểu là để.",
+   "right_at": "Là tranh hai",
+   "form": "stop + to V",
+   "mean": "dừng lại ĐỂ làm gì",
+   "text_at": "Dừng việc đang làm",
+   "big": "to = để",
+   "big_at": "Chữ to",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "ving",
+   "vo": "Còn bỏ hẳn thì nói: I stopped drinking coffee. Stop cộng V-ing là việc đó không còn nữa.",
+   "ex": "I stopped drinking coffee.",
+   "vi": "Tôi bỏ cà phê rồi.",
+   "ex_at": "I stopped drinking",
+   "form": "stop + V-ing",
+   "mean": "ngừng hẳn việc đó",
+   "text_at": "Stop cộng V-ing",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "tip",
+   "vo": "Mẹo nè: dịch thử thành dừng lại để. Hợp ý thì chọn to V. Không hợp thì chọn V-ing.",
+   "test": "“dừng lại để…”",
+   "hl_at": "dừng lại để",
+   "yes": "hợp → to V",
+   "yes_at": "Hợp ý",
+   "no": "không hợp → V-ing",
+   "no_at": "Không hợp"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Đố nhanh! Đang ăn cơm thì điện thoại reo, bạn dừng lại để nghe máy. I stopped answering the phone, hay I stopped to answer the phone?",
+   "ring_at": "điện thoại reo",
+   "a": "I stopped answering the phone.",
+   "a_at": "I stopped answering",
+   "b": "I stopped to answer the phone.",
+   "b_at": "I stopped to answer"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "Đáp án: I stopped to answer the phone. Dừng lại để nghe máy. Còn answering thì thành ra bạn không nghe máy luôn!",
+   "ans": "I stopped to answer the phone.",
+   "right_at": "I stopped to answer",
+   "bad": "stopped answering = không nghe máy nữa",
+   "wrong_at": "Còn answering",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "both",
+   "vo": "Bất ngờ chưa: một câu chứa được cả hai! I stopped eating to answer the phone. Ngừng việc ăn, để nghe máy.",
+   "big_at": "một câu chứa",
+   "ex": "I stopped eating to answer the phone.",
+   "ex_at": "I stopped eating",
+   "vi": "Ngừng việc ăn, để nghe máy.",
+   "vi_at": "Ngừng việc ăn"
+  },
+  {
+   "t": "practice",
+   "vo": "Giờ đọc to theo mình nha: I stopped working to have a cup of tea.",
+   "sent": "I stopped working to have a cup of tea.",
+   "vi": "Tôi ngừng làm việc để uống một tách trà.",
+   "sent_at": "I stopped working"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: mưa tạnh rồi. It stopped chỗ trống. Điền raining hay to rain? Bình luận đáp án nha!",
+   "sent": "It stopped ____.",
+   "q_at": "It stopped",
+   "opts": [
+    "raining",
+    "to rain"
+   ],
+   "opts_at": "Điền raining",
+   "cmt_at": "Bình luận",
+   "answer": "raining"
+  },
+  {
+   "t": "cta",
+   "vo": "Lưu lại kẻo quên nha! Học Tiếng Anh Không Khó, Chỉ Cần Stop Cộng To Là Dừng Để!",
+   "save_at": "Lưu lại",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Stop Cộng To Là Dừng Để!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 394.628 lượt xem"
+}

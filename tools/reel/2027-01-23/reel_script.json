@@ -1,0 +1,131 @@
+{
+ "id": "2027-01-23",
+ "date": "2027-01-23",
+ "keyword": "đặt phòng khách sạn bằng tiếng anh",
+ "slug": "dat-phong-khach-san-bang-tieng-anh-short",
+ "title": "Đặt phòng khách sạn bằng tiếng Anh: double room hay twin room? #shorts",
+ "topic": "Double room khác twin room và câu đặt phòng khách sạn bằng tiếng Anh.",
+ "covered": "double room = phòng cho hai người, thường một giường đôi; twin room = hai giường riêng (twin = sinh đôi); khung I'd like to book + loại phòng + for + số đêm; có nơi double room là hai giường nên hỏi Does the room have two beds?; How many nights?; fully booked = hết phòng; câu luyện I'd like to book a twin room for two nights, please; đố I'd like a room ___ three nights (for/in)",
+ "sources": [
+  "English at Home “Booking a hotel room”: double room là \"room with a double bed (for two people)\", twin room là \"room with two beds\"; mẫu câu \"I'd like to book a (single / double / twin) room for two nights, please.\"; lễ tân hỏi \"How many nights?\", \"I'm afraid we're fully booked.\" https://english-at-home.com/booking-a-hotel-room/ (đã mở)",
+  "Oxford Learner's Dictionaries “double room”: \"a bedroom for two people\". https://www.oxfordlearnersdictionaries.com/definition/english/double-room (đọc qua kết quả tìm kiếm)",
+  "Wiktionary “double room”: phòng cho hai người, có hai giường đơn (đôi khi gọi là twin room) hoặc một giường đôi. https://en.wiktionary.org/wiki/double_room (đã mở)",
+  "Wiktionary “twin room”: \"A room, especially in a hotel, that has two single beds.\" https://en.wiktionary.org/wiki/twin_room (đã mở)"
+ ],
+ "visual": {
+  "kit": "mặt cắt khách sạn nhà búp bê: phòng, giường, chìa khóa, lễ tân",
+  "hook": "kể chuyện dở khóc dở cười: khách sạn nhà búp bê mở mặt trước, hai người bạn xách vali đứng hình trước một giường lớn"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Đặt phòng khách sạn bằng tiếng Anh, hai anh bạn thân tự tin nói: a double room, please! Mở cửa ra, ôi thôi, chỉ có một cái giường!",
+   "kw": "ĐẶT PHÒNG KHÁCH SẠN BẰNG TIẾNG ANH",
+   "say": "A double room, please!",
+   "text_at": "a double room",
+   "door_at": "Mở cửa ra",
+   "bad": "1 giường 😱",
+   "bad_at": "chỉ có một"
+  },
+  {
+   "t": "double_floor",
+   "vo": "Double room là phòng cho hai người, thường chỉ có một giường đôi. Hợp với vợ chồng hơn.",
+   "word": "DOUBLE ROOM",
+   "big_at": "Double room",
+   "vi": "phòng 2 người, thường 1 giường đôi",
+   "hl_at": "một giường đôi",
+   "src": "English at Home “Booking a hotel room”"
+  },
+  {
+   "t": "twin_floor",
+   "vo": "Muốn hai giường riêng, hãy nói twin room. Twin là sinh đôi, cứ nhớ hai chiếc giường như cặp sinh đôi.",
+   "word": "TWIN ROOM",
+   "big_at": "twin room",
+   "vi": "phòng 2 giường riêng",
+   "tip": "twin = sinh đôi",
+   "hl_at": "sinh đôi",
+   "src": "Wiktionary “twin room”"
+  },
+  {
+   "t": "mini_quiz",
+   "vo": "Đố nhanh: bạn đi công tác, ở chung phòng với sếp. Double hay twin?",
+   "q_at": "đi công tác",
+   "opts": [
+    "double",
+    "twin"
+   ],
+   "opts_at": "Double hay twin"
+  },
+  {
+   "t": "mini_answer",
+   "pause_before": 3.5,
+   "vo": "Twin, để cứu cả chuyến đi! Một phòng, hai giường, ai ngủ giường nấy.",
+   "right": "TWIN ROOM",
+   "right_at": "Twin, để",
+   "note": "1 phòng · 2 giường",
+   "hl_at": "hai giường"
+  },
+  {
+   "t": "formula_key",
+   "vo": "Khung câu đặt phòng: I'd like to book, thêm loại phòng, rồi for và số đêm. For two nights là hai đêm.",
+   "p1": "I'd like to book",
+   "p1_at": "I'd like",
+   "p2": "+ loại phòng",
+   "p2_at": "loại phòng",
+   "p3": "+ for + số đêm",
+   "p3_at": "For two",
+   "src": "English at Home “Booking a hotel room”"
+  },
+  {
+   "t": "trap_door",
+   "vo": "Khoan, có bẫy! Có nơi double room lại là hai giường đơn. Hỏi thêm cho chắc: Does the room have two beds?",
+   "warn": "double room = 2 giường đơn?",
+   "stamp_at": "có bẫy",
+   "ask": "Does the room have two beds?",
+   "vi": "Phòng có hai giường không ạ?",
+   "good_at": "Does the room",
+   "src": "Wiktionary “double room”"
+  },
+  {
+   "t": "reception",
+   "vo": "Lễ tân hỏi How many nights là hỏi bạn ở mấy đêm. Còn fully booked là hết phòng rồi!",
+   "q": "How many nights?",
+   "q_vi": "Mấy đêm ạ?",
+   "text_at": "How many",
+   "full": "fully booked = hết phòng",
+   "bad_at": "fully booked",
+   "src": "English at Home “Booking a hotel room”"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình nhé: I'd like to book a twin room for two nights, please.",
+   "sent": "I'd like to book a twin room for two nights, please.",
+   "vi": "Tôi muốn đặt một phòng hai giường, hai đêm ạ.",
+   "text_at": "I'd like",
+   "hl_at": "for two nights"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: I'd like a room chỗ trống three nights. For hay in? Bình luận đáp án nha!",
+   "sent": "I'd like a room ____ three nights.",
+   "vi": "Tôi muốn một phòng trong ba đêm.",
+   "q_at": "I'd like",
+   "opts": [
+    "for",
+    "in"
+   ],
+   "opts_at": "For hay in",
+   "cmt_at": "Bình luận",
+   "answer": "for (for + số đêm)"
+  },
+  {
+   "t": "cta",
+   "vo": "Chúc bạn ngủ ngon! Học Tiếng Anh Không Khó, Chỉ Cần Nhớ Twin Là Hai Giường!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nhớ Twin Là Hai Giường!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 230.009 lượt xem"
+}

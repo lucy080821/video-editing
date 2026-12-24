@@ -1,0 +1,131 @@
+{
+ "id": "2027-01-05",
+ "keyword": "khi nào dùng a và an",
+ "slug": "khi-nao-dung-a-va-an-short",
+ "title": "Khi nào dùng a và an? Vì sao là a university mà lại an hour #shorts",
+ "topic": "Chọn a hay an theo âm đầu của từ đứng ngay sau, không theo chữ cái",
+ "covered": "Khi nào dùng a và an: chọn theo ÂM đầu của từ ngay sau, không theo chữ cái; a + âm phụ âm (a banana, a university /j/, a uniform), an + âm nguyên âm (an orange, an hour h câm, an umbrella); university đọc như you; từ ngay sau quyết định: an orange nhưng a big orange; câu luyện I waited for an hour at a university; câu đố This is ___ useful book (a hay an)",
+ "sources": [
+  "British Council LearnEnglish “Indefinite article”: a trước âm phụ âm, an trước âm nguyên âm; ví dụ a banana /b/, a university /j/, an orange, an hour /au/; \"the choice of a or an depends on sound, not spelling\". https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/indefinite-article (đã mở)",
+  "British Council LearnEnglish “Articles: a, an, the”: \"We use a when the word that follows it begins with a consonant sound\"; ví dụ \"She has a university degree.\", \"It took me an hour to get home.\" https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/articles-a-an-the (đã mở)",
+  "Wiktionary “university” /junɪˈvɜːsəti/, “hour” /aʊə/, “uniform” /ˈjuːnɪfɔːm/, “umbrella” /ʌmˈbɹɛl.ə/ (RP). https://en.wiktionary.org/wiki/university ; https://en.wiktionary.org/wiki/hour ; https://en.wiktionary.org/wiki/uniform ; https://en.wiktionary.org/wiki/umbrella (đã mở)"
+ ],
+ "visual": {
+  "kit": "tiệm bánh kẹo: kệ kính, lọ kẹo, bảng giá, tông hồng bạc hà",
+  "hook": "nghịch lý: hai lọ kẹo dán nhãn a university và an hour, chữ u và h phát sáng"
+ },
+ "music_prompt": "Sweet candy shop background music, toy piano, pizzicato strings, bouncy glockenspiel, cheerful, 110 BPM, no vocals, quiet background",
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Khi nào dùng a và an mà rối thế? University mở đầu bằng chữ u, lại đi với a. Hour mở đầu bằng chữ h, lại đi với an!",
+   "kw": "KHI NÀO DÙNG A VÀ AN?",
+   "l": "a university",
+   "l_at": "University",
+   "r": "an hour",
+   "r_at": "Hour mở đầu",
+   "big": "NGƯỢC ĐỜI?",
+   "big_at": "lại đi với an"
+  },
+  {
+   "t": "rule",
+   "vo": "Bí mật nằm ở cái tai, không phải con mắt. Mình chọn theo âm nghe được, không theo chữ cái nhìn thấy.",
+   "ear": "ÂM nghe được ✔",
+   "eye": "CHỮ CÁI nhìn thấy ✘",
+   "stamp": "NGHE, ĐỪNG NHÌN",
+   "stamp_at": "cái tai",
+   "right_at": "âm nghe được",
+   "wrong_at": "chữ cái nhìn thấy",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "jars",
+   "vo": "Âm đầu là phụ âm thì dùng a: a banana. Âm đầu là nguyên âm thì dùng an: an orange.",
+   "a": "a banana",
+   "a_vi": "một quả chuối",
+   "a_at": "a banana",
+   "b": "an orange",
+   "b_vi": "một quả cam",
+   "b_at": "an orange",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "zoom",
+   "vo": "Giờ nghe kỹ nha: university mở đầu giống hệt chữ you, là phụ âm, nên là a university. Còn hour có h câm, nghe như our, nên là an hour.",
+   "w1": "university",
+   "ipa1": "/ˌjuːnɪˈvɜːsəti/",
+   "hl_at": "giống hệt chữ you",
+   "good_at": "a university",
+   "w2": "hour",
+   "ipa2": "/ˈaʊə/",
+   "mute": "h câm",
+   "mute_at": "h câm",
+   "text_at": "an hour",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "midquiz",
+   "vo": "Trên kệ có hai món cùng chữ u: umbrella, cái ô, và uniform, đồng phục. Món nào đi với an?",
+   "w1": "umbrella",
+   "v1": "cái ô",
+   "w1_at": "umbrella",
+   "w2": "uniform",
+   "v2": "đồng phục",
+   "w2_at": "uniform",
+   "q": "Món nào đi với AN?",
+   "q_at": "Món nào",
+   "answer": "an umbrella"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "An umbrella! Umbrella mở đầu bằng nguyên âm. Còn uniform lại nghe như you, nên là a uniform.",
+   "good": "an umbrella /ʌmˈbrelə/",
+   "good_at": "An umbrella",
+   "other": "a uniform /ˈjuːnɪfɔːm/",
+   "text_at": "a uniform"
+  },
+  {
+   "t": "trap",
+   "vo": "Bẫy cuối: chỉ nghe từ đứng ngay sau thôi. An orange, nhưng chen chữ big vào giữa thì phải đổi thành a big orange.",
+   "hl_at": "ngay sau",
+   "x": "an orange",
+   "x_at": "An orange",
+   "y": "a big orange",
+   "big_at": "a big orange",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình nào: I waited for an hour at a university.",
+   "sent": "I waited for an hour at a university.",
+   "vi": "Tôi đã đợi một tiếng ở một trường đại học.",
+   "sent_at": "I waited"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Đố bạn: This is chỗ trống useful book. Đây là một cuốn sách hữu ích. Điền a hay an? Bình luận đáp án nha!",
+   "sent": "This is ____ useful book.",
+   "q_at": "Đố bạn",
+   "vi": "Đây là một cuốn sách hữu ích.",
+   "vi_at": "Đây là một",
+   "opts": [
+    "a",
+    "an"
+   ],
+   "opts_at": "Điền a",
+   "cmt_at": "Bình luận",
+   "answer": "a"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Nghe Âm Đừng Nhìn Chữ!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nghe Âm Đừng Nhìn Chữ!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "date": "2027-01-05",
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 2.039.180 lượt xem"
+}

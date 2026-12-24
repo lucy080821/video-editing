@@ -29,3 +29,13 @@ cp assets/logo.png ~/doc/logo.png && cp assets/intro-13s.mp4 ~/doc/intro.mp4
 ## Reel (khung dọc 1080×1920)
 
 Viết lại `stage.html` theo khổ dọc và theo `data/reelstyle.json`, mục diversity. Mỗi reel phải dùng một bộ hình mới, không lặp lại reel trước.
+
+### Dựng reel hàng loạt bằng `tools/reel/shared/` (từ 25/12/2026)
+
+Đặt `shared/` ở `~/doc/shared`, mỗi reel ở `~/doc/reels/<ngày>/` gồm `reel_script.json`, `reel.html`, `thumb.html`, `seo_3_nen_tang.txt` (mẫu: `tools/reel/2027-01-11/`).
+
+1. `python3 shared/lint.py <reel_script.json>`: kiểm kịch bản, các cụm `*_at`, câu kết.
+2. `python3 shared/voice.py …` tạo giọng, rồi `timeline_reel.py` tạo dòng thời gian, phụ đề và âm thanh.
+3. `node shared/render.js reels/<ngày> check|sheet|thumb|still <giây>`: kiểm bố cục và xem ảnh trước khi dựng.
+4. `node shared/render.js reels/<ngày> render 3`: dựng `out/reel.mp4`.
+5. `python3 shared/pack.py ~/doc/reels <file>.zip`: kiểm từng file rồi đóng gói, mỗi reel một thư mục.

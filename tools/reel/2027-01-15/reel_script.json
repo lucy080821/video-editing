@@ -1,0 +1,147 @@
+{
+ "id": "2027-01-15",
+ "date": "2027-01-15",
+ "keyword": "phân biệt say tell speak talk",
+ "slug": "phan-biet-say-tell-speak-talk-said-me-hay-told-me-short",
+ "title": "Phân biệt say tell speak talk: said me hay told me?",
+ "topic": "Bốn từ đều dịch là \"nói\": tell + người nghe, say + lời nói, speak + ngôn ngữ, talk to/about = trò chuyện.",
+ "covered": "She said me sai; tell + người: She told me the news; say + lời: He said he was busy, He said hello to me; speak + ngôn ngữ: Do you speak English, trang trọng hơn talk một chút; talk to / talk about: We talked about the trip; câu đố I'll talk you later → I'll talk to you later; cụm tell the truth, tell a lie, tell a joke; luyện nói He told me a joke, and we talked about it; câu đố cuối My mom ___ me the truth (said / told)",
+ "sources": [
+  "Longman Dictionary “say”: \"You say something to someone\"; \"Don't say: say someone something\"; \"You tell someone something: Diane told me the news.\" https://www.ldoceonline.com/dictionary/say (đã mở)",
+  "Longman Dictionary “tell”: ví dụ \"telling the truth\", \"They told lies about us\", \"telling terrible jokes\" https://www.ldoceonline.com/dictionary/tell (đã mở)",
+  "Longman Dictionary “talk”: \"You talk to someone: I'll talk to you later. Don't say: I'll talk you later\"; talk about something; speak trang trọng hơn talk một chút https://www.ldoceonline.com/dictionary/talk (đã mở)",
+  "Longman Dictionary “speak”: \"to be able to talk in a particular language\"; \"Do you speak English?\" https://www.ldoceonline.com/dictionary/speak (đã mở)",
+  "University of Washington (trang ngữ pháp Tell/Say): \"She said that she would be late. (not She said me...)\" https://staff.washington.edu/marynell/grammar/tellsay.html (đã mở)"
+ ],
+ "visual": {
+  "kit": "đài phát thanh cổ: micro, radio gỗ, đèn ON AIR, sóng",
+  "hook": "thử thách 4 cửa: bốn cánh cửa phòng thu SAY, TELL, SPEAK, TALK, đèn ON AIR nhấp nháy"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Phân biệt say, tell, speak, talk: bốn cánh cửa, đều dịch là nói! Câu She said me đã chui nhầm cửa. Bạn mở đúng mấy cửa?",
+   "kw": "PHÂN BIỆT SAY TELL SPEAK TALK",
+   "doors": [
+    "SAY",
+    "TELL",
+    "SPEAK",
+    "TALK"
+   ],
+   "doors_at": "bốn cánh cửa",
+   "bad": "She said me…",
+   "wrong_at": "She said me",
+   "big_at": "Bạn mở đúng",
+   "src": "University of Washington"
+  },
+  {
+   "t": "tell",
+   "vo": "Cửa tell: theo sau thường là người nghe. She told me the news: cô ấy báo tin cho tôi.",
+   "form": "tell + NGƯỜI + điều gì",
+   "text_at": "người nghe",
+   "ex": "She told me the news.",
+   "right_at": "She told me",
+   "vi": "Cô ấy báo tin cho tôi.",
+   "src": "Longman Dictionary “say”"
+  },
+  {
+   "t": "say",
+   "vo": "Cửa say: theo sau là lời nói. He said he was busy. Muốn nhắc người nghe thì thêm to: He said hello to me.",
+   "form": "say + LỜI NÓI",
+   "text_at": "lời nói",
+   "ex": "He said he was busy.",
+   "ex_at": "He said he",
+   "ex2": "He said hello to me.",
+   "vi2": "Anh ấy chào tôi.",
+   "hl_at": "He said hello",
+   "src": "Longman Dictionary “say”"
+  },
+  {
+   "t": "speak",
+   "vo": "Cửa speak: đi với ngôn ngữ. Do you speak English? Cũng trang trọng hơn talk một chút.",
+   "form": "speak + NGÔN NGỮ",
+   "text_at": "ngôn ngữ",
+   "ex": "Do you speak English?",
+   "ex_at": "Do you speak",
+   "note": "trang trọng hơn talk",
+   "note_at": "trang trọng",
+   "src": "Longman Dictionary “talk”"
+  },
+  {
+   "t": "talk",
+   "vo": "Cửa talk: trò chuyện. Talk to là với ai, talk about là về chuyện gì. We talked about the trip.",
+   "form": "talk TO ai · talk ABOUT gì",
+   "text_at": "Talk to",
+   "about_at": "talk about",
+   "ex": "We talked about the trip.",
+   "vi": "Bọn mình nói về chuyến đi.",
+   "ex_at": "We talked",
+   "src": "Longman Dictionary “talk”"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Đố nhanh: I'll talk you later. Đúng hay sai?",
+   "q": "I'll talk you later.",
+   "q_at": "I'll talk",
+   "opts": [
+    "đúng",
+    "sai"
+   ],
+   "opts_at": "Đúng hay sai"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "Sai rồi, thiếu chữ to! Phải là: I'll talk to you later, nói chuyện sau nha.",
+   "wrong_at": "Sai rồi",
+   "ans": "I'll talk to you later.",
+   "right_at": "I'll talk to",
+   "vi": "Nói chuyện sau nha.",
+   "src": "Longman Dictionary “talk”"
+  },
+  {
+   "t": "trap",
+   "vo": "Bất ngờ nè: vài cụm với tell không cần người nghe. Tell the truth là nói thật, tell a lie là nói dối, tell a joke là kể chuyện cười.",
+   "big_at": "không cần người nghe",
+   "c1": "tell the truth · nói thật",
+   "c1_at": "Tell the truth",
+   "c2": "tell a lie · nói dối",
+   "c2_at": "tell a lie",
+   "c3": "tell a joke · kể chuyện cười",
+   "c3_at": "tell a joke",
+   "src": "Longman Dictionary “tell”"
+  },
+  {
+   "t": "practice",
+   "vo": "Lên sóng nào, đọc theo mình: He told me a joke, and we talked about it.",
+   "sent": "He told me a joke, and we talked about it.",
+   "vi": "Anh ấy kể tôi nghe một chuyện cười, rồi bọn tôi nói về nó.",
+   "onair_at": "Lên sóng",
+   "sent_at": "He told me"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: My mom chỗ trống me the truth. Điền said hay told? Bình luận đáp án nha!",
+   "sent": "My mom ____ me the truth.",
+   "vi": "Mẹ ____ tôi sự thật.",
+   "q_at": "My mom",
+   "opts": [
+    "said",
+    "told"
+   ],
+   "opts_at": "Điền said",
+   "cmt_at": "Bình luận",
+   "answer": "told"
+  },
+  {
+   "t": "cta",
+   "vo": "Gửi cho bạn học cùng nha! Học Tiếng Anh Không Khó, Chỉ Cần Tell Có Người, Say Có Lời!",
+   "send_at": "Gửi cho",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Tell Có Người, Say Có Lời!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 652.188 lượt xem"
+}

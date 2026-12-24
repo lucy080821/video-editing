@@ -1,0 +1,132 @@
+{
+ "id": "2027-01-19",
+ "date": "2027-01-19",
+ "keyword": "phân biệt most almost",
+ "slug": "phan-biet-most-almost-short",
+ "title": "Phân biệt most almost: \"Almost students\" sai ở đâu? #shorts",
+ "topic": "Phân biệt most (phần lớn) và almost (gần như), cách dùng almost all và most of my.",
+ "covered": "most = phần lớn, đứng ngay trước danh từ khi nói chung (Most students like music); almost = gần như/suýt, đi với động từ và con số (I almost forgot, It's almost ten o'clock); Almost students sai, Almost all students đúng (VOA: khoảng 90% trở lên); Almost everyone is here; Most of students sai, Most of my friends đúng; câu luyện Most of my friends like carrots, but I almost never eat them; đố ___ people love Tet (Most/Almost)",
+ "sources": [
+  "VOA Learning English “Most and Almost”: almost là trạng từ nghĩa \"very nearly\"; most là phần lớn nhất, đứng ngay trước danh từ khi nói chung (\"Most children enjoy playing games\"), dùng most of khi nói nhóm cụ thể (\"Most of his friends live in the city\"); almost all of là khoảng 90 phần trăm trở lên. https://learningenglish.voanews.com/a/most-and-almost/7862372.html (đã mở)",
+  "Merriam-Webster “almost”: trạng từ, \"very nearly but not exactly or entirely\"; ví dụ \"rates will rise by almost 40 percent\", \"The work is almost done\". https://www.merriam-webster.com/dictionary/almost (đã mở)",
+  "Jakub Marian “Most everyone vs. almost everyone”: tiếng Anh viết nên dùng almost everyone. https://jakubmarian.com/most-everyone-vs-almost-everyone-in-english (đọc qua kết quả tìm kiếm)"
+ ],
+ "visual": {
+  "kit": "vườn rau nông trại: luống cà rốt, giỏ, bù nhìn, thanh đo gần đầy",
+  "hook": "con số thanh đầy: hai thanh đo mọc lên từ luống cà rốt, MOST dừng quá nửa, ALMOST ALL gần chạm vạch"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Phân biệt most, almost: một chữ là quá nửa, một chữ là gần chạm vạch. Vậy Almost students like music đúng không? Sai nhé!",
+   "kw": "PHÂN BIỆT MOST ALMOST",
+   "bar1": "MOST: quá nửa",
+   "bar1_at": "quá nửa",
+   "bar2": "ALMOST: gần chạm vạch",
+   "bar2_at": "gần chạm vạch",
+   "bad": "Almost students like music.",
+   "text_at": "Almost students",
+   "bad_at": "Sai nhé"
+  },
+  {
+   "t": "most_bed",
+   "vo": "Most là phần lớn, là hầu hết. Khi nói chung, most đứng ngay trước danh từ: Most students like music.",
+   "word": "MOST = phần lớn, hầu hết",
+   "big_at": "Most là",
+   "rule": "most + danh từ (nói chung)",
+   "hl_at": "đứng ngay trước",
+   "ex": "Most students like music.",
+   "vi": "Hầu hết học sinh thích nhạc.",
+   "good_at": "Most students",
+   "src": "VOA Learning English “Most and Almost”"
+  },
+  {
+   "t": "almost_gauge",
+   "vo": "Còn almost là gần như, là suýt. Nó hay đi với động từ và con số: I almost forgot. It's almost ten o'clock.",
+   "word": "ALMOST = gần như, suýt",
+   "big_at": "almost là",
+   "ipa": "/ˈɔːlmoʊst/",
+   "ex1": "I almost forgot.",
+   "vi1": "Tôi suýt quên.",
+   "ex1_at": "I almost",
+   "ex2": "It's almost ten o'clock.",
+   "vi2": "Gần mười giờ rồi.",
+   "ex2_at": "It's almost",
+   "src": "Merriam-Webster “almost”"
+  },
+  {
+   "t": "add_all",
+   "vo": "Muốn cứu câu lúc đầu? Thêm all vào: Almost all students. Theo VOA, tức là khoảng chín mươi phần trăm trở lên.",
+   "wrong": "Almost students",
+   "word": "Almost ALL students",
+   "stamp_at": "Thêm all",
+   "right_at": "Almost all",
+   "num": "≥ 90%",
+   "big_at": "chín mươi",
+   "src": "VOA Learning English “Most and Almost”"
+  },
+  {
+   "t": "mini_quiz",
+   "vo": "Đố nhanh nè: chỗ trống everyone is here. Điền most hay almost?",
+   "sent": "____ everyone is here.",
+   "q_at": "chỗ trống",
+   "opts": [
+    "Most",
+    "Almost"
+   ],
+   "opts_at": "Điền most"
+  },
+  {
+   "t": "mini_answer",
+   "pause_before": 3.5,
+   "vo": "Almost everyone is here! Everyone là mọi người, đủ cả rồi, nên ta thêm gần như vào trước.",
+   "sent": "Almost everyone is here.",
+   "vi": "Gần như mọi người đều ở đây.",
+   "right_at": "Almost everyone",
+   "note": "everyone = 100% → almost = gần 100%",
+   "hl_at": "đủ cả rồi"
+  },
+  {
+   "t": "scarecrow_trap",
+   "vo": "Coi chừng bẫy: Most of students là sai! Nói một nhóm cụ thể thì cần the, my hoặc this sau of: Most of my friends.",
+   "bad": "Most of students",
+   "bad_at": "Most of students",
+   "rule": "most of + the / my / this + danh từ",
+   "hl_at": "cần the",
+   "good": "Most of my friends",
+   "vi": "Hầu hết bạn của tôi",
+   "good_at": "Most of my",
+   "src": "VOA Learning English “Most and Almost”"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình nhé: Most of my friends like carrots, but I almost never eat them.",
+   "sent": "Most of my friends like carrots, but I almost never eat them.",
+   "vi": "Hầu hết bạn tôi thích cà rốt, còn tôi gần như không bao giờ ăn.",
+   "text_at": "Most of my",
+   "hl_at": "almost never"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối cho bạn: chỗ trống people love Tet. Điền most hay almost? Bình luận đáp án nha!",
+   "sent": "____ people love Tet.",
+   "q_at": "Câu cuối",
+   "opts": [
+    "Most",
+    "Almost"
+   ],
+   "opts_at": "Điền most",
+   "cmt_at": "Bình luận",
+   "answer": "Most (most + danh từ people; almost phải có all: Almost all people)"
+  },
+  {
+   "t": "cta",
+   "vo": "Most là phần lớn, almost là gần như. Học Tiếng Anh Không Khó, Chỉ Cần Trước Danh Từ Thì Almost Thêm All!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Trước Danh Từ Thì Almost Thêm All!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 430.428 lượt xem"
+}

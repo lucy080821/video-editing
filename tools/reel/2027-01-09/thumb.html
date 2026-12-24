@@ -1,0 +1,14 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="../../node_modules/@fontsource/phudu/800.css"><link rel="stylesheet" href="../../node_modules/@fontsource/lobster/400.css">
+<style>body{margin:0;width:1080px;height:1920px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 48%,#4fb0ab,#0e3a3f 80%)}div{position:absolute;white-space:nowrap;box-sizing:border-box}.c{left:0;right:0;text-align:center}</style></head><body><script src="art.js"></script><script>
+const D=(h,s,c)=>document.write(`<div class="${c||''}" style="${s}">${h}</div>`);
+[[-180,20,560,14],[700,-120,560,16],[-160,1080,480,12],[760,960,500,12]].forEach(g=>D(gear(g[2],'#d9a441',g[3]),`left:${g[0]}px;top:${g[1]}px;opacity:.28`));
+D(bench(),'left:0;top:1540px');
+D('CÁCH ĐỌC GIỜ<br><span style="color:#ffc34a">TIẾNG ANH</span>','top:225px;font:800 172px/1.08 Phudu;color:#fff3d9;text-shadow:0 9px 0 #23140c','c');
+D(dialSvg(680,450,{rim:'#e0a83e'}),'left:200px;top:610px');
+D('7:30 = ?','left:560px;top:1120px;width:490px;height:190px;background:#ffc34a;border:12px solid #23140c;border-radius:36px;font:800 128px/160px Phudu;text-align:center;transform:rotate(-5deg);color:#23140c');
+D('half eight','left:60px;top:1320px;width:960px;height:220px;background:#fff3d9;border:12px solid #23140c;border-radius:36px;font:400 168px/180px Lobster;text-align:left;padding-left:60px;color:#23140c');
+D('','left:100px;top:1425px;width:740px;height:22px;background:#e0341a;transform:rotate(-5deg)');
+D('✗','left:890px;top:1350px;width:150px;height:150px;border-radius:50%;background:#e0341a;color:#fff;font:800 100px/150px Phudu;text-align:center');
+D(bird(260),'left:20px;top:1050px');
+D('<img src="../../logo.png" style="width:130px;border-radius:50%;box-shadow:0 0 0 7px #fff">','right:60px;top:70px');
+</script></body></html>

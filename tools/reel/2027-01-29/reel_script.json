@@ -1,0 +1,135 @@
+{
+ "id": "2027-01-29",
+ "date": "2027-01-29",
+ "keyword": "bánh chưng tiếng anh là gì",
+ "slug": "banh-chung-tieng-anh-la-gi-short",
+ "title": "Bánh chưng tiếng Anh là gì? Giới thiệu trong 3 câu cho khách Tây hiểu",
+ "topic": "Giới thiệu bánh chưng bằng ba câu: gọi tên, tả hình dáng và gạo nếp, kể nhân; thêm wrap, boil.",
+ "covered": "This is banh chung (có nơi ghi chung cake); It's a square sticky rice cake; It's filled with pork and mung beans; câu đố giữa bài đậu xanh là mung beans (green beans là đậu que); glutinous rice = gạo nếp, glutinous nghĩa là dính, gạo nếp không có gluten; wrap = gói (We wrap it in green leaves), boil = luộc (We boil it for ten hours); luyện nói Banh chung is a square sticky rice cake for Tet; câu đố cuối We ___ the cake in green leaves (wrap/boil).",
+ "sources": [
+  "VOV “Green banh chung”: “traditional square sticky rice cake”, làm từ glutinous rice, yellow mung beans and pork, gói lá dong https://english.vov.vn/en/society/green-banh-chung-embracing-the-soul-of-vietnamese-tet-post1269621.vov (đã mở)",
+  "Wikipedia “Bánh chưng”: tên tiếng Anh banh chung hoặc chung cake; luộc mười đến mười hai tiếng https://en.wikipedia.org/wiki/B%C3%A1nh_ch%C6%B0ng (đã mở)",
+  "Vietnam Airlines “Chung cake”: nguyên liệu, gói lá dong, luộc 10-12 tiếng https://www.vietnamairlines.com/au/en/plan-book/travel/travel-guide/chung-cake (đã mở)",
+  "Wikipedia “Glutinous rice”: glutinous nghĩa là dính như keo, không chứa gluten https://en.wikipedia.org/wiki/Glutinous_rice (đã mở)",
+  "Oxford Learner's Dictionaries “glutinous”: /ˈɡluːtənəs/, sticky, ví dụ glutinous rice; “mung”: hạt đậu tròn nhỏ màu xanh https://www.oxfordlearnersdictionaries.com/definition/english/glutinous (đọc qua kết quả tìm kiếm)",
+  "Wikipedia “Green bean”: quả đậu non, còn gọi string beans, snap beans https://en.wikipedia.org/wiki/Green_bean (đọc qua kết quả tìm kiếm)"
+ ],
+ "visual": {
+  "kit": "tranh dân gian giấy điệp: màu son, chàm, vàng hoè, lá dong",
+  "hook": "thử thách giới thiệu: khách Tây và chiếc bánh chưng kiểu tranh dân gian, chữ cake hiện ra bánh kem bị gạch, đồng hồ thử thách 3 câu"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Thử thách ba câu: bánh chưng tiếng Anh là gì? Chỉ nói cake thôi là khách tưởng bánh kem đó!",
+   "kw": "BÁNH CHƯNG TIẾNG ANH LÀ GÌ?",
+   "kw_at": "bánh chưng tiếng Anh",
+   "challenge": "THỬ THÁCH 3 CÂU",
+   "challenge_big_at": "Thử thách ba câu",
+   "word": "cake",
+   "word_at": "Chỉ nói cake",
+   "wrong_at": "bánh kem"
+  },
+  {
+   "t": "name",
+   "vo": "Câu một, gọi tên. Cứ giữ tên Việt cho đậm chất quê mình: This is banh chung. Có nơi còn ghi là chung cake.",
+   "sent": "This is banh chung.",
+   "alt": "chung cake",
+   "num_at": "Câu một",
+   "text_at": "This is banh chung",
+   "alt_at": "chung cake",
+   "src": "Wikipedia “Bánh chưng” · Vietnam Airlines"
+  },
+  {
+   "t": "look",
+   "vo": "Câu hai, tả hình: It's a square sticky rice cake. Square là vuông, sticky rice là gạo nếp.",
+   "sent": "It's a square sticky rice cake.",
+   "vi": "Đó là loại bánh nếp hình vuông.",
+   "num_at": "Câu hai",
+   "text_at": "It's a square",
+   "sq_at": "Square là vuông",
+   "rice_at": "sticky rice là gạo nếp",
+   "src": "VOV"
+  },
+  {
+   "t": "mini_quiz",
+   "vo": "Câu ba, kể nhân: It's filled with pork, tức là thịt heo, và đậu xanh. Đố bạn: đậu xanh là green beans hay mung beans?",
+   "sent": "It's filled with pork and ____.",
+   "opts": [
+    "green beans",
+    "mung beans"
+   ],
+   "num_at": "Câu ba",
+   "text_at": "It's filled with",
+   "q_at": "Đố bạn",
+   "opts_at": "green beans hay",
+   "answer": "mung beans"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "Mung beans! Còn green beans lại là đậu que trong đĩa xào. Dịch từng chữ là đổi luôn nhân bánh!",
+   "good": "mung beans = đậu xanh",
+   "bad": "green beans = đậu que",
+   "right_at": "Mung beans",
+   "wrong_at": "green beans",
+   "swap_at": "đổi luôn nhân bánh",
+   "src": "Oxford Learner’s Dictionaries · Wikipedia"
+  },
+  {
+   "t": "surprise",
+   "vo": "Gạo nếp còn gọi là glutinous rice. Nghe như có gluten, mà glutinous chỉ nghĩa là dính. Gạo nếp không hề có gluten nha!",
+   "word": "glutinous rice",
+   "ipa": "/ˈɡluːtənəs/",
+   "vi": "gạo nếp (glutinous = dính)",
+   "text_at": "glutinous rice",
+   "hl_at": "chỉ nghĩa là dính",
+   "stamp": "KHÔNG GLUTEN",
+   "stamp_at": "không hề có gluten",
+   "src": "Wikipedia “Glutinous rice”"
+  },
+  {
+   "t": "verbs",
+   "vo": "Kể thêm cách làm: gói là wrap, luộc là boil. We wrap it in green leaves, then boil it for ten hours.",
+   "v1": "wrap = gói",
+   "v2": "boil = luộc",
+   "sent": "We wrap it in green leaves, then boil it for ten hours.",
+   "v1_at": "gói là wrap",
+   "v2_at": "luộc là boil",
+   "text_at": "We wrap it",
+   "src": "Vietnam Airlines (10–12 tiếng)"
+  },
+  {
+   "t": "practice",
+   "vo": "Gộp lại, đọc theo mình nào: Banh chung is a square sticky rice cake for Tet.",
+   "sent": "Banh chung is a square sticky rice cake for Tet.",
+   "vi": "Bánh chưng là bánh nếp vuông cho ngày Tết.",
+   "join_at": "Gộp lại",
+   "sent_at": "Banh chung is"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: We chỗ trống the cake in green leaves. Điền boil hay wrap? Bình luận đáp án nha!",
+   "sent": "We ____ the cake in green leaves.",
+   "vi": "Chúng tôi gói bánh bằng lá xanh.",
+   "opts": [
+    "boil",
+    "wrap"
+   ],
+   "answer": "wrap",
+   "q_at": "Câu cuối",
+   "opts_at": "Điền boil",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Gọi Tên Rồi Tả Hình Kể Nhân!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Gọi Tên Rồi Tả Hình Kể Nhân!",
+   "end_at": "Học Tiếng Anh Không Khó",
+   "big_at": "Gọi Tên"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 144.278 lượt xem"
+}

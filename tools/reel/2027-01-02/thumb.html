@@ -1,0 +1,10 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../node_modules/@fontsource/phudu/800.css"><link rel="stylesheet" href="../../node_modules/@fontsource/big-shoulders-display/800.css"><link rel="stylesheet" href="../../shared/base.css"></head>
+<body><div id="stage" style="background:radial-gradient(circle at 50% 42%,#2f9a90,#0a2529)"></div><script src="art.js"></script><script>
+const st=document.createElement('style');st.textContent=CSSX+'.a{position:absolute;font-family:Phudu;font-weight:800}';document.head.appendChild(st);
+const a=(x,y,h,s='')=>`<div class="a" style="left:${x}px;top:${y}px;${s}">${h}</div>`;
+document.getElementById('stage').innerHTML=a(-120,-60,gear(230,16,'#a86a2a'))+a(330,-110,gear(170,12,'#c98a35'))+a(760,1500,gear(270,18,'#a86a2a'))+a(-140,1480,gear(240,16,'#8f5524'))+
+a(40,270,'CÁCH ĐỌC NĂM<br><span style="font-size:104px;color:#8a1a14">TRONG TIẾNG ANH</span>','width:1000px;font-size:134px;line-height:1.02;padding:6px 0 16px').replace('class="a"','class="a plate"')+
+[...'2027'].map((c,i)=>`<div class="cell" style="left:${(i<2?20:80)+i*242}px;top:680px;width:232px;height:450px;font-size:440px;line-height:425px">${c}</div>`).join('')+
+a(440,590,saw(100))+a(20,1130,vy(470,'hmm'))+a(450,1150,'ĐỌC<br>SAO?','font-size:250px;line-height:.98;color:#ffcf4a;-webkit-text-stroke:26px #2a1408;paint-order:stroke fill;text-align:center;width:610px')+'<img id="logo" src="../../logo.png">';
+</script></body></html>

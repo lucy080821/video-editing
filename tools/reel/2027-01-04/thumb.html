@@ -1,0 +1,10 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../node_modules/@fontsource/be-vietnam-pro/800.css"><link rel="stylesheet" href="../../node_modules/@fontsource/grandstander/800.css"><link rel="stylesheet" href="../../node_modules/@fontsource/patrick-hand/400.css"><link rel="stylesheet" href="../../shared/base.css"></head>
+<body><div id="stage" style="background:radial-gradient(circle,rgba(255,255,255,.5) 9px,transparent 10px) 0 0/80px 80px,#ff8573"></div><script src="art.js"></script><script>
+const st=document.createElement('style');st.textContent=CSSX;document.head.appendChild(st);document.body.insertAdjacentHTML('afterbegin',FILTER);
+const a=(x,y,h,s='',c='')=>`<div class="abs ${c}" style="left:${x}px;top:${y}px;${s}">${h}</div>`,S=(w,h,vb,s)=>SVG(w,h,vb,s,'filter:url(#stk)');
+document.getElementById('stage').innerHTML=a(80,70,S(440,100,'-50 0 400 90',pencil),'rotate:-6deg')+a(700,40,S(110,170,'0 0 110 170',clip))+
+a(35,270,'<span class="wl" style="font-size:280px">WILL</span> <span style="font-size:110px;margin-left:30px">hay</span><br><span class="gt" style="font-size:228px">GOING TO?</span>'.replace('228px','178px'),'width:1010px;padding:50px 0 10px;line-height:1.02','page g')+
+a(40,850,S(1000,262,'0 0 900 235',ticket),'rotate:-3deg')+a(345,905,'VÉ ĐÀ LẠT ✔','width:660px;text-align:center;font-size:104px;rotate:-3deg;color:#2b2350','g')+
+a(-10,1120,S(520,728,'0 0 400 560',minh('shock')))+a(500,1160,'I <span class="wl" style="position:relative">will<i style="position:absolute;left:-14px;right:-14px;top:44%;height:24px;border-radius:12px;background:#e02c3c;rotate:-8deg"></i></span><br>visit…','width:535px;font-size:170px;line-height:1;padding:50px 0 10px','page g')+a(890,1070,S(170,170,'-60 -60 120 120','<circle r="52" fill="#e02c3c"/><path d="M-22 -22L22 22M22 -22L-22 22" stroke="#fff" stroke-width="15" stroke-linecap="round"/>'))+a(560,1590,S(430,258,'0 0 350 210',bus))+'<img id="logo" src="../../logo.png">';
+</script></body></html>

@@ -1,0 +1,139 @@
+{
+ "id": "2027-01-09",
+ "date": "2027-01-09",
+ "keyword": "cách đọc giờ trong tiếng anh",
+ "slug": "cach-doc-gio-trong-tieng-anh-past-to-short",
+ "title": "Cách đọc giờ trong tiếng Anh: 7:30 không phải half eight! #shorts",
+ "topic": "Đọc giờ với past (giờ hơn), to (giờ kém), quarter, half past và cách đọc kiểu số",
+ "covered": "Cách đọc giờ: 7:30 = half past seven, half eight trong tiếng Anh Anh thân mật = 8:30; nửa đầu mặt đồng hồ dùng past (7:10 ten past seven, 7:15 quarter past seven); sau half past dùng to + giờ kế tiếp (7:40 twenty to eight, 7:45 quarter to eight); o'clock cho giờ tròn (seven o'clock); đọc kiểu số seven thirty, seven forty-five; luyện It's quarter to eight; đố 9:50 = ten to ten hay ten past nine",
+ "sources": [
+  "British Council LearnEnglish Kids \"How to tell the time\": o'clock khi kim dài chỉ số 12, quarter past khi chỉ số 3, half past khi chỉ số 6, quarter to khi chỉ số 9; twenty to seven; 5:34 đọc five thirty four https://learnenglishkids.britishcouncil.org/listen-watch/how-videos/how-tell-time (đã mở)",
+  "Wiktionary \"half\": half + giờ (Anh, Ireland) nghĩa là nửa tiếng sau giờ đó, ví dụ 9:30 là half nine https://en.wiktionary.org/wiki/half (đã mở)",
+  "Cambridge Dictionary blog \"What time is it? How to say the time\": người Anh hay bỏ past, half five là 5:30 https://dictionaryblog.cambridge.org/2018/02/14/what-time-is-it-how-to-say-the-time (đọc qua kết quả tìm kiếm)"
+ ],
+ "visual": {
+  "kit": "xưởng sửa đồng hồ: đồng hồ quả lắc, bánh răng đồng, mặt đồng hồ quay kim thật",
+  "hook": "đố đọc nhanh 3 giây: mặt đồng hồ quay kim tới 7:30, vòng đếm 3 giây chạy quanh"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Ba giây thử cách đọc giờ trong tiếng Anh: bảy giờ rưỡi là gì? Ai nói half eight là trễ hẹn một tiếng rồi đó!",
+   "kw": "CÁCH ĐỌC GIỜ TRONG TIẾNG ANH",
+   "clock": "7:30",
+   "big_at": "bảy giờ rưỡi",
+   "bad": "half eight",
+   "bad_at": "half eight",
+   "late": "trễ 1 tiếng!",
+   "stamp_at": "trễ hẹn"
+  },
+  {
+   "t": "half",
+   "vo": "Bảy giờ rưỡi là half past seven, tức là qua bảy giờ được nửa tiếng. Còn half eight, người Anh hiểu là tám giờ rưỡi!",
+   "clock": "7:30",
+   "good": "half past seven",
+   "good_at": "half past seven",
+   "cmp": "half eight = 8:30",
+   "cmp_note": "tiếng Anh Anh, thân mật",
+   "text_at": "tám giờ rưỡi",
+   "src": "Wiktionary “half”"
+  },
+  {
+   "t": "past",
+   "vo": "Kim dài ở nửa bên phải thì dùng past, nghĩa là hơn. Bảy giờ mười: ten past seven. Bảy giờ mười lăm: quarter past seven.",
+   "word": "past = hơn",
+   "word_at": "dùng past",
+   "ex": [
+    {
+     "c": "7:10",
+     "en": "ten past seven",
+     "at": "ten past seven"
+    },
+    {
+     "c": "7:15",
+     "en": "quarter past seven",
+     "at": "quarter past seven"
+    }
+   ],
+   "src": "British Council LearnEnglish Kids"
+  },
+  {
+   "t": "to",
+   "vo": "Kim qua nửa bên trái thì dùng to, nghĩa là kém, và gọi tên giờ kế tiếp. Bảy giờ bốn mươi: twenty to eight, tám giờ kém hai mươi.",
+   "word": "to = kém",
+   "word_at": "dùng to",
+   "next_at": "giờ kế tiếp",
+   "ex": [
+    {
+     "c": "7:40",
+     "en": "twenty to eight",
+     "vi": "8 giờ kém 20",
+     "at": "twenty to eight"
+    }
+   ],
+   "src": "British Council LearnEnglish Kids"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Đố bạn: bảy giờ bốn mươi lăm là quarter to seven hay quarter to eight?",
+   "clock": "7:45",
+   "q_at": "bảy giờ bốn mươi lăm",
+   "opts": [
+    "quarter to seven",
+    "quarter to eight"
+   ],
+   "opts_at": "quarter to seven"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "Là quarter to eight! Còn mười lăm phút nữa mới tới tám giờ mà.",
+   "clock": "7:45",
+   "good": "quarter to eight",
+   "right_at": "quarter to eight",
+   "why": "còn 15 phút nữa tới 8:00",
+   "text_at": "mười lăm phút"
+  },
+  {
+   "t": "digital",
+   "vo": "Quên past với to? Có đường tắt: đọc giờ rồi đọc phút. Seven thirty, seven forty-five. Còn o'clock chỉ dành cho giờ tròn: seven o'clock.",
+   "short": [
+    "7:30 seven thirty",
+    "7:45 seven forty-five"
+   ],
+   "short_at": "Seven thirty",
+   "big_at": "seven forty-five",
+   "whole": "7:00 seven o'clock",
+   "hl_at": "giờ tròn"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình nào: It's quarter to eight. Hurry up! Nhanh lên, sắp trễ rồi!",
+   "sent": "It's quarter to eight. Hurry up!",
+   "vi": "Tám giờ kém mười lăm rồi. Nhanh lên!",
+   "sent_at": "It's quarter"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: chín giờ năm mươi là ten to ten hay ten past nine? Bình luận đáp án nhé!",
+   "clock": "9:50",
+   "q_at": "chín giờ năm mươi",
+   "opts": [
+    "ten to ten",
+    "ten past nine"
+   ],
+   "opts_at": "ten to ten",
+   "cmt_at": "Bình luận",
+   "answer": "ten to ten"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Hơn Thì Past, Kém Thì To!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Hơn Thì Past, Kém Thì To!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 779.319 lượt xem"
+}

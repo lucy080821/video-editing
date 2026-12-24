@@ -1,0 +1,159 @@
+{
+ "id": "2026-12-29",
+ "date": "2026-12-29",
+ "keyword": "cách nhớ 12 thì trong tiếng anh",
+ "slug": "cach-nho-12-thi-trong-tieng-anh-4-khuon-short",
+ "title": "Cách nhớ 12 thì trong tiếng Anh: chỉ 4 khuôn nhân 3 #shorts",
+ "topic": "12 thì là 4 khuôn nhân 3 thời gian; đổi thời gian thì chỉ đổi từ đầu tiên của khuôn.",
+ "covered": "12 thì = 4 khuôn × 3 thời gian: đơn I work; tiếp diễn be + V-ing I am working; hoàn thành have + V3 I have worked; hoàn thành tiếp diễn have been + V-ing I have been working; chỉ đổi từ đầu tiên: am/was/will be working, have/had/will have worked; khuôn đơn tự đổi work/worked/will work; British Council: tiếng Anh chỉ có hai thì (present, past); câu luyện I was working. I am working. I will be working.; câu đố I had been working là quá khứ hoàn thành hay quá khứ hoàn thành tiếp diễn.",
+ "sources": [
+  "British Council LearnEnglish “Present tense”: \"There are two tenses in English: past and present.\"; I work, I am working, I have worked, I have been working https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-tense (đã mở)",
+  "British Council LearnEnglish “Verb phrases”: be + -ing (is/were), have + past participle (have/had), have been + -ing (has been/had been), will + động từ https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verb-phrases (đã mở)",
+  "British Council LearnEnglish “Talking about the future”: \"I'll be working at eight o'clock.\" https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-future (đã mở)",
+  "British Council LearnEnglish “Future continuous and future perfect”: will have + past participle https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-continuous-future-perfect (đã mở)",
+  "Wikipedia “Uses of English verb forms”: will have been + -ing là tương lai hoàn thành tiếp diễn https://en.wikipedia.org/wiki/Uses_of_English_verb_forms (đã mở)"
+ ],
+ "visual": {
+  "kit": "bộ xếp khối gỗ đồ chơi: 4 khối màu lắp vào bảng 3x4",
+  "hook": "con số bóc mẹo: 4 khối gỗ × 3 cột rơi xuống thành số 12"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Bốn nhân ba bằng mười hai. Đó là cách nhớ 12 thì trong tiếng Anh: bốn khuôn, khỏi học vẹt mười hai công thức!",
+   "kw": "CÁCH NHỚ 12 THÌ",
+   "num": "4 × 3 = 12",
+   "big_at": "Bốn nhân ba",
+   "kw_at": "cách nhớ 12 thì",
+   "hl": "4 KHUÔN",
+   "hl_at": "bốn khuôn",
+   "bad": "12 công thức rời",
+   "bad_at": "mười hai công thức"
+  },
+  {
+   "t": "blocks12",
+   "vo": "Khuôn một, đơn: I work. Khuôn hai, tiếp diễn: be cộng V-ing, I am working.",
+   "rows": [
+    [
+     "1. Đơn",
+     "V",
+     "I work."
+    ],
+    [
+     "2. Tiếp diễn",
+     "be + V-ing",
+     "I am working."
+    ]
+   ],
+   "one_at": "Khuôn một",
+   "two_at": "Khuôn hai",
+   "hl_at": "I am working",
+   "src": "British Council “Present tense”"
+  },
+  {
+   "t": "blocks34",
+   "vo": "Khuôn ba, hoàn thành: have cộng V3, I have worked. Khuôn bốn, hoàn thành tiếp diễn: have been cộng V-ing, I have been working.",
+   "rows": [
+    [
+     "3. Hoàn thành",
+     "have + V3",
+     "I have worked."
+    ],
+    [
+     "4. Hoàn thành tiếp diễn",
+     "have been + V-ing",
+     "I have been working."
+    ]
+   ],
+   "three_at": "Khuôn ba",
+   "four_at": "Khuôn bốn",
+   "hl_at": "I have been working",
+   "src": "British Council “Present tense”"
+  },
+  {
+   "t": "firstword",
+   "vo": "Giờ nhân ba thời gian. Bí quyết: chỉ đổi từ đầu tiên. I am working, I was working, I will be working. Working đứng yên!",
+   "tip": "CHỈ ĐỔI TỪ ĐẦU TIÊN",
+   "stamp_at": "chỉ đổi từ đầu tiên",
+   "cols": [
+    "am working",
+    "was working",
+    "will be working"
+   ],
+   "am_at": "I am working",
+   "was_at": "I was working",
+   "will_at": "I will be working"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Thử nhé: I have worked. Muốn sang quá khứ hoàn thành, have đổi thành gì?",
+   "sent": "I ____ worked.",
+   "q_at": "I have worked",
+   "label": "quá khứ hoàn thành",
+   "opts_at": "have đổi",
+   "countdown": 3
+  },
+  {
+   "t": "minianswer",
+   "pause_before": 3.5,
+   "vo": "Thành had: I had worked. Còn tương lai là will have: I will have worked.",
+   "right": "I had worked.",
+   "right_at": "Thành had",
+   "en": "I will have worked.",
+   "big_at": "will have"
+  },
+  {
+   "t": "simple",
+   "vo": "Riêng khuôn đơn, động từ tự đổi: work, worked, will work.",
+   "cols": [
+    "work",
+    "worked",
+    "will work"
+   ],
+   "one_at": "động từ tự đổi",
+   "hl_at": "work, worked"
+  },
+  {
+   "t": "twotenses",
+   "vo": "Bất ngờ nè: theo Hội đồng Anh, tiếng Anh chỉ có hai thì, hiện tại và quá khứ. Mười hai thì là cách gọi quen ở trường.",
+   "quote": "There are two tenses in English: past and present.",
+   "text_at": "Hội đồng Anh",
+   "big": "2 THÌ?!",
+   "big_at": "hai thì",
+   "note": "“12 thì” = cách gọi ở trường",
+   "note_at": "Mười hai thì",
+   "src": "British Council “Present tense”"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình nhé: I was working. I am working. I will be working.",
+   "sent": "I was working. I am working. I will be working.",
+   "was_at": "I was working",
+   "am_at": "I am working",
+   "will_at": "I will be working"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: I had been working. Đây là quá khứ hoàn thành, hay quá khứ hoàn thành tiếp diễn? Bình luận nha!",
+   "sent": "I had been working.",
+   "q_at": "I had been",
+   "opts": [
+    "Quá khứ hoàn thành",
+    "Quá khứ hoàn thành tiếp diễn"
+   ],
+   "opts_at": "Đây là",
+   "cmt_at": "Bình luận",
+   "answer": "Quá khứ hoàn thành tiếp diễn"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Bốn Khuôn Nhân Ba Thời Gian!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Bốn Khuôn Nhân Ba Thời Gian!",
+   "end_at": "Học Tiếng Anh Không Khó",
+   "big_at": "Chỉ Cần"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 2.593.488 lượt xem"
+}

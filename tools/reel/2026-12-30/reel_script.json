@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-30",
+ "date": "2026-12-30",
+ "keyword": "thanks you hay thank you",
+ "slug": "thanks-you-hay-thank-you-short",
+ "title": "Thanks you hay thank you? Tìm 2 chỗ cần sửa trong câu cảm ơn này #shorts",
+ "topic": "Thank you không có s; Thanks đứng một mình; Thank you for listening, không có your.",
+ "covered": "Thanks you for your listening sửa thành Thank you for listening: thank là động từ, you là tân ngữ nên không thêm s; Thanks là danh từ số nhiều: Thanks! Thanks a lot! Many thanks!; Thank you for + V-ing, bỏ your; trang trọng hơn Thank you for your attention (attention là danh từ); She thanks you vẫn đúng vì chủ ngữ she; câu luyện Thank you so much for helping me this year; câu đố Thanks for ___ (come / coming).",
+ "sources": [
+  "Merriam-Webster “thank”: ngoại động từ; \"Thank you for your consideration\"; chia thanked, thanking, thanks https://www.merriam-webster.com/dictionary/thank (đã mở)",
+  "Merriam-Webster “thanks”: danh từ số nhiều; \"many thanks\", \"thanks a lot\" https://www.merriam-webster.com/dictionary/thanks (đã mở)",
+  "British Council LearnEnglish “-ing forms”: sau giới từ, động từ ở dạng -ing; giáo viên đưa ví dụ \"Thank you for informing me\" https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/ing-forms (đã mở)",
+  "TextRanch: \"Thank you for listening\" là câu đúng để cảm ơn người nghe thuyết trình https://textranch.com/c/thanking-you-in-anticipation-or-thank-you-for-listening (đọc qua kết quả tìm kiếm)",
+  "CommonWealth Magazine (cw.com.tw): \"Thank you for your listening\" không đúng, dùng Thank you for + V-ing https://www.cw.com.tw/article/5097817 (đọc qua kết quả tìm kiếm)"
+ ],
+ "visual": {
+  "kit": "bưu thiếp cuối năm: phong bì viền sọc đỏ xanh, tem, dấu bưu điện",
+  "hook": "thử thách tìm lỗi: bưu thiếp viết tay Thanks you for your listening, kính lúp quét, bộ đếm 2 lỗi"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Thanks you hay thank you? Thử tìm hai chỗ cần sửa trên tấm thiệp này: Thanks you for your listening!",
+   "kw": "THANKS YOU HAY THANK YOU?",
+   "kw_at": "Thanks you",
+   "find": "Tìm 2 chỗ cần sửa 🔍",
+   "big_at": "hai chỗ cần sửa",
+   "card": "Thanks you for your listening!",
+   "text_at": "for your listening"
+  },
+  {
+   "t": "err1",
+   "vo": "Chỗ thứ nhất là chữ s. Thank là động từ, you là người được cảm ơn. Vì vậy phải viết Thank you, không có s!",
+   "wrong": "Thanks you ✗",
+   "wrong_at": "chữ s",
+   "parts": [
+    "thank = động từ",
+    "you = người được cảm ơn"
+   ],
+   "parts_at": "Thank là động từ",
+   "right": "Thank you ✓",
+   "right_at": "Thank you, không",
+   "ipa": "/θæŋk juː/",
+   "src": "Merriam-Webster “thank”"
+  },
+  {
+   "t": "noun",
+   "vo": "Thế còn Thanks? Đó là danh từ số nhiều, nghĩa là lời cảm ơn, nên không cần you: Thanks! Hoặc Thanks a lot!",
+   "word": "thanks = lời cảm ơn",
+   "hl_at": "danh từ số nhiều",
+   "good": "Thanks! · Thanks a lot!",
+   "good_at": "Thanks a lot",
+   "src": "Merriam-Webster “thanks”"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Đố nhanh, câu cuối thư: Many chỗ trống! Điền thank hay thanks?",
+   "sent": "Many ____!",
+   "q_at": "Many",
+   "opts": [
+    "thank",
+    "thanks"
+   ],
+   "opts_at": "Điền thank",
+   "countdown": 3
+  },
+  {
+   "t": "minianswer",
+   "pause_before": 3.5,
+   "vo": "Many thanks! Sau many là danh từ số nhiều, nên phải giữ s.",
+   "right": "Many thanks!",
+   "right_at": "Many thanks",
+   "why": "many + danh từ số nhiều",
+   "hl_at": "Sau many"
+  },
+  {
+   "t": "err2",
+   "vo": "Chỗ thứ hai là your listening, nghe gượng lắm. Sau Thank you for, dùng luôn động từ đuôi ing, bỏ your đi: Thank you for listening!",
+   "wrong": "for your listening ✗",
+   "wrong_at": "your listening",
+   "form": "Thank you for + V-ing",
+   "text_at": "động từ đuôi ing",
+   "right": "Thank you for listening ✓",
+   "right_at": "Thank you for listening",
+   "src": "British Council “-ing forms”"
+  },
+  {
+   "t": "formal",
+   "vo": "Muốn trang trọng hơn thì nói: Thank you for your attention. Attention là danh từ, nên có your được.",
+   "en": "Thank you for your attention.",
+   "en_at": "Thank you for",
+   "vi": "Cảm ơn quý vị đã chú ý lắng nghe.",
+   "hl": "attention = danh từ",
+   "hl_at": "Attention là"
+  },
+  {
+   "t": "shetrap",
+   "vo": "Bất ngờ nè: She thanks you lại đúng! Chủ ngữ là she, nên thank mới thêm s.",
+   "en": "She thanks you.",
+   "big_at": "She thanks you",
+   "vi": "Cô ấy cảm ơn bạn.",
+   "why": "she → thank + s",
+   "hl_at": "Chủ ngữ"
+  },
+  {
+   "t": "practice",
+   "vo": "Cuối năm rồi, đọc theo mình để cảm ơn ai đó nhé: Thank you so much for helping me this year!",
+   "sent": "Thank you so much for helping me this year!",
+   "vi": "Cảm ơn bạn rất nhiều vì đã giúp mình năm nay!",
+   "card_at": "Cuối năm",
+   "sent_at": "Thank you"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: Thanks for chỗ trống to my party! Điền come hay coming? Bình luận đáp án nha!",
+   "sent": "Thanks for ____ to my party!",
+   "q_at": "Thanks for",
+   "opts": [
+    "come",
+    "coming"
+   ],
+   "opts_at": "Điền come",
+   "cmt_at": "Bình luận",
+   "answer": "coming"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Nhớ Thank You Không Có S!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nhớ Thank You Không Có S!",
+   "end_at": "Học Tiếng Anh Không Khó",
+   "big_at": "Chỉ Cần"
+  }
+ ],
+ "demand": "Có trong gợi ý Google (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 528.477 lượt xem"
+}

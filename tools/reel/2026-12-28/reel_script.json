@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-28",
+ "date": "2026-12-28",
+ "keyword": "tiếng anh giao tiếp với khách hàng",
+ "slug": "tieng-anh-giao-tiep-voi-khach-hang-just-a-moment-short",
+ "title": "Tiếng Anh giao tiếp với khách hàng: đừng nói mỗi chữ \"Wait\" #shorts",
+ "topic": "Mời khách chờ lịch sự: Just a moment, please; Please bear with me; Thank you for waiting.",
+ "covered": "Mời khách chờ: Wait! một mình là câu mệnh lệnh, nghe cộc; Just a moment, please (đợi ngắn); Please bear with me while I check (xin kiên nhẫn chờ tôi kiểm tra); bear with = kiên nhẫn với ai, không phải con gấu, không viết bare with me; Thank you for waiting khi quay lại; nghiên cứu Journal of Marketing: sau khi bị chậm, khách nghe cảm ơn đã chờ đánh giá cao hơn khách nghe xin lỗi; câu luyện Please bear with me while I check your booking; câu đố tình huống khách vừa chờ mười phút (Just a moment, please / Thank you for waiting).",
+ "sources": [
+  "Linguapress “Imperative”: \"The imperative form by itself can be rather blunt, rather abrupt, even rude.\" https://linguapress.com/grammar/imperative.htm (đã mở)",
+  "Grammarly “Bear with me”: lời xin kiên nhẫn lịch sự; \"bare with me\" là viết sai; \"Just a moment.\" là cách nói trang trọng tương đương https://grammarly.com/blog/grammar/bear-with-me (đã mở)",
+  "Merriam-Webster “bear with”: \"to be indulgent, patient, or forbearing with (someone)\"; ví dụ \"Please bear with me while I get my equipment set up.\" https://www.merriam-webster.com/dictionary/bear%20with (đã mở)",
+  "HeroThemes thuật lại nghiên cứu của Yanfen You và cộng sự, Journal of Marketing: khách nghe \"thank you for waiting\" đánh giá trải nghiệm cao hơn khách nghe \"sorry for the wait\" https://herothemes.com/blog/thank-you-for-your-patience/ (đã mở; chưa mở bài nghiên cứu gốc)"
+ ],
+ "visual": {
+  "kit": "quầy lễ tân + chuông bàn đồng, sàn gạch caro, bảng số thứ tự",
+  "hook": "nghịch lý: chữ WAIT to trên bảng số có dấu tick ĐÚNG NGỮ PHÁP, còn mặt khách cau lại"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Tiếng Anh giao tiếp với khách hàng có một nghịch lý: nói Wait đúng ngữ pháp, mà khách vẫn dễ phật ý!",
+   "kw": "TIẾNG ANH GIAO TIẾP VỚI KHÁCH HÀNG",
+   "kw_at": "Tiếng Anh",
+   "word": "Wait!",
+   "big_at": "Wait",
+   "ok": "đúng ngữ pháp ✓",
+   "right_at": "đúng ngữ pháp",
+   "bad": "khách phật ý ✗",
+   "bad_at": "phật ý"
+  },
+  {
+   "t": "why",
+   "vo": "Vì Wait đứng một mình là câu ra lệnh, nghe khá cộc, như bảo khách: Đợi đi!",
+   "word": "Wait!",
+   "word_at": "Wait",
+   "tag": "câu ra lệnh",
+   "stamp_at": "câu ra lệnh",
+   "vi": "“Đợi đi!”",
+   "bad_at": "Đợi đi",
+   "src": "Linguapress: mệnh lệnh trống không dễ nghe cộc"
+  },
+  {
+   "t": "moment",
+   "vo": "Khách chỉ đợi một chút? Hãy nói: Just a moment, please. Xin chờ một chút ạ.",
+   "label": "Đợi ngắn",
+   "en": "Just a moment, please.",
+   "good_at": "Just a moment",
+   "vi": "Xin chờ một chút ạ.",
+   "vi_at": "Xin chờ",
+   "src": "Grammarly: cách nói trang trọng"
+  },
+  {
+   "t": "bearwith",
+   "vo": "Cần tra cứu lâu hơn? Please bear with me while I check. Xin kiên nhẫn chờ tôi kiểm tra ạ.",
+   "label": "Đợi lâu hơn",
+   "label_at": "Cần tra cứu",
+   "en": "Please bear with me while I check.",
+   "text_at": "Please bear",
+   "vi": "Xin kiên nhẫn chờ tôi kiểm tra ạ.",
+   "vi_at": "Xin kiên nhẫn"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Đố bạn: chữ bear trong câu này có phải là con gấu không?",
+   "word": "bear 🐻 ?",
+   "q_at": "chữ bear",
+   "opts": [
+    "Phải",
+    "Không"
+   ],
+   "opts_at": "con gấu",
+   "countdown": 3
+  },
+  {
+   "t": "minianswer",
+   "pause_before": 3.5,
+   "vo": "Không! Bear with someone là kiên nhẫn với ai đó. Còn viết bare with me là sai chính tả, dù đọc giống nhau.",
+   "right": "bear with me ✓",
+   "right_at": "Không",
+   "mean": "kiên nhẫn với ai đó",
+   "hl_at": "kiên nhẫn",
+   "wrong": "bare with me ✗",
+   "wrong_at": "bare with me",
+   "src": "Merriam-Webster “bear with” · Grammarly"
+  },
+  {
+   "t": "thanks",
+   "vo": "Khi quay lại, đừng im lặng. Hãy nói: Thank you for waiting. Cảm ơn anh chị đã chờ.",
+   "label": "Khi quay lại",
+   "label_at": "Khi quay lại",
+   "en": "Thank you for waiting.",
+   "good_at": "Thank you",
+   "vi": "Cảm ơn anh chị đã chờ.",
+   "vi_at": "Cảm ơn"
+  },
+  {
+   "t": "study",
+   "vo": "Bất ngờ nè: một nghiên cứu trên Journal of Marketing thấy rằng, sau khi bị chậm, khách nghe cảm ơn đã chờ đánh giá cao hơn khách nghe xin lỗi.",
+   "a": "Thank you for waiting ▲",
+   "big_at": "cảm ơn đã chờ",
+   "b": "Sorry for the wait",
+   "b_at": "khách nghe xin lỗi",
+   "src": "You và cộng sự, Journal of Marketing (HeroThemes thuật lại)",
+   "src_at": "một nghiên cứu"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình nhé: Please bear with me while I check your booking.",
+   "sent": "Please bear with me while I check your booking.",
+   "vi": "Xin chờ tôi kiểm tra đặt chỗ của anh chị.",
+   "sent_at": "Please bear",
+   "hl_at": "while I check"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Khách vừa chờ mười phút, bạn quay lại nói gì? A, Just a moment, please. B, Thank you for waiting. Bình luận A hay B nha!",
+   "q": "Khách vừa chờ 10 phút, bạn nói gì?",
+   "q_at": "Khách vừa chờ",
+   "opts": [
+    "A. Just a moment, please.",
+    "B. Thank you for waiting."
+   ],
+   "opts_at": "A, Just",
+   "cmt_at": "Bình luận",
+   "answer": "B"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Đổi Wait Thành Just A Moment!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Đổi Wait Thành Just A Moment!",
+   "end_at": "Học Tiếng Anh Không Khó",
+   "big_at": "Chỉ Cần"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 1.078.244 lượt xem"
+}

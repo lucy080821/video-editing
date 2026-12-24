@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../node_modules/@fontsource/paytone-one/400.css"><style>body{margin:0;width:1080px;height:1920px;position:relative;overflow:hidden;font-family:'Paytone One';color:#4a1a12}body>div,#l{position:absolute}.t{left:0;right:0;text-align:center;white-space:nowrap}#l{right:40px;top:120px;width:120px;border-radius:50%;box-shadow:0 0 0 6px #fff}.k{background:#fffaf0;border-radius:40px;box-shadow:0 0 0 10px #ffc52e,0 20px 30px #0005;text-align:center;font-size:120px;line-height:1.1;padding:10px 30px 24px}</style></head><body><script src="../../shared/engine.js"></script><script src="art.js"></script><script>
+document.body.innerHTML=`<div style="left:0;top:0">${nen('do')}</div>
+<div class="t" style="top:235px;font-size:350px;line-height:1;color:${VANG};-webkit-text-stroke:30px #6d0c1a;paint-order:stroke fill">LÌ XÌ</div>
+<div class="t" style="top:600px;font-size:150px;line-height:1.08;color:#fff7e6;-webkit-text-stroke:24px #6d0c1a;paint-order:stroke fill">TIẾNG ANH<br>LÀ GÌ?</div>
+${[-1,0,1].map(i=>`<div style="left:350px;top:${i?985:950}px;transform:translateX(${i*150}px) rotate(${i*24}deg)">${to(380,['#4b8fd6','#3aa56b','#e0903a'][i+1])}</div>`).join('')}
+<div id="b" style="left:290px;top:1080px">${bao(500,{mat:1})}</div>
+<div class="k" style="left:30px;top:1160px;rotate:-6deg">TIỀN<br><span style="color:${DO}">= ?</span></div><div class="k" style="right:30px;top:1310px;rotate:6deg">BAO<br><span style="color:${DO}">= ?</span></div><img id="l" src="../../logo.png">`;mo(document.getElementById('b'),1);
+</script></body></html>

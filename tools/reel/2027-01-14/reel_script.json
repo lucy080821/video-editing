@@ -1,0 +1,122 @@
+{
+ "id": "2027-01-14",
+ "date": "2027-01-14",
+ "keyword": "tính từ đuôi ing và ed",
+ "slug": "tinh-tu-duoi-ing-va-ed-boring-hay-bored-short",
+ "title": "Tính từ đuôi ing và ed: I'm boring hay I'm bored?",
+ "topic": "-ed tả cảm xúc mình đang có, -ing tả thứ hoặc người gây ra cảm xúc; mẹo \"người dùng ed, vật dùng ing\" chưa đúng.",
+ "covered": "mẹo \"người ed, vật ing\" chưa đúng; I'm boring = tôi nhạt nhẽo; I'm bored = tôi thấy chán; The show is boring; She's so interesting (người vẫn dùng -ing); câu đố I'm tired / I'm tiring; luyện nói The noise is annoying, so I'm annoyed; câu đố cuối The film was frightening. I was really ___ (frightened / frightening)",
+ "sources": [
+  "British Council LearnEnglish “Adjectives ending in -ed and -ing”: \"Adjectives that end in -ed generally describe emotions – they tell us how people feel\"; \"Adjectives that end in -ing generally describe the thing that causes the emotion\"; ví dụ \"She's so interesting\", \"That noise is really annoying!\", \"It's really frightening\" https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/adjectives-ending-ed-ing (đã mở)",
+  "Longman Dictionary “boring”: \"not interesting in any way\"; ví dụ tả người \"He's so boring - all he ever talks about is football.\" https://www.ldoceonline.com/dictionary/boring (đã mở)"
+ ],
+ "visual": {
+  "kit": "mặt nạ cảm xúc rạp xiếc: lều sọc, đèn bóng, quả bóng bay",
+  "hook": "bóc mẹo sai: tấm bảng \"NGƯỜI = ED, VẬT = ING\" treo trong lều xiếc bị đóng dấu CHƯA ĐÚNG"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Tính từ đuôi ing và ed: người thì dùng ed, vật thì dùng ing? Mẹo này chưa đúng đâu nha! Chẳng lẽ không có ai thú vị sao?",
+   "kw": "TÍNH TỪ ĐUÔI ING VÀ ED",
+   "rule": "người = -ed · vật = -ing",
+   "rule_at": "người thì dùng ed",
+   "stamp": "CHƯA ĐÚNG",
+   "stamp_at": "chưa đúng",
+   "big_at": "Chẳng lẽ"
+  },
+  {
+   "t": "story",
+   "vo": "Đi xem xiếc, Tý than với cô Mai: I'm boring. Cô Mai bật cười, vì câu đó nghĩa là: em là người nhạt nhẽo!",
+   "q": "I'm boring.",
+   "q_at": "I'm boring",
+   "laugh_at": "bật cười",
+   "mean": "Em là người nhạt nhẽo!",
+   "wrong_at": "em là người nhạt nhẽo",
+   "src": "Longman Dictionary “boring”"
+  },
+  {
+   "t": "edcard",
+   "vo": "Đang thấy chán thì nói: I'm bored. Đuôi ed thường tả cảm xúc mình đang có.",
+   "ex": "I'm bored.",
+   "vi": "Tôi thấy chán.",
+   "right_at": "I'm bored",
+   "rule": "-ed = cảm thấy",
+   "text_at": "Đuôi ed",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "ingcard",
+   "vo": "Đuôi ing thường tả thứ gây ra cảm xúc đó. The show is boring: buổi diễn gây chán, nên khán giả mới bored.",
+   "rule": "-ing = gây ra",
+   "text_at": "Đuôi ing",
+   "ex": "The show is boring.",
+   "ex_at": "The show",
+   "vi": "Buổi diễn gây chán.",
+   "crowd": "bored",
+   "crowd_at": "khán giả",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "person",
+   "vo": "Vậy người có dùng ing được không? Được chứ! She's so interesting: cô ấy thú vị ghê. Vì chính cô ấy gây ra cảm xúc.",
+   "q_at": "người có dùng ing",
+   "good_at": "Được chứ",
+   "ex": "She's so interesting.",
+   "ex_at": "She's so",
+   "vi": "Cô ấy thú vị ghê.",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Đố nhanh nè! Bạn tập tung bóng suốt ba tiếng, mệt rũ. I'm tiring, hay I'm tired?",
+   "ball_at": "tung bóng",
+   "a": "I'm tiring.",
+   "a_at": "I'm tiring",
+   "b": "I'm tired.",
+   "b_at": "I'm tired"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "I'm tired mới đúng! Mệt là cảm giác của bạn. Còn I'm tiring là bạn làm người khác mệt đó!",
+   "ans": "I'm tired.",
+   "right_at": "I'm tired",
+   "why_at": "Mệt là cảm giác",
+   "bad": "I'm tiring = tôi làm người khác mệt",
+   "wrong_at": "Còn I'm tiring"
+  },
+  {
+   "t": "practice",
+   "vo": "Đủ cả hai đuôi, đọc theo mình nha: The noise is annoying, so I'm annoyed.",
+   "sent": "The noise is annoying, so I'm annoyed.",
+   "vi": "Tiếng ồn gây bực, nên tôi thấy bực.",
+   "sent_at": "The noise",
+   "hl_at": "so I'm annoyed"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: The film was frightening. I was really chỗ trống. Điền frightened hay frightening? Bình luận đáp án nha!",
+   "sent": "The film was frightening. I was really ____.",
+   "vi": "Phim đáng sợ. Tôi thấy rất ____.",
+   "q_at": "The film",
+   "opts": [
+    "frightened",
+    "frightening"
+   ],
+   "opts_at": "Điền frightened",
+   "cmt_at": "Bình luận",
+   "answer": "frightened"
+  },
+  {
+   "t": "cta",
+   "vo": "Gửi cho đứa bạn hay than I'm boring nha! Học Tiếng Anh Không Khó, Chỉ Cần Ed Là Cảm Thấy, Ing Là Gây Ra!",
+   "send_at": "Gửi cho",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Ed Là Cảm Thấy, Ing Là Gây Ra!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 86.662 lượt xem"
+}

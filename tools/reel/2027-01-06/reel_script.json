@@ -1,0 +1,134 @@
+{
+ "id": "2027-01-06",
+ "keyword": "what do you do là gì",
+ "slug": "what-do-you-do-la-gi-short",
+ "title": "What do you do là gì? Đừng nhầm với What are you doing #shorts",
+ "topic": "What do you do hỏi nghề nghiệp, What are you doing hỏi đang làm gì, và cách đáp cho đúng",
+ "covered": "What do you do? = bạn làm nghề gì, câu đầy đủ What do you do for a living?; do đầu là trợ động từ, do sau nghĩa là làm; What are you doing? = bạn đang làm gì ngay lúc này, đáp I'm cooking; đáp nghề I'm a nurse (nhớ có a); chưa đi làm I'm a student; hỏi lại And you, what do you do?; câu luyện I'm a student. What do you do?; câu đố What does your sister do? (She's cooking hay She's a doctor)",
+ "sources": [
+  "Wiktionary “what do you do”: hỏi nghề nghiệp hiện tại; đồng nghĩa \"what do you do for a living\", \"what's your job\". https://en.wiktionary.org/wiki/what_do_you_do (đã mở)",
+  "British Council LearnEnglish “Talking about your job”: \"And you – what do you do?\", đáp \"I'm the head of design.\", \"I'm a content producer.\" https://learnenglish.britishcouncil.org/free-resources/speaking/a2/talking-about-your-job (đã mở)",
+  "British Council LearnEnglish “Articles: a, an, the”: \"When we say what people's jobs are, we usually use a/an.\" https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/articles-a-an-the (đã mở)",
+  "British Council LearnEnglish “Present continuous”: diễn tả \"activities at the moment of speaking\". https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/present-continuous (đã mở)",
+  "British Council LearnEnglish “Present simple”: dùng do/does để đặt câu hỏi; ví dụ \"What does Angela do?\" https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/present-simple (đã mở)"
+ ],
+ "visual": {
+  "kit": "sân khấu rối: màn nhung đỏ, hai con rối dây",
+  "hook": "kể chuyện lạc đề: màn mở, rối khách hỏi, rối Hùng cầm ly cà phê đáp trật, dây rối giật"
+ },
+ "music_prompt": "Whimsical puppet theatre background music, accordion, pizzicato bass, clarinet, comic timing, 104 BPM, no vocals, quiet background",
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "What do you do? Ông khách hỏi. Hùng nâng ly, đáp ngay: I'm drinking coffee! Ông khách ngẩn người. Lạc đề mất rồi!",
+   "kw": "WHAT DO YOU DO LÀ GÌ?",
+   "ask": "What do you do?",
+   "ask_at": "What do you do",
+   "say": "I'm drinking coffee!",
+   "say_at": "I'm drinking",
+   "stamp": "LẠC ĐỀ!",
+   "stamp_at": "Lạc đề"
+  },
+  {
+   "t": "meaning",
+   "vo": "Vậy What do you do là gì? Là bạn làm nghề gì. Câu đầy đủ: What do you do for a living?",
+   "text": "What do you do? = Bạn làm nghề gì?",
+   "text_at": "bạn làm nghề gì",
+   "full": "What do you do for a living?",
+   "big_at": "for a living",
+   "src": "Wiktionary “what do you do”"
+  },
+  {
+   "t": "strings",
+   "vo": "Sao có tận hai chữ do? Chữ đầu chỉ giúp đặt câu hỏi, chữ sau mới nghĩa là làm.",
+   "sent": "What do you do?",
+   "do1": "do: giúp đặt câu hỏi",
+   "hl_at": "Chữ đầu",
+   "do2": "do: làm",
+   "do2_at": "chữ sau"
+  },
+  {
+   "t": "contrast",
+   "vo": "Còn câu Hùng tưởng là câu này: What are you doing? Bạn đang làm gì, ngay lúc này.",
+   "q": "What are you doing?",
+   "text_at": "What are you doing",
+   "vi": "Bạn đang làm gì?",
+   "vi_at": "Bạn đang làm gì",
+   "now": "NGAY LÚC NÀY",
+   "big_at": "ngay lúc này",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "midquiz",
+   "vo": "Thử nhé: mẹ gọi điện hỏi What are you doing? Bạn đáp I'm a nurse, hay I'm cooking?",
+   "ask": "What are you doing?",
+   "ask_at": "What are you doing",
+   "opts": [
+    "I'm a nurse.",
+    "I'm cooking."
+   ],
+   "a_at": "I'm a nurse",
+   "b_at": "I'm cooking",
+   "answer": "I'm cooking."
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "I'm cooking, con đang nấu ăn! Mẹ hỏi việc đang làm, mẹ thừa biết nghề của bạn rồi.",
+   "good": "I'm cooking.",
+   "vi": "Con đang nấu ăn.",
+   "good_at": "I'm cooking",
+   "joke_at": "mẹ thừa biết"
+  },
+  {
+   "t": "answer",
+   "vo": "Còn được hỏi nghề thì đáp: I'm a nurse. Nhớ có chữ a, đừng nói I'm nurse. Chưa đi làm thì nói: I'm a student.",
+   "good": "I'm a nurse.",
+   "right_at": "I'm a nurse",
+   "bad": "I'm nurse.",
+   "bad_at": "I'm nurse",
+   "st": "I'm a student.",
+   "text_at": "I'm a student",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "back",
+   "vo": "Đáp xong, nhớ hỏi lại cho lịch sự: And you, what do you do? Còn bạn, bạn làm nghề gì? Thế là câu chuyện chạy tiếp!",
+   "ask": "And you, what do you do?",
+   "vi": "Còn bạn, bạn làm nghề gì?",
+   "text_at": "And you",
+   "src": "British Council “Talking about your job”"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình: I'm a student. What do you do?",
+   "sent": "I'm a student. What do you do?",
+   "vi": "Mình là sinh viên. Bạn làm nghề gì?",
+   "sent_at": "I'm a student"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Đố bạn: What does your sister do? Đáp là She's cooking, hay She's a doctor? Bình luận nha!",
+   "q": "What does your sister do?",
+   "q_at": "What does",
+   "opts": [
+    "She's cooking.",
+    "She's a doctor."
+   ],
+   "a_at": "She's cooking",
+   "b_at": "She's a doctor",
+   "cmt_at": "Bình luận",
+   "answer": "She's a doctor."
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Nghe Do You Do Thì Đáp Nghề!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nghe Do You Do Thì Đáp Nghề!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "date": "2027-01-06",
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 269.120 lượt xem"
+}

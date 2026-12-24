@@ -1,0 +1,141 @@
+{
+ "id": "2027-01-27",
+ "date": "2027-01-27",
+ "keyword": "tiếng anh giao tiếp ở sân bay khi nhập cảnh",
+ "slug": "tieng-anh-giao-tiep-o-san-bay-khi-nhap-canh-short",
+ "title": "Tiếng Anh giao tiếp ở sân bay khi nhập cảnh: Business or pleasure?",
+ "topic": "Bốn câu nhân viên nhập cảnh hay hỏi và cách đáp ngắn gọn: mục đích, ở bao lâu, ở đâu, vé về.",
+ "covered": "Business or pleasure? = đi công tác hay đi chơi (không phải hỏi có vui không); What is the purpose of your trip? đáp I'm here on vacation / I'm here on business; How long do you intend to stay? (intend to = định, trang trọng) đáp Five days; câu đố giữa bài Where will you be staying? đáp At the Sunrise Hotel (không phải From Vietnam), chuẩn bị sẵn tên và địa chỉ; bẫy Can I see your return ticket? = xem vé chiều về, không phải trả lại vé; luyện nói I'm here on vacation. I'm staying for five days.; câu đố cuối How long do you intend to stay? (Two weeks / In June).",
+ "sources": [
+  "VOA Learning English “Words to Travel With, Part 2: Airports”: các câu What is the purpose of your trip? How long do you intend to stay? Can I see your return ticket? Where will you be staying? What is your occupation?; khuyên chuẩn bị sẵn tên và địa chỉ chỗ ở https://learningenglish.voanews.com/a/words-to-travel-with-part-2-airports/4697903.html (đã mở)",
+  "British Council LearnEnglish Podcasts, series 1 episode 1: nhân viên hỏi How long do you intend to stay in the country?, khách đáp Three years; intend là cách nói trang trọng, hay gặp ở quầy nhập cảnh https://learnenglish.britishcouncil.org/learnenglish-podcasts/series-01-episode-01 (đã mở)",
+  "Merriam-Webster “pleasure”: “Is this trip for business or pleasure?” https://www.merriam-webster.com/dictionary/Pleasure (đọc qua kết quả tìm kiếm)",
+  "Merriam-Webster “return ticket”: vé cho phép đi tới một nơi rồi quay về https://www.merriam-webster.com/dictionary/return%20ticket (đã mở)",
+  "Learn English Feel Good, mẫu trả lời “I'm here on vacation.” “I'm here on business.” https://www.learnenglishfeelgood.com/travelenglish/customs-questions-answers1.html (đọc qua kết quả tìm kiếm)"
+ ],
+ "visual": {
+  "kit": "nhìn từ cửa sổ máy bay + vali dán sticker + hộ chiếu (không dùng bảng split-flap)",
+  "hook": "tình huống hồi hộp: cửa sổ máy bay hạ cánh, hộ chiếu trượt lên quầy, nhịp tim nhảy, câu đáp Yes! bị gạch"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Tiếng Anh giao tiếp ở sân bay khi nhập cảnh: đến lượt bạn, tim đập thình thịch. Business or pleasure? Bạn run quá, đáp luôn: Yes!",
+   "kw": "TIẾNG ANH KHI NHẬP CẢNH",
+   "kw_at": "Tiếng Anh giao tiếp",
+   "heart_at": "tim đập",
+   "q": "Business or pleasure?",
+   "text_at": "Business or pleasure",
+   "a": "Yes!",
+   "wrong_at": "Yes!"
+  },
+  {
+   "t": "meaning",
+   "vo": "Pleasure ở đây không phải hỏi bạn có vui không. Họ hỏi: đi công tác hay đi chơi?",
+   "pair": [
+    [
+     "business",
+     "đi công tác"
+    ],
+    [
+     "pleasure",
+     "đi chơi, du lịch"
+    ]
+   ],
+   "bad": "có vui không?",
+   "bad_at": "có vui không",
+   "a_at": "đi công tác",
+   "b_at": "đi chơi",
+   "src": "Merriam-Webster “pleasure”"
+  },
+  {
+   "t": "purpose",
+   "vo": "Câu đầy đủ: What is the purpose of your trip? Purpose là mục đích. Đi chơi thì đáp: I'm here on vacation. Đi công tác: I'm here on business.",
+   "q": "What is the purpose of your trip?",
+   "vi": "Mục đích chuyến đi của bạn là gì?",
+   "a1": "I'm here on vacation.",
+   "a2": "I'm here on business.",
+   "text_at": "What is the purpose",
+   "a1_at": "I'm here on vacation",
+   "a2_at": "I'm here on business",
+   "src": "Câu hỏi: VOA Learning English"
+  },
+  {
+   "t": "howlong",
+   "vo": "Kế tiếp: How long do you intend to stay? Intend to là định, nghe trang trọng thôi. Đáp gọn: Five days.",
+   "q": "How long do you intend to stay?",
+   "vi": "Bạn định ở lại bao lâu?",
+   "a": "Five days.",
+   "text_at": "How long",
+   "hl_at": "Intend to là",
+   "right_at": "Five days",
+   "src": "VOA · British Council LearnEnglish"
+  },
+  {
+   "t": "mini_quiz",
+   "vo": "Đố bạn: Where will you be staying? Đáp At the Sunrise Hotel, hay From Vietnam?",
+   "q": "Where will you be staying?",
+   "opts": [
+    "At the Sunrise Hotel.",
+    "From Vietnam."
+   ],
+   "q_at": "Where will",
+   "a_at": "At the Sunrise",
+   "b_at": "From Vietnam",
+   "answer": "At the Sunrise Hotel."
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "At the Sunrise Hotel! Họ hỏi chỗ bạn sẽ ở, nên ghi sẵn tên và địa chỉ khách sạn.",
+   "a": "At the Sunrise Hotel.",
+   "vi": "Bạn sẽ ở đâu? → Ở khách sạn Sunrise.",
+   "right_at": "At the Sunrise Hotel",
+   "tip": "Ghi sẵn: tên + địa chỉ",
+   "tip_at": "ghi sẵn tên",
+   "src": "VOA Learning English"
+  },
+  {
+   "t": "trap",
+   "vo": "Bất ngờ nè: Can I see your return ticket? Đừng tưởng phải trả lại vé! Họ muốn xem vé chiều về của bạn.",
+   "q": "Can I see your return ticket?",
+   "vi": "Cho tôi xem vé chiều về của bạn?",
+   "text_at": "Can I see",
+   "bad": "trả lại vé",
+   "bad_at": "trả lại vé",
+   "right_at": "vé chiều về",
+   "src": "VOA · Merriam-Webster “return ticket”"
+  },
+  {
+   "t": "practice",
+   "vo": "Luyện trước khi bay nào: I'm here on vacation. I'm staying for five days.",
+   "sent": "I'm here on vacation. I'm staying for five days.",
+   "vi": "Tôi đến du lịch. Tôi ở lại năm ngày.",
+   "sent_at": "I'm here on vacation",
+   "sent2_at": "I'm staying for"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Tới lượt bạn: How long do you intend to stay? Đáp Two weeks, hay In June? Bình luận đáp án nha!",
+   "q": "How long do you intend to stay?",
+   "opts": [
+    "Two weeks.",
+    "In June."
+   ],
+   "answer": "Two weeks.",
+   "q_at": "How long",
+   "opts_at": "Đáp Two weeks",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Nghe Từ Khóa Và Đáp Thật Gọn!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nghe Từ Khóa Và Đáp Thật Gọn!",
+   "end_at": "Học Tiếng Anh Không Khó",
+   "big_at": "Nghe Từ Khóa"
+  }
+ ],
+ "demand": "Có trong gợi ý YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 1.431.746 lượt xem"
+}

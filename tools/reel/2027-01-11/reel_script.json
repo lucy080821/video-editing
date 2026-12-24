@@ -1,0 +1,164 @@
+{
+ "id": "2027-01-11",
+ "date": "2027-01-11",
+ "keyword": "are you hay do you",
+ "slug": "are-you-hay-do-you-cach-dat-cau-hoi-short",
+ "title": "Are you hay do you? Đừng hỏi người ta \"giống cà phê\" #shorts",
+ "topic": "Nhìn chữ sau you: động từ thường nguyên mẫu thì Do you, còn tính từ, danh từ, nơi chốn, V-ing thì Are you",
+ "covered": "Are you hay do you: Are you like coffee? = bạn có giống cà phê không (like giới từ = giống) vs Do you like coffee?; Do you + động từ nguyên mẫu (Do you understand?, Do you work at home?); Are you + tính từ/danh từ/nơi chốn (Are you hungry?, Are you a student?, Are you at home?); lỗi Are you understand, Do you hungry; bẫy work vs working (Do you work? / Are you working?); đố giữa bài ___ you tired (Are); luyện Are you hungry? Do you want some noodles?; đố ___ you remember me (Do)",
+ "sources": [
+  "British Council LearnEnglish \"Question forms\": câu hỏi với be đảo be lên trước chủ ngữ; động từ khác thêm do/does, ví dụ \"Do you work at home?\" https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/question-forms (đã mở)",
+  "British Council LearnEnglish \"Questions and negatives\": do/does cho động từ khác be, thì tiếp diễn đảo trợ động từ be, ví dụ \"Are they working hard?\" https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives (đã mở)",
+  "Merriam-Webster \"like\": động từ là thích, giới từ là giống như (\"his house is like a barn\") https://www.merriam-webster.com/dictionary/like (đã mở)"
+ ],
+ "visual": {
+  "kit": "ngã ba đường: biển chỉ dẫn giao thông, xe, đường nhựa, rẽ ARE / rẽ DO",
+  "hook": "nghịch lý hài: xe chở câu Are you like coffee? rẽ nhầm đường, gặp ly cà phê soi gương với người lái"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Are you hay do you? Hỏi Are you like coffee là bạn vừa hỏi người ta: bạn có giống cà phê không?",
+   "kw": "ARE YOU hay DO YOU?",
+   "bad": "Are you like coffee?",
+   "bad_at": "Are you like",
+   "joke": "Bạn có giống cà phê không? ☕",
+   "big_at": "giống cà phê",
+   "src": "Merriam-Webster “like”"
+  },
+  {
+   "t": "why",
+   "vo": "Vì like đi sau are thì hiểu là giống như. Muốn hỏi có thích không, like phải là động từ: Do you like coffee?",
+   "left": "be + like = giống như",
+   "left_at": "giống như",
+   "good": "Do you like coffee?",
+   "vi": "Bạn có thích cà phê không?",
+   "good_at": "Do you like",
+   "src": "Merriam-Webster “like”"
+  },
+  {
+   "t": "fork",
+   "vo": "Mẹo đây. Tới ngã ba này, đừng dịch từng chữ, hãy nhìn chữ đứng ngay sau you.",
+   "sign": "you + ?",
+   "sign_at": "ngã ba",
+   "hl_at": "ngay sau you"
+  },
+  {
+   "t": "road_do",
+   "vo": "Là động từ thường, để nguyên mẫu, thì rẽ Do. Do you understand? Do you work at home?",
+   "road": "DO you + động từ nguyên mẫu",
+   "road_at": "rẽ Do",
+   "ex": [
+    {
+     "en": "Do you understand?",
+     "vi": "Bạn hiểu không?",
+     "at": "Do you understand"
+    },
+    {
+     "en": "Do you work at home?",
+     "vi": "Bạn làm việc ở nhà à?",
+     "at": "Do you work"
+    }
+   ],
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "road_are",
+   "vo": "Là tính từ, danh từ hay nơi chốn thì rẽ Are. Are you hungry? Are you a student? Are you at home?",
+   "road": "ARE you + tính từ / danh từ / nơi chốn",
+   "road_at": "rẽ Are",
+   "ex": [
+    {
+     "en": "Are you hungry?",
+     "vi": "Bạn đói không?",
+     "at": "Are you hungry"
+    },
+    {
+     "en": "Are you a student?",
+     "vi": "Bạn là học sinh à?",
+     "at": "Are you a student"
+    },
+    {
+     "en": "Are you at home?",
+     "vi": "Bạn có ở nhà không?",
+     "at": "Are you at home"
+    }
+   ]
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Đố nhanh: chỗ trống you tired? Rẽ Are hay rẽ Do?",
+   "sent": "____ you tired?",
+   "vi": "Bạn mệt không?",
+   "q_at": "chỗ trống",
+   "opts": [
+    "Are",
+    "Do"
+   ],
+   "opts_at": "Rẽ Are"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "Rẽ Are! Tired nghĩa là mệt, là tính từ. Cho nên Do you hungry cũng sai, còn Are you understand thì đi ngược chiều luôn!",
+   "good": "Are you tired?",
+   "right_at": "Rẽ Are",
+   "tag": "tired = tính từ",
+   "text_at": "là tính từ",
+   "bads": [
+    "Do you hungry?",
+    "Are you understand?"
+   ],
+   "wrong_at": "Do you hungry",
+   "stamp": "NGƯỢC CHIỀU",
+   "stamp_at": "ngược chiều"
+  },
+  {
+   "t": "trap",
+   "vo": "Khúc cua gắt nè: Do you work, nhưng Are you working? Động từ thêm ing để hỏi đang làm thì quay về Are.",
+   "pair": [
+    {
+     "en": "Do you work?",
+     "at": "Do you work"
+    },
+    {
+     "en": "Are you working?",
+     "at": "Are you working"
+    }
+   ],
+   "rule": "V-ing → ARE",
+   "big_at": "thêm ing",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình nha, mời bạn đi ăn mì luôn: Are you hungry? Do you want some noodles?",
+   "sent": "Are you hungry? Do you want some noodles?",
+   "vi": "Bạn đói không? Ăn mì không?",
+   "sent_at": "Are you hungry",
+   "text_at": "Do you want"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Ngã ba cuối cùng rồi: chỗ trống you remember me? Are hay Do? Bình luận đáp án nhé!",
+   "sent": "____ you remember me?",
+   "q_at": "chỗ trống",
+   "opts": [
+    "Are",
+    "Do"
+   ],
+   "opts_at": "Are hay Do",
+   "cmt_at": "Bình luận",
+   "answer": "Do"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Nhìn Chữ Sau You!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Nhìn Chữ Sau You!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 976.591 lượt xem"
+}

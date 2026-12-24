@@ -1,0 +1,169 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../shared/base.css"><link rel="stylesheet" href="base23.css"><style>
+:root{--subbg:#33211d;--subfg:#fff6e0;--subon:#ffd05e;--srcbg:#33211d;--srcfg:#fff6e0}
+#stage{font-family:'Be Vietnam Pro';font-weight:800;color:var(--k)}
+#sub span.box{border:5px solid #c98f3d;border-radius:14px}
+</style></head>
+<body><div id="stage"><div id="layers"></div><img id="logo" src="../../logo.png"><div id="src" style="display:none"></div><div id="sub"></div></div>
+<script src="../../shared/engine.js"></script><script src="art.js"></script><script>
+window.TR=['none','doors','lift','keyh','lift','curtain','doors','lift','page','keyh','lift'];
+window.TRX={none:()=>{},lift:(s,e)=>{s.transform=`translateY(${(e-1)*1920}px)`},
+ doors:(s,e)=>{s.clipPath=e>=1?'':`inset(0 ${(1-e)*50}%)`},
+ curtain:(s,e)=>{if(e<1){let d='';for(let i=0;i<6;i++){const h=1920*clamp(e*1.8-i*.14);d+=`M${i*180} 0H${i*180+181}V${h}Q${i*180+90} ${h+70} ${i*180} ${h}Z`}s.clipPath=`path("${d}")`}},
+ keyh:(s,e)=>{if(e<1){const k=.05+e*e*9,x=540,y=800,r=150*k;s.clipPath=`path("M${x-r} ${y}A${r} ${r} 0 1 1 ${x+r} ${y}Q${x+r} ${y+r*.6} ${x+r*.55} ${y+r*.8}L${x+r*1.1} ${y+r*2.6}H${x-r*1.1}L${x-r*.55} ${y+r*.8}Q${x-r} ${y+r*.6} ${x-r} ${y}Z")`}}};
+const T=(o,f)=>o.ticks.push(f),show=(o,e,a,z=1e9)=>{T(o,lt=>{e.style.display=lt>=a&&lt<z?'':'none'});return e};
+const bob=(o,e,a=6,f=3,r=0,h=0)=>{T(o,lt=>{e.style.translate=`0 ${Math.sin(lt*f+h)*a}px`;if(r)e.style.rotate=`${Math.sin(lt*f*.8+h)*r}deg`});return e};
+const br=(o,e,h=0)=>{e.style.transformOrigin='50% 100%';T(o,lt=>{e.style.scale=`1 ${1+Math.sin(lt*3+h)*.012}`});return e};
+const hop=(o,e,t,h=50,d=.45)=>T(o,lt=>{const q=(lt-t)/d;e.style.marginTop=q>0&&q<1?`${-Math.sin(q*Math.PI)*h}px`:'0px'});
+const box=(x,y,w,h)=>`left:${x}px;top:${y}px;width:${w}px;height:${h}px;`;
+const put=(o,x,y,w,h,html,cls)=>add(o,html,box(x,y,w,h),cls);
+const mid=(o,y,html,z='')=>add(o,html,`left:0;right:0;top:${y}px;text-align:center;${z}`);
+const SLAB=`background:linear-gradient(180deg,#fff6e6 0 34%,#e8d2ae 34% 78%,#a97f4d 78%);border-top:6px solid ${K};border-bottom:6px solid ${K};`;
+// mặt cắt nhà búp bê: tầng trên, phòng chính, tầng dưới
+const FL=['rose','sage','sky','butter','plum','peach','mint'];
+function house(o,wall,fl='#b9794a'){const i=o.sc.i;o.cam.style.background='#e9d5b5';
+ put(o,34,0,1012,196,'').style.background=paper(FL[(i+2)%7],i+1);
+ const up=add(o,SV(1080,196,'0 0 1080 196',`<g>${[150,620].map((x,k)=>`<rect x="${x}" y="-40" width="200" height="160" rx="10" fill="#27365f" stroke="#fff6e6" stroke-width="14"/><circle cx="${x+60+k*70}" cy="50" r="24" fill="#ffe08a"/><path d="M${x+100} -40V120" stroke="#fff6e6" stroke-width="9"/>`).join('')}<rect x="400" y="120" width="170" height="76" rx="10" fill="#8a4f2a" stroke="${K}" stroke-width="6"/><circle cx="485" cy="158" r="8" fill="#e9b44c"/></g>`),'left:0;top:0');
+ const lw=[...Array(1)].map(()=>add(o,lamp(110),'left:445px;top:-40px;transform-origin:50% 0'))[0];T(o,lt=>{lw.style.rotate=`${Math.sin(lt*1.8)*7}deg`});
+ put(o,34,232,1012,1110,'').style.background=paper(wall,i);
+ put(o,34,1180,1012,130,'').style.background=`repeating-linear-gradient(90deg,${fl} 0 170px,#00000033 170px 175px),${fl}`;
+ put(o,34,1160,1012,22,'').style.cssText+=`background:#fff6e6;border-top:4px solid ${K};border-bottom:4px solid ${K}`;
+ put(o,34,1370,1012,550,'').style.background=paper(FL[(i+4)%7],i+2);
+ // tầng dưới: ghế, đèn cây, mèo ngủ
+ const lo=add(o,SV(1080,400,'0 0 1080 400',`<rect x="34" y="330" width="1012" height="70" fill="#8a5a38"/><g stroke="${K}" stroke-width="7"><path d="M120 330 V180 Q120 140 170 140 H400 Q450 140 450 180 V330Z" fill="#a3283a"/><path d="M90 330 V220 Q90 200 120 200 T150 220 V270 H420 V220 Q420 200 450 200 T480 220 V330Z" fill="#c2404f"/><path d="M640 326 V90" /><path d="M590 90 H690 L716 160 H564Z" fill="#ffd98a"/><rect x="800" y="60" width="190" height="150" fill="#27365f" stroke="#fff6e6" stroke-width="14"/></g><circle cx="${850+i*8}" cy="115" r="24" fill="#ffe08a"/><g class="ct"><ellipse cx="285" cy="246" rx="74" ry="32" fill="#f3a24b" stroke="${K}" stroke-width="6"/><circle cx="222" cy="232" r="27" fill="#f3a24b" stroke="${K}" stroke-width="6"/><path d="M202 214 l2 -22 l16 14z M226 206 l16 -12 l2 22z" fill="#f3a24b" stroke="${K}" stroke-width="5"/><path d="M210 234 q5 5 10 0 M224 234 q5 5 10 0" stroke="${K}" stroke-width="4" fill="none"/></g>`),'left:0;top:1530px');
+ const ct=lo.querySelector('.ct');T(o,lt=>{ct.setAttribute('transform',`translate(0 ${262*(1-1-.03*Math.sin(lt*2.5))}) scale(1 ${1+.03*Math.sin(lt*2.5)})`)});
+ [[196,40],[1310,60]].forEach(s=>{put(o,0,s[0],1080,s[1],'').style.cssText+=SLAB});
+ [0,1046].forEach(x=>{put(o,x,0,34,1920,'').style.cssText+=`background:#fff6e6;border-${x?'left':'right'}:6px solid ${K}`})}
+const sign=(o,x,y,w,h,html,c='')=>add(o,`<div class="sg ${c}">${html}</div>`,box(x,y,w,h));
+const hang=(o,e,x1,x2,y)=>{[x1,x2].forEach(x=>{const c=el('div','abs','',`left:${x}px;top:${y}px;width:8px;height:${-y}px;background:${K}`);e.append(c)})};
+function doors(o,x,y,w,h,t,inside,lab=''){ // hai cánh mở
+ const f=put(o,x-22,y-22,w+44,h+22,'');f.style.cssText+=`background:${K};border-radius:26px 26px 0 0`;
+ const b=put(o,x,y,w,h,`<div class="abs" style="inset:0;background:${paper('butter',0)}"></div><div class="abs" style="left:0;right:0;bottom:0;height:80px;background:#a9683b"></div>${inside}`);b.style.overflow='hidden';
+ [0,1].forEach(k=>{const d=put(o,x+k*w/2,y,w/2,h,`<div style="width:100%;height:100%;background:#7a3c26;border:7px solid ${K};position:relative">${[0,1].map(j=>`<div class="abs" style="left:14%;right:14%;top:${8+j*46}%;height:38%;border:7px solid #5a2918;background:#8d4a30"></div>`).join('')}<div class="abs" style="${k?'left':'right'}:12px;top:48%;width:34px;height:34px;border-radius:50%;background:#e9b44c;border:6px solid ${K}"></div></div>`);d.style.transformOrigin=k?'100% 50%':'0 50%';d.style.zIndex=2;T(o,lt=>{const e=eo(clamp((lt-t)/.6));d.style.transform=`perspective(1500px) rotateY(${(k?1:-1)*e*-102}deg)`;d.style.opacity=e>.97?0:1})});
+ if(lab){const l=mid(o,y+h*.17,lab,'z-index:3');l.style.left=x+'px';l.style.width=w+'px';l.style.right='auto';show(o,l,0,t+.05);return l}}
+function bub(o,x,y,w,h,html,tx,c='cd'){return add(o,`${SV(90,80,'0 0 90 80',`<path d="M8 0 L82 0 L30 72Z" fill="${c=='cd'?'#fffaf0':c=='gn'?'#14603f':'#25325c'}" stroke="${K}" stroke-width="8"/>`,`position:absolute;left:${tx}px;top:${h-14}px`)}<div class="sg ${c}" style="border-color:${c=='cd'?'#fffaf0':'transparent'};border-width:4px;outline-width:8px;border-radius:44px;position:relative">${html}</div>`,box(x,y,w,h)+'z-index:4')}
+function zzz(o,x,y,t0=0){[0,1,2].forEach(k=>{const e=add(o,'Z',`left:${x}px;top:${y}px;font-size:${50+k*16}px;color:#25325c;-webkit-text-stroke:8px #fff;paint-order:stroke fill`,'F deco');T(o,lt=>{const q=((lt+k*.7)%2.1)/2.1;e.style.transform=`translate(${q*70}px,${-q*110}px)`;e.style.opacity=lt<t0?0:Math.sin(q*Math.PI)})})}
+const W=(s,c)=>s.split(' ').map(w=>`<i ${c?`data-c="${c}"`:''}>${w}</i>`).join(' ');
+function kar(o,root,off='#b9a893',on=K){const cs=TL.cues.flatMap(c=>c.w).filter(w=>w[1]>=o.sc.start&&w[1]<o.sc.end),n=s=>s.toLowerCase().replace(/[^a-zà-ỹ]/g,'');const sp=[...root.querySelectorAll('i')];let j=0;sp.forEach(e=>{e.style.fontStyle='normal';while(j<cs.length&&n(cs[j][0])!==n(e.textContent))j++;e._t=j<cs.length?cs[j++][1]-o.sc.start:0});T(o,lt=>sp.forEach(e=>{e.style.color=lt>=e._t?(e.dataset.c||on):off}))}
+
+B.hook=o=>{const s=o.sc.scene;house(o,'rose');
+ const t=sign(o,50,285,980,345,'<div class="F" style="font-size:112px;line-height:1.06;color:#ffd566">ĐẶT PHÒNG<br>KHÁCH SẠN</div><div style="font:800 68px/1.2 Be Vietnam Pro;margin-top:4px">BẰNG TIẾNG ANH</div>');hang(o,t,120,850,-50);t.style.transformOrigin='50% -50px';T(o,lt=>{t.style.rotate=`${Math.sin(lt*1.6)*.8}deg`});
+ doors(o,250,790,580,500,s.door_at,`<div class="abs" id="hb" style="left:35px;top:140px">${bed(510,'#e2574c',1)}</div>`,`<span class="chip ye F" style="font-size:64px;font-family:Playfair Display;font-weight:900">DOUBLE</span>`);
+ const mk=(a,x)=>{const n=put(o,x,860,215,430,man(215,a)),b=put(o,x,860,215,430,man(215,{...a,eyes:'big',mouth:'o'}));show(o,n,0,s.door_at+.5);show(o,b,s.door_at+.5);[n,b].forEach(e=>{e.style.zIndex=5;br(o,e,x)});hop(o,n,.9+x/600,40);hop(o,b,s.bad_at,46);return n};
+ mk(A1,60);mk({...A2},815);
+ const w0=mid(o,672,'<span class="chip" style="font-size:52px">2 anh bạn thân ✈️</span>','z-index:4');o.A(w0,'pop',2.08,.35);show(o,w0,2.05,s.text_at);
+ const b=bub(o,60,655,960,120,`<span class="F" style="font-size:74px">“${s.say}”</span>`,70);o.A(b,'pop',s.text_at,.35);show(o,b,s.text_at,s.bad_at);
+ const x=mid(o,650,`<span class="chip no" style="font-size:88px;border-width:9px">✗ ${s.bad}</span>`,'z-index:9');o.A(x,'slam',s.bad_at,.3);show(o,x,s.bad_at);shake(o,s.bad_at+.1)};
+
+B.double_floor=o=>{const s=o.sc.scene;house(o,'sage');
+ const t=sign(o,50,285,980,190,`<div class="F" style="font-size:106px;white-space:nowrap">DOUBLE ROOM</div>`);o.A(t,'down',s.big_at,.4);t.style.zIndex=2;
+ const a=mid(o,520,'<span class="chip nvv" style="font-size:62px">phòng cho 2 người</span>');o.A(a,'left',1.33,.35);
+ const b=mid(o,625,'<span class="chip ye" style="font-size:62px">thường 1 giường đôi</span>');o.A(b,'right',s.hl_at-.5,.35);
+ const bd=put(o,215,800,650,440,bed(650,'#d95f7c',1));o.A(bd,'up',.15,.5);hop(o,bd,s.hl_at,40);
+ [[{...A1,case:0},50,1.4],[WIFE,825,1.6]].forEach((m,k)=>{const e=put(o,m[1],860,205,410,man(205,m[0]));o.A(e,k?'right':'left',m[2],.4);br(o,e,k);hop(o,e,4,40)});
+ const h=mid(o,735,'<span style="font-size:130px">❤️</span>','z-index:4');o.A(h,'pop',3.9,.35);T(o,lt=>{h.style.scale=1+.08*Math.sin(lt*8)})};
+
+B.twin_floor=o=>{const s=o.sc.scene;house(o,'sky');
+ const q=sign(o,50,285,980,190,'<div style="font:800 82px/1.1 Be Vietnam Pro">2 giường riêng?</div>','cd');show(o,q,0,s.big_at);
+ const t=sign(o,50,285,980,190,`<div class="F" style="font-size:140px">TWIN ROOM</div>`,'gn');show(o,t,s.big_at);T(o,lt=>{const p=clamp((lt-s.big_at)/.4);t.style.scale=1+.35*(1-eo(p))});
+ const a=mid(o,520,`<span class="chip nvv" style="font-size:62px">${s.vi}</span>`);o.A(a,'left',s.big_at+.35,.35);
+ const b=mid(o,630,`<span class="chip ye" style="font-size:76px">${s.tip}</span>`);o.A(b,'pop',s.hl_at,.35);
+ const g=(k,e)=>T(o,lt=>{const p=eo(clamp((lt-.75)/.6));e.style.translate=`${(k?1:-1)*p*95}px 0`});
+ [0,1].forEach(k=>{const e=put(o,180+k*360,775,360,480,bed(360,'#3f8fb5',0)),f=put(o,180+k*360,775,360,480,bed(360,'#3f8fb5',0,[TWN[k]]));show(o,e,0,3.4);show(o,f,3.4);g(k,e);g(k,f);hop(o,f,s.hl_at+k*.12,46);hop(o,e,.7,24)});
+ zzz(o,330,870,3.6);zzz(o,900,870,3.6);
+ const sp=mid(o,860,'<span style="font-size:150px">↔️</span>','z-index:5');o.A(sp,'pop',.9,.3);show(o,sp,.85,3.4)};
+
+const optk=(o,s,y,h)=>s.opts.forEach((w,k)=>{const e=put(o,50+k*500,y,480,h,`<div class="tagk" style="width:100%;height:100%;background:${K};padding:9px"><div class="tagk" style="width:100%;height:100%;background:#ffd566;display:flex;align-items:center;justify-content:center;gap:24px"><b style="width:40px;height:40px;border-radius:50%;background:${K}"></b><span class="F" style="font-size:104px">${w}</span></div></div>`);o.A(e,k?'right':'left',s.opts_at+k*(o.sc.t=='quiz'?.8:1.05),.4);bob(o,e,4,3,1,k*2)});
+B.mini_quiz=o=>{const s=o.sc.scene;house(o,'plum');
+ const t=sign(o,50,285,980,170,'<div class="F" style="font-size:112px;color:#ffd566">ĐỐ NHANH!</div>');hang(o,t,120,850,-50);t.style.transformOrigin='50% -50px';T(o,lt=>{t.style.rotate=`${Math.sin(lt*2.4)*1.2}deg`});
+ const c=sign(o,50,500,980,190,'<div style="font:800 62px/1.25 Be Vietnam Pro">💼 Đi công tác,<br>ở chung phòng với <span style="color:#c2202f">sếp</span></div>','cd');o.A(c,'up',s.q_at-.6,.4);
+ const a=put(o,170,715,185,370,man(185,{...A2,mouth:'flat'})),b=put(o,715,700,195,390,man(195,BOSS));o.A(a,'left',.1,.4);o.A(b,'right',2.9,.4);br(o,a);br(o,b,2);hop(o,b,3.05,30);
+ const q=mid(o,800,'<span class="F" style="font-size:240px;color:#a3283a;-webkit-text-stroke:16px #fff;paint-order:stroke fill">?</span>');bob(o,q,10,4,6);
+ optk(o,s,1095,175)};
+B.mini_answer=o=>{const s=o.sc.scene,p=3.5;house(o,'plum');
+ const c=sign(o,50,285,980,225,'<div style="font:800 56px/1.2 Be Vietnam Pro">Ở chung phòng với <span style="color:#c2202f">sếp</span>:</div><div class="F" style="font-size:88px">double <span style="font:800 54px Be Vietnam Pro">hay</span> twin?</div>','cd');show(o,c,0,p+.05);
+ // thang máy: kim chỉ tầng đếm 3-2-1
+ const L=add(o,'','inset:0');const oo={cam:L,ticks:o.ticks,A:o.A};
+ const D=el('div','abs',SV(760,400,'0 0 760 400',`<path d="M30 380 A350 350 0 0 1 730 380Z" fill="#e9b44c" stroke="${K}" stroke-width="12"/><path d="M80 380 A300 300 0 0 1 680 380Z" fill="#fffaf0" stroke="${K}" stroke-width="7"/>${[...Array(13)].map((_,i)=>{const a=Math.PI*i/12;return `<path d="M${380-Math.cos(a)*290} ${380-Math.sin(a)*290}L${380-Math.cos(a)*262} ${380-Math.sin(a)*262}" stroke="${K}" stroke-width="7"/>`}).join('')}<g id="nd"><path d="M370 380 L380 120 L390 380Z" fill="#c2202f" stroke="${K}" stroke-width="5"/></g><circle cx="380" cy="380" r="26" fill="${K}"/>`),'left:160px;top:545px');L.append(D);
+ const nd=D.querySelector('#nd');T(o,lt=>{nd.setAttribute('transform',`rotate(${-80+160*clamp(lt/p)+Math.sin(lt*20)*1.5} 380 380)`)});
+ doors(oo,200,950,680,335,p-.12,'');
+ [3,2,1].forEach((n,k)=>{const e=mid(oo,650,`<span class="F" style="font-size:460px;line-height:1.1;color:#a3283a;-webkit-text-stroke:26px #fff;paint-order:stroke fill;font-variant-numeric:lining-nums">${n}</span>`,'z-index:6');T(o,lt=>{const q=lt-.4-k;e.style.display=(k==0||q>=0)&&(q<1||k==2)?'':'none';e.style.scale=q<0?1:1+.5*(1-eo(clamp(q/.35)))})});
+ show(o,L,0,p+.1);
+ const R=add(o,'','inset:0');show(o,R,p+.05);const r={cam:R,ticks:o.ticks};
+ const t=sign(r,50,285,980,190,`<div class="F" style="font-size:108px;white-space:nowrap">✓ ${s.right}</div>`,'gn');o.A(t,'slam',s.right_at,.35);
+ const n=mid(r,625,`<span class="chip ye" style="font-size:76px">${s.note}</span>`);o.A(n,'pop',6.1,.4);T(o,lt=>{const q=clamp((lt-s.hl_at)/.5);n.style.scale=1+.12*Math.sin(q*Math.PI)});
+ const v=mid(r,520,'<span class="chip nvv" style="font-size:58px">cứu cả chuyến đi 🎉</span>');o.A(v,'left',4.75,.35);
+ [[{style:'curl',hair:'#7a3d1c'},'#e88a2d'],[{style:'bald',hair:'#55504e',mus:1,skin:'#f1bd92'},'#39415c']].forEach((m,k)=>{const e=put(r,85+k*550,775,360,480,bed(360,m[1],0,[m[0]]));o.A(e,k?'right':'left',p+.05+k*.1,.45);hop(o,e,s.hl_at+k*.15,40)});
+ const ns=put(r,470,1040,140,220,SV(140,220,'0 0 140 220',`<rect x="6" y="90" width="128" height="124" rx="10" fill="#8a4f2a" stroke="${K}" stroke-width="7"/><path d="M6 150H134" stroke="${K}" stroke-width="6"/><circle cx="70" cy="120" r="7" fill="#e9b44c"/><circle cx="70" cy="180" r="7" fill="#e9b44c"/><path d="M70 90V60" stroke="${K}" stroke-width="8"/><path d="M42 4H98L118 62H22Z" fill="#ffd98a" stroke="${K}" stroke-width="7"/>`));
+ zzz(r,330,880,p+.6);zzz(r,890,880,p+.6)};
+
+B.formula_key=o=>{const s=o.sc.scene;house(o,'peach');
+ const rk=put(o,50,270,980,50,'');rk.style.cssText+=`background:#8a4f2a;border:7px solid ${K};border-radius:20px`;
+ const tg=(y,t,html,c)=>{const e=put(o,60,y,960,185,`<div class="abs" style="left:84px;top:-70px;width:14px;height:110px;background:#e9b44c;border:4px solid ${K};border-radius:9px"></div><div class="tagk" style="width:100%;height:100%;background:${K};padding:9px"><div class="tagk" style="width:100%;height:100%;background:${c};display:flex;align-items:center;gap:40px;padding-left:66px"><b style="width:46px;height:46px;border-radius:50%;background:${K};flex:none"></b><span>${html}</span></div></div>`);
+  e.style.transformOrigin='90px -40px';T(o,lt=>{const q=lt-t;e.style.opacity=clamp(q/.3);e.style.translate=`0 ${-(1-eo(clamp(q/.35)))*300}px`;e.style.rotate=`${q>0?Math.exp(-q*2.5)*Math.sin(q*11)*11+Math.sin(lt*1.7+y)*.5:0}deg`})};
+ // móc trống có bóng thẻ để thấy còn chỗ
+ [[375,1],[595,2],[815,3]].forEach(g=>{const e=put(o,60,g[0],960,185,`<div class="tagk" style="width:100%;height:100%;background:rgba(51,33,29,.28);display:flex;align-items:center;justify-content:center;font-size:110px;color:#fff6e0"><span class="F deco">${g[1]}</span></div>`);show(o,e,0,[s.p1_at,s.p2_at,4.6][g[1]-1]+.3)});
+ tg(375,s.p1_at,`<span class="F" style="font-size:104px;white-space:nowrap">${s.p1}</span>`,'#fffaf0');
+ tg(595,s.p2_at,'<span style="font:800 66px/1.1 Be Vietnam Pro">+ loại phòng</span><br><span class="F" style="font-size:58px;color:#14603f">a twin room</span>','#ffd566');
+ tg(815,4.6,'<span class="F" style="font-size:104px;color:#c2202f">+ for</span> <span style="font:800 70px Be Vietnam Pro">+ số đêm</span>','#fffaf0');
+ // cửa sổ đêm
+ const w=put(o,60,1035,960,235,`<div style="width:100%;height:100%;background:linear-gradient(#1d2852,#46599b);border:12px solid #fff6e6;outline:6px solid ${K};border-radius:20px;position:relative;overflow:hidden">${[...Array(18)].map((_,k)=>`<i class="abs" style="left:${k*137%940}px;top:${k*61%200}px;width:8px;height:8px;border-radius:50%;background:#fff"></i>`).join('')}</div>`);const st=[...w.querySelectorAll('i')];T(o,lt=>st.forEach((e,k)=>e.style.opacity=.4+.6*Math.abs(Math.sin(lt*2+k))));
+ [0,1].forEach(k=>{const m=put(o,95+k*150,1075,140,140,moon(140));o.A(m,'pop',s.p3_at+.3+k*.35,.4);bob(o,m,6,3,5,k)});
+ const x=put(o,400,1062,600,180,'<div class="F" style="font-size:86px;color:#ffd566;line-height:1.05;white-space:nowrap">for two nights</div><div class="vi" style="color:#fff;font-size:64px">= hai đêm</div>');o.A(x,'right',s.p3_at,.4)};
+
+B.trap_door=o=>{const s=o.sc.scene;house(o,'brick','#7d4a33');
+ const t=sign(o,50,285,980,150,'<div style="font:800 96px/1 Be Vietnam Pro">KHOAN!</div>','cd');show(o,t,0,s.stamp_at);
+ const t2=sign(o,50,285,980,150,'<div style="font:800 96px/1 Be Vietnam Pro;color:#ffd566">⚠️ CÓ BẪY!</div>');show(o,t2,s.stamp_at);o.A(t2,'slam',s.stamp_at,.3);shake(o,s.stamp_at+.1);
+ doors(o,430,490,570,440,3.15,`<div class="abs" style="left:25px;top:110px;display:flex;gap:20px"><div>${bed(250,'#e88a2d',0)}</div><div>${bed(250,'#e88a2d',0)}</div></div>`,'<span class="chip ye" style="font:900 62px Playfair Display">double room</span>');
+ const w=mid(o,520,'<span class="chip no" style="font-size:54px">2 giường đơn?!</span>','z-index:4');w.style.left='430px';w.style.width='570px';w.style.right='auto';w.style.top='505px';o.A(w,'pop',3.5,.35);
+ const a=put(o,60,545,190,380,man(190,{...A1,case:0,mouth:'flat',arm:'up'})),b=put(o,225,545,190,380,man(190,{...A2,case:0,eyes:'big',mouth:'o'}));show(o,b,3.2);const b0=put(o,225,545,190,380,man(190,{...A2,case:0}));show(o,b0,0,3.2);[a,b,b0].forEach((e,k)=>br(o,e,k));hop(o,a,.9,40);hop(o,b,3.25,50);
+ const ld=put(o,50,938,980,16,'');ld.style.cssText+=`background:#fff6e6;border:5px solid ${K}`;
+ const y0=mid(o,1040,'<span class="chip ye" style="font-size:72px">Hỏi thêm cho chắc 👇</span>');o.A(y0,'left',4.35,.35);show(o,y0,4.3,s.good_at);
+ const wr=mid(o,1020,'<span class="chip nvv" style="font-size:58px;line-height:1.35">Có nơi: double room<br>= 2 giường đơn</span>');o.A(wr,'up',1.6,.4);show(o,wr,1.6,4.35);
+ const e=add(o,`<div class="sg gn"><div class="F" style="font-size:94px;line-height:1.08">✓ Does the room<br>have <span style="color:#ffd566">two beds?</span></div><div class="vi" style="font-size:46px;margin-top:4px">${s.vi}</div></div>`,box(58,980,964,295)+'z-index:4');o.A(e,'up',s.good_at,.4)};
+
+B.reception=o=>{const s=o.sc.scene;house(o,'mint');
+ // kệ chìa khóa
+ const ks=[];[[50,560],[730,560]].forEach((g,j)=>{const w=put(o,g[0],g[1],300,340,'');w.style.cssText+=`background:#8a4f2a;border:8px solid ${K};border-radius:14px`;for(let k=0;k<6;k++){const c=el('div','abs',`<div class="k">${key(104)}</div>`,`left:${8+k%2*138}px;top:${8+(k>>1)*104}px;width:130px;height:96px;background:#5a2918;border-radius:8px;padding:24px 13px`);w.append(c);ks.push(c.firstChild)}});
+ ks.forEach((k,i)=>T(o,lt=>{const q=clamp((lt-4.75-i*.05)/.35);k.style.translate=`0 ${q*q*140}px`;k.style.opacity=1-q;k.style.rotate=`${Math.sin(lt*3+i)*4}deg`}));
+ const n=put(o,405,565,270,540,man(270,{...RECEP})),n2=put(o,405,565,270,540,man(270,{...RECEP,mouth:'flat'}));show(o,n,0,s.bad_at-.4);show(o,n2,s.bad_at-.4);br(o,n);br(o,n2);
+ const ct=put(o,50,935,980,350,`<div style="height:44px;background:#fff6e6;border:7px solid ${K};border-radius:12px"></div><div style="margin:0 16px;height:306px;background:repeating-linear-gradient(90deg,#8a4f2a 0 118px,#7a4322 118px 124px);border:7px solid ${K};border-top:0"></div>`);
+ const bl=put(o,120,835,150,105,bell(150));T(o,lt=>{const q=lt-.35;bl.style.rotate=q>0?`${Math.exp(-q*4)*Math.sin(q*40)*10}deg`:'0deg'});
+ const b=bub(o,60,285,960,215,`<div class="F" style="font-size:98px;white-space:nowrap">${s.q}</div>`,430);o.A(b,'pop',s.text_at,.35);show(o,b,s.text_at);
+ const g=bub(o,60,285,960,215,'<div style="font:800 76px/1.2 Be Vietnam Pro">🛎️ Lễ tân hỏi gì?</div>',430);show(o,g,0,s.text_at);
+ const v=mid(o,1010,'<span class="chip ye" style="font-size:72px">= Mấy đêm ạ? 🌙</span>','z-index:3');v.style.top='1070px';o.A(v,'pop',3.0,.35);show(o,v,3,s.bad_at-.4);
+ const br0=put(o,190,1040,700,170,'<div class="sg" style="border-radius:16px"><div class="F" style="font-size:92px">RECEPTION</div></div>');show(o,br0,0,3);
+ const f=add(o,'<div class="sg" style="background:#c2202f"><div class="F" style="font-size:112px;white-space:nowrap">✗ fully booked</div><div class="vi" style="font-size:72px;color:#ffd566">= hết phòng</div></div>',box(75,1010,930,262)+'z-index:5');o.A(f,'stamp',s.bad_at,.35);shake(o,s.bad_at+.12)};
+
+const SENT=`<div class="F" style="font-size:98px;line-height:1.12">${W("I'd like to book")}<br>${W('a twin room','#14603f')}<br>${W('for two nights,','#c2202f')} ${W('please.')}</div><div class="vi" style="font-size:44px;margin-top:14px">Tôi muốn đặt một phòng hai giường,<br>hai đêm ạ.</div>`;
+B.practice=o=>{const s=o.sc.scene;house(o,'butter');
+ const h=mid(o,275,'<span class="chip nvv" style="font-size:72px">🔊 ĐỌC THEO MÌNH</span>');bob(o,h,4,3);
+ const c=sign(o,50,410,980,475,SENT.replace('font-size:98px','font-size:84px'),'cd');kar(o,c);
+ [0,1].forEach(k=>{const e=put(o,85+k*630,915,280,373,bed(280,k?'#3f8fb5':'#2d7d6b',0));hop(o,e,2.65+k*.15,50)});
+ [0,1].forEach(k=>{const m=put(o,390+k*155,930,145,145,moon(145));o.A(m,'pop',s.hl_at+.1+k*.25,.35);bob(o,m,6,3,6,k)});
+ const n=mid(o,1095,'<span class="chip ye" style="font-size:52px">2 đêm</span>','z-index:3');o.A(n,'pop',s.hl_at+.2,.3)};
+B.quiz=o=>{const s=o.sc.scene,p=3.5;house(o,'plum');
+ const L=add(o,'','inset:0');show(o,L,0,p);const l={cam:L,ticks:o.ticks};
+ mid(l,275,'<span class="chip no" style="font-size:78px">ĐẾN LƯỢT BẠN!</span>');
+ const c=sign(l,50,410,980,475,SENT.replace('font-size:98px','font-size:84px'),'cd'),it=[...c.querySelectorAll('i')];it.forEach(e=>e.style.fontStyle='normal');T(o,lt=>it.forEach((e,k)=>{e.style.color=lt>.35+k*.25?(e.dataset.c||K):'#b9a893'}));
+ const m=put(l,420,925,240,312,mic(240));T(o,lt=>{m.style.scale=1+.05*Math.sin(lt*7)});
+ [...Array(12)].forEach((_,k)=>{const b=add(l,'',`left:${k<6?75+k*56:705+(k-6)*56}px;top:965px;width:32px;height:220px;border-radius:16px;background:#a3283a;border:5px solid ${K}`);T(o,lt=>{b.style.transform=`scaleY(${.3+.65*Math.abs(Math.sin(lt*5+k*1.3))})`})});
+ const Q=add(o,'','inset:0');show(o,Q,p);const q={cam:Q,ticks:o.ticks,A:o.A,sc:o.sc};
+ const t=sign(q,50,285,980,150,'<div class="F" style="font-size:104px;color:#ffd566">CÂU CUỐI</div>');o.A(t,'slam',p+.05,.35);
+ const w=put(q,60,800,960,265,`<div style="width:100%;height:100%;background:linear-gradient(#1d2852,#46599b);border:12px solid #fff6e6;outline:6px solid ${K};border-radius:20px"></div>`);
+ [0,1,2].forEach(k=>{const m=put(q,190+k*255,848,175,175,moon(175));o.A(m,'pop',6.5+k*.2,.4);bob(o,m,8,3,6,k)});
+ const e=sign(q,50,475,980,290,`<div class="F" style="font-size:100px;line-height:1.16;white-space:nowrap">I'd like a room<br><span class="slot" style="width:210px">?</span> three nights.</div>`,'cd');o.A(e,'up',s.q_at,.4);
+ const z=mid(q,560,'<span class="chip ye" style="font-size:72px">Điền vào chỗ trống!</span>');show(o,z,p,s.q_at);
+ optk(q,s,1100,175);
+ const v=mid(q,752,'<span class="chip ye" style="font-size:48px">Tôi muốn một phòng trong ba đêm.</span>','z-index:4');o.A(v,'pop',7.0,.35);show(o,v,7,s.cmt_at);
+ const cm=mid(q,745,'<span class="chip no" style="font-size:62px">💬 Bình luận đáp án nha!</span>','z-index:6');o.A(cm,'slam',s.cmt_at,.3);show(o,cm,s.cmt_at);T(o,lt=>{cm.style.rotate=`${Math.sin(lt*6)*1.5}deg`})};
+B.cta=o=>{const s=o.sc.scene;house(o,'night','#5a3a4a');
+ const st=[...Array(22)].map((_,k)=>{const e=add(o,'★',`left:${70+k*181%930}px;top:${260+k*97%620}px;font-size:${30+k%4*10}px;color:#ffe08a`,'deco');T(o,lt=>{e.style.opacity=.25+.75*Math.abs(Math.sin(lt*1.8+k))});return e});
+ const a=sign(o,50,285,980,280,'<div class="F" style="font-size:96px;color:#ffd566;white-space:nowrap">Chúc ngủ ngon!</div>','nv');show(o,a,0,s.end_at);
+ const e=sign(o,50,285,980,280,'<div class="F" style="font-size:108px;line-height:1.12">Học Tiếng Anh<br>Không Khó,</div>');show(o,e,s.end_at);T(o,lt=>{e.style.scale=1+.25*(1-eo(clamp((lt-s.end_at)/.35)))});
+ const g=sign(o,50,605,980,290,'<div class="F" style="font-size:100px;line-height:1.15;white-space:nowrap">Chỉ Cần Nhớ <span style="color:#14603f">Twin</span><br>Là <span id="hg" style="border-radius:18px;padding:0 16px">Hai Giường!</span></div>','cd');o.A(g,'up',2.9,.4);const hg=g.querySelector('#hg');T(o,lt=>{const on=lt>4.6;hg.style.background=on?'#c2202f':'none';hg.style.color=on?'#fff':K});
+ const mm=mid(o,620,'','');mm.style.left='410px';mm.append(el('div','',moon(240)));show(o,mm,0,2.9);bob(o,mm,8,2,5);
+ [0,1].forEach(k=>{const b=put(o,130+k*540,925,275,367,bed(275,'#3f8fb5',0,[TWN[k]]));br(o,b,k);hop(o,b,4.63+k*.15,44)});
+ zzz(o,330,1000);zzz(o,870,1000);
+ const c=put(o,470,1000,140,180,'<div class="F deco" style="font-size:190px;line-height:1;color:#ffd566;text-align:center">2</div>');o.A(c,'pop',4.63,.4)};
+</script><script src="../../shared/player.js"></script></body></html>

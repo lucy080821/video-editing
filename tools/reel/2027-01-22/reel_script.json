@@ -1,0 +1,128 @@
+{
+ "id": "2027-01-22",
+ "date": "2027-01-22",
+ "keyword": "phân biệt other another the other others",
+ "slug": "phan-biet-other-another-the-other-others-short",
+ "title": "Phân biệt other another the other others: another people sai ở đâu? #shorts",
+ "topic": "Phân biệt another, other, the other, others bằng trò lật thẻ.",
+ "covered": "another people sai (muốn nói những người khác) → other people; others people sai; another + danh từ số ít = một cái nữa/khác (another cup of coffee); other + danh từ số nhiều; others đứng một mình (Some people like tea, others like coffee); the other = cái còn lại trong hai (two cats, one is black, the other is white); ngoại lệ another two years; câu luyện I have two brothers. One is tall, the other is short; đố Can I have ___ cookie (another/other)",
+ "sources": [
+  "VOA Learning English “Other, The Other and Another”: another nghĩa \"one more\" hoặc \"different\", đi với danh từ số ít, \"another bicycles\" sai; the other có thể là \"the second of two choices\"; other đứng trước danh từ thì không thêm s. https://learningenglish.voanews.com/a/other-the-others-and-another/4827960.html (đã mở)",
+  "Test-English “Another, other, others, the other, the others”: \"Use another + a singular noun\", \"Use other + a plural noun\", others không bao giờ có danh từ theo sau, \"others doctors\" sai; ví dụ \"I need another cup of coffee.\" https://test-english.com/grammar-points/b1/another-other-others-the-other-the-others/ (đã mở)",
+  "IDP IELTS “Other, others, another”: another dùng được với con số và danh từ số nhiều, ví dụ \"another two years\". https://ielts.idp.com/vietnam/about/news-and-articles/article-grammar-other-others-another/en-gb (đọc qua kết quả tìm kiếm)"
+ ],
+ "visual": {
+  "kit": "bàn cờ đi ô + xúc xắc + quân cờ, mỗi ô một thử thách",
+  "hook": "trò chơi lật thẻ: bốn thẻ úp trên bàn cờ, thẻ đầu lật ra \"another people\" bị đóng dấu sai"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Phân biệt other, another, the other, others: bốn thẻ, lật nào! Thẻ đầu ghi another people, ý là những người khác. Sai mất rồi!",
+   "kw": "PHÂN BIỆT OTHER · ANOTHER · THE OTHER · OTHERS",
+   "cards_at": "bốn thẻ",
+   "bad": "another people",
+   "text_at": "another people",
+   "vi": "những người khác?",
+   "bad_at": "Sai mất"
+  },
+  {
+   "t": "card_another",
+   "vo": "Ô một. Another là một cái nữa, hoặc một cái khác, nên đi với danh từ số ít: another cup of coffee.",
+   "word": "ANOTHER + số ít",
+   "vi": "một cái nữa / một cái khác",
+   "big_at": "Another là",
+   "ex": "another cup of coffee",
+   "ex_vi": "một tách cà phê nữa",
+   "good_at": "another cup",
+   "src": "Test-English “Another, other, others”"
+  },
+  {
+   "t": "card_other",
+   "vo": "Ô hai. Other thường đi với danh từ số nhiều: other people. Đừng thêm s khi sau nó có danh từ: others people là sai.",
+   "word": "OTHER + số nhiều",
+   "big_at": "Other thường",
+   "right": "other people",
+   "right_at": "other people",
+   "wrong": "others people",
+   "wrong_at": "là sai",
+   "src": "VOA Learning English “Other, The Other and Another”"
+  },
+  {
+   "t": "mini_quiz",
+   "vo": "Tung xúc xắc! Some people like tea, chỗ trống like coffee. Other hay others?",
+   "dice_at": "Tung xúc xắc",
+   "sent": "Some people like tea, ____ like coffee.",
+   "q_at": "Some people",
+   "opts": [
+    "other",
+    "others"
+   ],
+   "opts_at": "Other hay"
+  },
+  {
+   "t": "mini_answer",
+   "pause_before": 3.5,
+   "vo": "Others! Sau chỗ trống không có danh từ, nên others đứng một mình, thay cho other people.",
+   "sent": "Some people like tea, others like coffee.",
+   "vi": "Có người thích trà, người khác thích cà phê.",
+   "right_at": "Others!",
+   "rule": "others = other people",
+   "hl_at": "đứng một mình",
+   "src": "Test-English “Another, other, others”"
+  },
+  {
+   "t": "card_theother",
+   "vo": "Ô ba. The other là cái còn lại trong hai cái: I have two cats. One is black, the other is white.",
+   "word": "THE OTHER = cái còn lại",
+   "big_at": "The other là",
+   "ex1": "One is black,",
+   "ex1_at": "One is black",
+   "ex2": "the other is white.",
+   "ex2_at": "the other is",
+   "src": "VOA Learning English “Other, The Other and Another”"
+  },
+  {
+   "t": "trap_square",
+   "vo": "Ô bẫy! Another đi với số ít, vậy mà another two years lại đúng. Có con số thì cứ gộp lại, xem như một khoảng.",
+   "ex": "another two years",
+   "vi": "hai năm nữa",
+   "text_at": "another two",
+   "stamp_at": "lại đúng",
+   "rule": "another + số + danh từ số nhiều",
+   "hl_at": "gộp lại",
+   "src": "IDP IELTS “Other, others, another”"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình nhé: I have two brothers. One is tall, the other is short.",
+   "sent": "I have two brothers. One is tall, the other is short.",
+   "vi": "Tôi có hai anh em trai. Một người cao, người còn lại thấp.",
+   "text_at": "I have two",
+   "hl_at": "the other"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Ô cuối cùng: Can I have chỗ trống cookie? Cho mình xin một cái bánh nữa. Another hay other? Bình luận nha!",
+   "sent": "Can I have ____ cookie?",
+   "vi": "Cho mình xin một cái bánh nữa nhé?",
+   "q_at": "Can I have",
+   "opts": [
+    "another",
+    "other"
+   ],
+   "opts_at": "Another hay",
+   "cmt_at": "Bình luận",
+   "answer": "another (cookie là danh từ số ít)"
+  },
+  {
+   "t": "cta",
+   "vo": "Về đích! Học Tiếng Anh Không Khó, Chỉ Cần Another Đi Với Một, Other Đi Với Nhiều!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Another Đi Với Một, Other Đi Với Nhiều!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 584.167 lượt xem"
+}

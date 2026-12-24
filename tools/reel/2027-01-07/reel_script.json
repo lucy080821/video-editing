@@ -1,0 +1,140 @@
+{
+ "id": "2027-01-07",
+ "date": "2027-01-07",
+ "keyword": "phân biệt quá khứ đơn và hiện tại hoàn thành",
+ "slug": "phan-biet-qua-khu-don-va-hien-tai-hoan-thanh-short",
+ "title": "Phân biệt quá khứ đơn và hiện tại hoàn thành: thấy yesterday thì bỏ have #shorts",
+ "topic": "Có mốc thời gian đã kết thúc thì dùng quá khứ đơn, không nói rõ lúc nào thì dùng hiện tại hoàn thành",
+ "covered": "Phân biệt quá khứ đơn và hiện tại hoàn thành: mốc đã kết thúc (yesterday, last week, last year) → quá khứ đơn; lỗi I have seen that film yesterday → I saw that film yesterday; We bought a new car last week; không nói lúc nào → I have seen that film; saw đứng một mình, seen cần have/has (chủ động); When did you see it?; bẫy today/this week chưa hết vẫn dùng have được (Have you seen Helen today?); luyện I have seen that film. I saw it last night; đố I ___ Da Nang last summer (visited)",
+ "sources": [
+  "British Council LearnEnglish \"Present perfect\": không dùng hiện tại hoàn thành với mốc quá khứ đã kết thúc (yesterday, last week, in 2017), dùng được với khoảng chưa hết (today, this week); ví dụ \"I have seen that film yesterday\" (câu sai), \"Have you seen Helen today?\" https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect (đã mở)",
+  "British Council LearnEnglish \"Past simple\": câu hỏi mẫu với When dùng did, \"When did you meet your wife?\" https://learnenglish.britishcouncil.org/comment/180001 (đọc qua kết quả tìm kiếm)"
+ ],
+ "visual": {
+  "kit": "cuộn phim + rạp chiếu cổ, vé xem phim, máy chiếu",
+  "hook": "điều tra bằng chứng thời gian: máy chiếu rọi câu tình nghi lên màn rạp, kính lúp soi vào vé có chữ YESTERDAY"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Phân biệt quá khứ đơn và hiện tại hoàn thành như thám tử nhé! Câu tình nghi: I have seen that film yesterday. Bằng chứng gây án là chữ yesterday!",
+   "kw": "QUÁ KHỨ ĐƠN hay HIỆN TẠI HOÀN THÀNH?",
+   "bad": "I have seen that film yesterday.",
+   "bad_at": "I have seen",
+   "clue": "yesterday",
+   "big_at": "chữ yesterday",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "rule_past",
+   "vo": "Yesterday là mốc thời gian đã kết thúc. Vậy thì bỏ have, dùng quá khứ đơn: I saw that film yesterday.",
+   "label": "Mốc đã kết thúc → QUÁ KHỨ ĐƠN",
+   "label_at": "đã kết thúc",
+   "cut": "have",
+   "cut_at": "bỏ have",
+   "good": "I saw that film yesterday.",
+   "vi": "Hôm qua mình đã xem phim đó.",
+   "good_at": "I saw",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "tickets",
+   "vo": "Last week, last year cũng là bằng chứng y như thế. We bought a new car last week.",
+   "tickets": [
+    {
+     "w": "last week",
+     "vi": "tuần trước",
+     "at": "Last week"
+    },
+    {
+     "w": "last year",
+     "vi": "năm ngoái",
+     "at": "last year"
+    }
+   ],
+   "ex": "We bought a new car last week.",
+   "vi": "Tuần trước nhà mình mua xe mới.",
+   "text_at": "We bought"
+  },
+  {
+   "t": "rule_perfect",
+   "vo": "Còn nếu chỉ kể là đã xem rồi, không nói lúc nào, thì dùng hiện tại hoàn thành: I have seen that film.",
+   "label": "Không nói lúc nào → HIỆN TẠI HOÀN THÀNH",
+   "label_at": "không nói lúc nào",
+   "good": "I have seen that film.",
+   "vi": "Mình xem phim đó rồi.",
+   "good_at": "I have seen"
+  },
+  {
+   "t": "pair",
+   "vo": "Nhớ cặp này: saw tự đứng một mình, còn seen thì cần have đi cùng. Đừng viết I seen it nhé!",
+   "left": "saw",
+   "left_vi": "quá khứ đơn",
+   "left_at": "saw",
+   "right": "have + seen",
+   "right_vi": "hiện tại hoàn thành",
+   "hl_at": "seen thì cần have"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Đố nhanh: When chỗ trống you see it? Điền did hay have?",
+   "sent": "When ____ you see it?",
+   "vi": "Bạn xem nó lúc nào?",
+   "q_at": "When",
+   "opts": [
+    "did",
+    "have + seen"
+   ],
+   "opts_at": "Điền did"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "Là did! When ở đây hỏi một thời điểm đã qua, nên cần quá khứ đơn.",
+   "sent": "When did you see it?",
+   "right_at": "Là did",
+   "why": "When = hỏi thời điểm đã qua",
+   "text_at": "hỏi một thời điểm"
+  },
+  {
+   "t": "trap",
+   "vo": "Nhưng coi chừng bẫy: hôm nay chưa hết, nên today vẫn đi với have được. Have you seen Helen today?",
+   "stamp": "CHƯA HẾT NGÀY",
+   "stamp_at": "chưa hết",
+   "ex": "Have you seen Helen today?",
+   "vi": "Hôm nay bạn có gặp Helen không?",
+   "good_at": "Have you seen",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình nào: I have seen that film. I saw it last night.",
+   "sent": "I have seen that film. I saw it last night.",
+   "vi": "Mình xem phim đó rồi. Mình xem tối qua.",
+   "sent_at": "I have seen",
+   "text_at": "I saw it"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Vụ án cuối: I chỗ trống Da Nang last summer. Chọn visited hay have visited? Bình luận đáp án nhé!",
+   "sent": "I ____ Da Nang last summer.",
+   "q_at": "Da Nang",
+   "opts": [
+    "visited",
+    "have visited"
+   ],
+   "opts_at": "Chọn visited",
+   "cmt_at": "Bình luận",
+   "answer": "visited"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Thấy Yesterday Thì Bỏ Have!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Thấy Yesterday Thì Bỏ Have!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 1.227.059 lượt xem"
+}

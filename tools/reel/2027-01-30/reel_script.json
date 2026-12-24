@@ -1,0 +1,136 @@
+{
+ "id": "2027-01-30",
+ "date": "2027-01-30",
+ "keyword": "lì xì tiếng anh là gì",
+ "slug": "li-xi-tieng-anh-la-gi-lucky-money-red-envelope-short",
+ "title": "Lì xì tiếng Anh là gì? Tiền một tên, bao một tên",
+ "topic": "Lucky money là tiền lì xì, red envelope là bao lì xì; give/receive/get và lời chúc Tết ngắn bằng tiếng Anh.",
+ "covered": "lucky money = tiền lì xì; red envelope = bao lì xì, envelope nhấn vần đầu /ˈenvəloʊp/; give và receive/get: My grandma gave me lucky money, I got lucky money; câu đố giữa bài some lucky money (không phải a lucky money), đếm bao thì two red envelopes; red packet cũng là bao lì xì; chúc Tết Happy Lunar New Year! I wish you good health and a long life; luyện nói Thank you for the lucky money. I wish you good health!; câu đố cuối My uncle ___ me a red envelope (gave/received).",
+ "sources": [
+  "Wikipedia “Red envelope”, mục Vietnam: bao đỏ được coi là lucky money, thường tặng trẻ em dịp Tết; tên thường dùng là lì xì; tên khác red packet https://en.wikipedia.org/wiki/Red_envelope (đã mở)",
+  "Wiktionary “red envelope”: danh từ đếm được, số nhiều red envelopes, đồng nghĩa red packet; lucky money là tiền tặng bên trong https://en.wiktionary.org/wiki/red_envelope (đã mở)",
+  "Báo Quân đội nhân dân bản tiếng Anh “Li xi or the gift of lucky money during Tet”: người lớn tặng trẻ em red envelopes; con cháu chúc ông bà good health and longevity; màu đỏ tượng trưng may mắn https://en.qdnd.vn/culture-sports/culture/li-xi-or-the-gift-of-lucky-money-during-tet-427888 (đã mở)",
+  "Wiktionary “envelope”: danh từ /ˈɛnvə(ˌ)loʊp/, nhấn vần đầu https://en.wiktionary.org/wiki/envelope (đã mở)"
+ ],
+ "visual": {
+  "kit": "chợ hoa Tết: mai vàng, đào hồng, đèn lồng, bao lì xì đỏ",
+  "hook": "câu hỏi mở bao lì xì: bao đỏ khổng lồ giữa chợ hoa bật nắp, câu hỏi bay ra, hai nhãn trống cho tiền và bao"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Lì xì tiếng Anh là gì? Mở bao đỏ này ra xem nào! Tiền bên trong một tên, cái bao bên ngoài một tên.",
+   "kw": "LÌ XÌ TIẾNG ANH LÀ GÌ?",
+   "kw_at": "Lì xì tiếng Anh",
+   "open_big_at": "Mở bao đỏ",
+   "in_at": "Tiền bên trong",
+   "out_at": "cái bao bên ngoài"
+  },
+  {
+   "t": "money",
+   "vo": "Tiền lì xì là lucky money. Lucky là may mắn, tức là mừng nhau cái may.",
+   "word": "lucky money",
+   "vi": "tiền lì xì",
+   "text_at": "lucky money",
+   "hl_at": "may mắn",
+   "src": "Wikipedia “Red envelope”"
+  },
+  {
+   "t": "envelope",
+   "vo": "Còn bao lì xì là red envelope. Envelope là phong bì, nhớ nhấn vần đầu: envelope.",
+   "word": "red envelope",
+   "vi": "bao lì xì",
+   "ipa": "/ˈenvəloʊp/",
+   "text_at": "red envelope",
+   "paper_at": "phong bì",
+   "stress_big_at": "nhấn vần đầu",
+   "src": "Wiktionary “red envelope”, “envelope”"
+  },
+  {
+   "t": "giveget",
+   "vo": "Người lớn thì give: My grandma gave me lucky money. Trẻ con thì receive, hay gọn là get: I got lucky money!",
+   "s1": "My grandma gave me lucky money.",
+   "v1": "Bà lì xì cho tôi.",
+   "s2": "I got lucky money!",
+   "v2": "Tôi được lì xì!",
+   "s1_at": "My grandma gave",
+   "recv_at": "receive",
+   "s2_at": "I got lucky"
+  },
+  {
+   "t": "mini_quiz",
+   "vo": "Đố nhanh: bé khoe được lì xì. Nói I got a lucky money, hay I got some lucky money?",
+   "opts": [
+    "a lucky money",
+    "some lucky money"
+   ],
+   "q_at": "Đố nhanh",
+   "a_at": "I got a lucky",
+   "b_at": "I got some",
+   "answer": "some lucky money"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "Some lucky money! Money không đếm được nên không đi với a. Muốn đếm thì đếm bao: two red envelopes.",
+   "sent": "I got some lucky money.",
+   "count": "two red envelopes",
+   "right_at": "Some lucky money",
+   "wrong_at": "không đi với a",
+   "count_at": "two red envelopes"
+  },
+  {
+   "t": "packet",
+   "vo": "Bất ngờ nhỏ: gặp chữ red packet thì đừng tưởng gói bánh nha. Đó cũng là bao lì xì!",
+   "word": "red packet",
+   "vi": "= bao lì xì",
+   "surprise_at": "Bất ngờ nhỏ",
+   "text_at": "red packet",
+   "stamp_at": "cũng là bao lì xì",
+   "src": "Wiktionary “red envelope”"
+  },
+  {
+   "t": "wish",
+   "vo": "Nhận bao rồi phải chúc: Happy Lunar New Year! Với ông bà thì thêm: I wish you good health and a long life.",
+   "s1": "Happy Lunar New Year!",
+   "v1": "Chúc mừng năm mới (Âm lịch)!",
+   "s2": "I wish you good health and a long life.",
+   "v2": "Chúc ông bà sức khỏe, sống lâu.",
+   "s1_at": "Happy Lunar",
+   "s2_at": "I wish you"
+  },
+  {
+   "t": "practice",
+   "vo": "Hai tay nhận bao, đọc theo mình: Thank you for the lucky money. I wish you good health!",
+   "sent": "Thank you for the lucky money. I wish you good health!",
+   "vi": "Cảm ơn vì tiền lì xì. Chúc bạn sức khỏe!",
+   "hands_at": "Hai tay",
+   "sent_at": "Thank you for",
+   "sent2_at": "I wish you"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: My uncle chỗ trống me a red envelope. Điền gave hay received? Bình luận đáp án nha!",
+   "sent": "My uncle ____ me a red envelope.",
+   "vi": "Chú tôi tặng tôi một bao lì xì.",
+   "opts": [
+    "gave",
+    "received"
+   ],
+   "answer": "gave",
+   "q_at": "Câu cuối",
+   "opts_at": "Điền gave",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Tiền Là Money Bao Là Envelope!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Tiền Là Money Bao Là Envelope!",
+   "end_at": "Học Tiếng Anh Không Khó",
+   "big_at": "Tiền Là Money"
+  }
+ ],
+ "demand": "Có trong gợi ý Google (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 774 lượt xem"
+}

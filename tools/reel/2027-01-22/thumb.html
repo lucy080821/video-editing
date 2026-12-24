@@ -1,0 +1,15 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="base22.css"><style>
+body{margin:0;width:1080px;height:1920px;position:relative;overflow:hidden;background:conic-gradient(rgba(255,255,255,.09) 25%,transparent 0 50%,rgba(255,255,255,.09) 0 75%,transparent 0) 0 0/216px 216px,#12807a;color:#1d1a2b}
+.a{position:absolute;box-sizing:border-box}.crd{box-sizing:border-box}.o{color:#fff;-webkit-text-stroke:24px #1d1a2b;paint-order:stroke fill;left:0;right:0;text-align:center;white-space:nowrap}
+</style></head><body>
+<div id="top" class="a deco" style="left:0;top:-30px"></div><img src="../../logo.png" class="a" style="right:40px;top:150px;width:130px;border-radius:50%;box-shadow:0 0 0 6px #fff">
+<div class="a P o" style="top:285px;font-size:200px;color:#ffc62e">ANOTHER</div>
+<div class="a P o" style="top:505px;font-size:166px">hay OTHER?</div>
+<div class="a" style="left:60px;top:790px;width:960px;height:640px;rotate:-3deg"><div class="crd" style="justify-content:flex-start"><div class="P" style="font-size:158px;line-height:1.05;margin-top:24px;color:#c81e2c;text-decoration:line-through 16px">another<br>people</div><div id="p" style="display:flex;gap:16px;margin-top:4px"></div></div></div>
+<div class="a" style="right:50px;top:1235px"><span class="stp P" style="font-size:170px">✗ SAI!</span></div>
+<div id="b" class="a deco" style="left:-70px;top:1590px"></div>
+<script src="art.js"></script><script>
+document.getElementById('p').innerHTML=[C.blue,C.yel,C.grn,C.pink].map((c,k)=>pawn(148,c,k%2?'sad':'o')).join('');
+const tl=(n,s,f)=>`<div style="display:flex">${[...Array(n)].map((_,k)=>`<div class="P" style="width:${s}px;height:${s}px;box-sizing:border-box;border:9px solid ${INK};background:${TILE[k*3%7]};display:flex;align-items:center;justify-content:center">${f(k)}</div>`).join('')}</div>`;
+document.getElementById('top').innerHTML=tl(7,170,k=>k%2?die(80,k%6+1):'');document.getElementById('b').innerHTML=tl(5,250,k=>die(150,k+1));
+</script></body></html>

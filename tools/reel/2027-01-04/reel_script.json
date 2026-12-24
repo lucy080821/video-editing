@@ -1,0 +1,124 @@
+{
+ "id": "2027-01-04",
+ "keyword": "phân biệt will và be going to",
+ "slug": "phan-biet-will-va-be-going-to-short",
+ "title": "Phân biệt will và be going to: vừa nghĩ ra hay đã định trước? #shorts",
+ "topic": "will là quyết định ngay lúc nói, be going to là đã định trước, và be going to còn dùng khi có dấu hiệu trước mắt",
+ "covered": "Phân biệt will và be going to: will = quyết định ngay lúc nói (chuông cửa reo: I'll get it); be going to = đã định trước khi nói (I'm going to visit Da Lat, vé đã mua); be going to khi thấy dấu hiệu trước mắt (Look out! You're going to spill that coffee); đoán theo ý mình dùng will vẫn được (I think it'll rain); câu luyện I'm going to read more books this year; câu đố Mẹ báo hết sữa: OK, I ___ buy some (will hay am going to)",
+ "sources": [
+  "British Council LearnEnglish “Future forms: will, be going to, present continuous”: will = \"spontaneous plans decided at the moment of speaking\", ví dụ \"There's no milk. I'll buy some when I go to the shops.\"; going to = \"plans decided before the moment of speaking\". https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous (đã mở)",
+  "British Council LearnEnglish Teens “Future forms”: chuông cửa reo \"I'll get it.\" (quyết định tức thì); \"Do you think it'll rain this afternoon?\" (dự đoán với will); \"Look out! You're going to spill that coffee.\" (dự đoán từ điều đang thấy). https://learnenglishteens.britishcouncil.org/grammar/b1-b2-grammar/future-forms (đã mở)"
+ ],
+ "visual": {
+  "kit": "sổ lịch để bàn năm mới + sticker, ô ngày to",
+  "hook": "tình huống nhân vật: sticker Minh cạnh vé Đà Lạt đã dán vào ô ngày, bong bóng câu nói bị gạch"
+ },
+ "music_prompt": "Bright stationery desk background music, light ukulele, finger snaps, soft whistle, fresh new year mood, 106 BPM, no vocals, quiet background",
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Phân biệt will và be going to qua chuyện của Minh nhé. Vé Đà Lạt mua cả tuần rồi, vậy mà Minh khoe: I will visit Da Lat. Nghe cứ như vừa mới nghĩ ra!",
+   "kw": "WILL hay BE GOING TO?",
+   "ticket": "VÉ ĐÀ LẠT ✔",
+   "ticket_at": "Vé Đà Lạt",
+   "say": "I will visit Da Lat.",
+   "wrong_at": "I will visit",
+   "big": "VỪA NGHĨ RA?",
+   "big_at": "vừa mới nghĩ ra"
+  },
+  {
+   "t": "planned",
+   "vo": "Việc đã định trước khi nói thì dùng be going to: I'm going to visit Da Lat. Lịch đã ghi, vé đã có, chỉ chờ ngày đi.",
+   "rule": "ĐÃ ĐỊNH TRƯỚC → be going to",
+   "hl_at": "đã định trước",
+   "ex": "I'm going to visit Da Lat.",
+   "right_at": "I'm going to",
+   "stamp": "ĐÃ LÊN LỊCH",
+   "stamp_at": "Lịch đã ghi",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "midquiz",
+   "vo": "Đang ngồi thì chuông cửa reo, bạn bật dậy đi mở. Bạn nói I'll get it, hay I'm going to get it?",
+   "bell_at": "chuông cửa reo",
+   "opts": [
+    "I'll get it.",
+    "I'm going to get it."
+   ],
+   "a_at": "I'll get it",
+   "b_at": "I'm going to get it",
+   "answer": "I'll get it."
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "I'll get it! Chuông vừa reo, bạn mới quyết định. Quyết ngay lúc nói thì dùng will.",
+   "good": "I'll get it!",
+   "vi": "Để tôi ra mở!",
+   "good_at": "I'll get it",
+   "rule": "QUYẾT NGAY LÚC NÓI → will",
+   "hl_at": "Quyết ngay lúc nói",
+   "src": "British Council LearnEnglish Teens"
+  },
+  {
+   "t": "evidence",
+   "vo": "Bất ngờ này: be going to còn dùng khi thấy dấu hiệu ngay trước mắt. Ly cà phê đang nghiêng: Look out! You're going to spill that coffee.",
+   "rule": "DẤU HIỆU TRƯỚC MẮT → be going to",
+   "hl_at": "dấu hiệu",
+   "cup_at": "đang nghiêng",
+   "ex": "Look out! You're going to spill that coffee.",
+   "vi": "Coi chừng! Bạn sắp làm đổ cà phê kìa.",
+   "text_at": "Look out",
+   "src": "British Council LearnEnglish Teens"
+  },
+  {
+   "t": "trap",
+   "vo": "Còn chỉ đoán theo ý mình thì dùng will vẫn ổn: I think it'll rain. Tôi nghĩ trời sẽ mưa.",
+   "ex": "I think it'll rain.",
+   "vi": "Tôi nghĩ trời sẽ mưa.",
+   "ok_at": "đoán theo ý mình",
+   "text_at": "I think",
+   "src": "British Council LearnEnglish Teens"
+  },
+  {
+   "t": "tip",
+   "vo": "Mẹo nhớ: vừa nghĩ ra thì will, đã tính rồi thì going to.",
+   "l": "vừa nghĩ ra → will",
+   "l_at": "vừa nghĩ ra",
+   "r": "đã tính rồi → going to",
+   "r_at": "đã tính rồi"
+  },
+  {
+   "t": "practice",
+   "vo": "Nói mục tiêu năm mới cùng mình: I'm going to read more books this year.",
+   "sent": "I'm going to read more books this year.",
+   "vi": "Năm nay tôi sẽ đọc nhiều sách hơn.",
+   "sent_at": "I'm going to"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Đố bạn: mẹ vừa báo hết sữa. Bạn đáp: OK, I chỗ trống buy some. Điền will hay am going to? Bình luận nha!",
+   "ctx": "Mẹ: There's no milk.",
+   "ctx_at": "hết sữa",
+   "sent": "OK, I ____ buy some.",
+   "q_at": "OK, I",
+   "opts": [
+    "will",
+    "am going to"
+   ],
+   "opts_at": "Điền will",
+   "cmt_at": "Bình luận",
+   "answer": "will"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Tính Rồi Thì Going To!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Tính Rồi Thì Going To!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "date": "2027-01-04",
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 462.360 lượt xem"
+}

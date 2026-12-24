@@ -1,0 +1,140 @@
+{
+ "id": "2027-01-28",
+ "date": "2027-01-28",
+ "keyword": "cấu trúc nhờ vả trong tiếng anh",
+ "slug": "cau-truc-nho-va-trong-tieng-anh-have-something-done-short",
+ "title": "Cấu trúc nhờ vả trong tiếng Anh: I cut my hair là tự cắt tóc?",
+ "topic": "have + đồ vật + V3 để nói người khác làm giúp mình (I had my hair cut), khác I cut my hair là tự làm.",
+ "covered": "I cut my hair = tự cắt; I had my hair cut = nhờ/thuê người khác cắt; công thức have + món đồ + V3 (cut cột ba vẫn là cut); I had my bike repaired; câu đố giữa bài thuê thợ sơn nhà: We had our house painted (We painted our house = tự sơn); thân mật dùng get: I got my hair cut; I got a haircut; bẫy He had his wallet stolen = bị mất cắp, không phải nhờ; luyện nói I need to have my hair cut before Tet; câu đố cuối I had my phone ___ yesterday (repair/repaired).",
+ "sources": [
+  "London School of English blog “Causative have”: Ben cut his hair (tự cắt) khác Ben had his hair cut (nhờ người khác); văn nói có thể dùng get thay have https://www.londonschool.com/blog/causative-have-haircut/ (đã mở)",
+  "Test-English “Have something done”: have + object + past participle; Did you have your house painted?; dùng get khi thân mật; He had his wallet stolen in Piccadilly = bị mất ví https://test-english.com/explanation/b1-2/have-something-done/ (đã mở)",
+  "British Council English Online “How to use get and have in the causative”: nói “I cut my hair” khi thật ra muốn nói “I got my hair cut” https://englishonline.britishcouncil.org/blog/mini-english-lessons/how-to-use-get-and-have-in-the-causative/ (đã mở)",
+  "Berlitz “Get your hair cut”: cũng nói get a haircut https://jp.berlitz.com/wm/02/297.htm (đọc qua kết quả tìm kiếm)"
+ ],
+ "visual": {
+  "kit": "tiệm cắt tóc: cột xoay đỏ trắng xanh, gương, kéo, ghế",
+  "hook": "nghịch lý hài: khách ngồi ghế tiệm, soi gương thấy chính mình cầm kéo tự cắt tóc"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Cấu trúc nhờ vả trong tiếng Anh mà bỏ quên thì vui lắm: vừa ở tiệm tóc về, bạn khoe I cut my hair. Ai cũng tưởng bạn tự cầm kéo!",
+   "kw": "CẤU TRÚC NHỜ VẢ",
+   "kw_at": "Cấu trúc nhờ vả",
+   "shop_at": "tiệm tóc",
+   "sent": "I cut my hair.",
+   "bad_at": "I cut my hair",
+   "mirror_big_at": "tự cầm kéo"
+  },
+  {
+   "t": "fix",
+   "vo": "Thợ cắt cho bạn thì nói: I had my hair cut. Mình nhờ, người khác làm.",
+   "sent": "I had my hair cut.",
+   "vi": "Tôi (đi) cắt tóc: thợ cắt cho.",
+   "barber_at": "Thợ cắt",
+   "right_at": "I had my hair cut",
+   "hl_at": "người khác làm",
+   "src": "London School of English"
+  },
+  {
+   "t": "formula",
+   "vo": "Công thức ba mảnh: have, tới món đồ, tới động từ cột ba. Cut ở cột ba vẫn là cut, nên trông hơi lạ mắt.",
+   "parts": [
+    "have",
+    "món đồ",
+    "V3"
+   ],
+   "p1_at": "have, tới",
+   "p2_at": "món đồ",
+   "p3_at": "động từ cột ba",
+   "note": "cut · cut · cut",
+   "note_at": "Cut ở cột ba",
+   "src": "Test-English “Have something done”"
+  },
+  {
+   "t": "bike",
+   "vo": "Thử với xe đạp: I had my bike repaired. Thợ sửa xe, còn tay bạn vẫn sạch bong.",
+   "sent": "I had my bike repaired.",
+   "vi": "Tôi đem xe đạp đi sửa.",
+   "bike_at": "xe đạp",
+   "text_at": "I had my bike",
+   "clean_at": "sạch bong"
+  },
+  {
+   "t": "mini_quiz",
+   "vo": "Đố nhanh: sắp Tết, bạn thuê thợ sơn nhà. We painted our house, hay We had our house painted?",
+   "scene": "Thuê thợ sơn nhà đón Tết",
+   "opts": [
+    "We painted our house.",
+    "We had our house painted."
+   ],
+   "q_at": "Đố nhanh",
+   "a_at": "We painted our",
+   "b_at": "We had our house",
+   "answer": "We had our house painted."
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "We had our house painted! Còn We painted our house là cả nhà tự xắn tay cầm cọ đó.",
+   "sent": "We had our house painted.",
+   "vi": "Nhà tôi thuê thợ sơn.",
+   "right_at": "We had our house painted",
+   "other": "We painted our house. = tự sơn",
+   "other_at": "We painted our house"
+  },
+  {
+   "t": "casual",
+   "vo": "Nói thân mật thì đổi have thành get: I got my hair cut. Gọn hơn nữa: I got a haircut.",
+   "s1": "I got my hair cut.",
+   "s2": "I got a haircut.",
+   "swap_at": "have thành get",
+   "s1_at": "I got my hair cut",
+   "s2_at": "I got a haircut",
+   "src": "London School of English · Berlitz"
+  },
+  {
+   "t": "trap",
+   "vo": "Mà coi chừng! He had his wallet stolen đâu phải ông ấy nhờ trộm lấy ví. Câu này là ông ấy bị mất ví!",
+   "sent": "He had his wallet stolen.",
+   "vi": "Ông ấy bị trộm mất ví.",
+   "text_at": "He had his wallet",
+   "wrong_at": "nhờ trộm",
+   "right_at": "bị mất ví",
+   "src": "Test-English “Have something done”"
+  },
+  {
+   "t": "practice",
+   "vo": "Nói theo mình nha: I need to have my hair cut before Tet.",
+   "sent": "I need to have my hair cut before Tet.",
+   "vi": "Tôi cần đi cắt tóc trước Tết.",
+   "sent_at": "I need to have",
+   "tet_at": "before Tet"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Đố bạn: I had my phone chỗ trống yesterday. Điền repair hay repaired? Bình luận đáp án nha!",
+   "sent": "I had my phone ____ yesterday.",
+   "vi": "Hôm qua tôi đem điện thoại đi sửa.",
+   "opts": [
+    "repair",
+    "repaired"
+   ],
+   "answer": "repaired",
+   "q_at": "Đố bạn",
+   "opts_at": "Điền repair",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Have Cộng Món Đồ Cộng Cột Ba!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Have Cộng Món Đồ Cộng Cột Ba!",
+   "end_at": "Học Tiếng Anh Không Khó",
+   "big_at": "Have Cộng"
+  }
+ ],
+ "demand": "Có trong gợi ý YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 67.718 lượt xem"
+}

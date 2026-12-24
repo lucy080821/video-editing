@@ -1,0 +1,140 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../node_modules/@fontsource/be-vietnam-pro/700.css"><link rel="stylesheet" href="../../node_modules/@fontsource/be-vietnam-pro/800.css"><link rel="stylesheet" href="../../node_modules/@fontsource/lexend/800.css">
+<link rel="stylesheet" href="../../shared/base.css"><style>
+:root{--subbg:rgba(23,21,59,.96);--subfg:#fff;--subon:#ffd84d;--srcbg:#17153b;--srcfg:#fff}
+#stage{font-family:'Be Vietnam Pro';font-weight:800;color:#17153b}#sub span.box{border-radius:30px;border:5px solid #8f7bff}
+.L{font-family:'Lexend';font-weight:800;letter-spacing:-.02em}.c{left:0;right:0;text-align:center}
+.win{background:#fff;border:7px solid #17153b;border-radius:34px;overflow:hidden;box-shadow:14px 16px 0 #17153b66}
+.tile{border:7px solid #17153b;border-radius:34px;overflow:hidden}
+.b{border:7px solid #17153b;border-radius:44px;text-align:center;padding:16px 20px 24px}
+.pill{display:inline-block;border:7px solid #17153b;border-radius:70px;padding:6px 44px 14px;white-space:nowrap;box-shadow:8px 10px 0 #17153b66}
+.gap{display:inline-block;width:3.1em;height:.92em;border:8px dashed #5b3df5;border-radius:22px;vertical-align:-.12em;background:#efeaff}
+.w{opacity:.25}</style></head>
+<body><div id="stage"><div id="layers"></div><img id="logo" src="../../logo.png"><div id="src" style="display:none"></div><div id="sub"></div></div>
+<script src="../../shared/engine.js"></script><script src="art.js"></script><script>
+window.TR=['mo','tiles','minim','swipe','doors','tiles','slide','doors','zoom','minim','tiles'];
+window.TRX={mo:s=>{}, // cảnh đầu hiện ngay ở t=0
+ tiles:(s,e)=>{if(e>.98)return;let d='';for(let y=0;y<4;y++)for(let x=0;x<2;x++){const q=clamp(e*1.7-(x+y)*.17),w=540*q,h=480*q;d+=`M${x*540+270-w/2} ${y*480+240-h/2}h${w}v${h}h${-w}z`}s.clipPath=`path('${d}')`},
+ minim:(s,e)=>{s.transformOrigin='50% 88%';s.transform=`scale(${.06+.94*e},${.02+.98*e*e})`;s.opacity=Math.min(1,e*4)},
+ doors:(s,e)=>{if(e<.99)s.clipPath=`inset(0 ${50-50*e}% 0 ${50-50*e}%)`},
+ swipe:(s,e)=>{if(e<.99)s.clipPath=`polygon(0 0,${e*140}% 0,${e*140-40}% 100%,0 100%)`}};
+const full=(o,h)=>add(o,`<svg width="1080" height="1920" viewBox="0 0 1080 1920" style="display:block">${h}</svg>`,'left:0;top:0');
+const bob=(o,e,a=2,f=2,ph=0)=>{o.ticks.push(lt=>e.style.rotate=`${Math.sin(lt*f+ph)*a}deg`);return e};
+const flo=(o,e,a=8,f=2.2,ph=0)=>{o.ticks.push(lt=>e.style.translate=`0 ${Math.sin(lt*f+ph)*a}px`);return e};
+const vis=(o,e,a,b)=>{o.ticks.push(lt=>e.style.visibility=lt>=a&&(b==null||lt<b)?'':'hidden');return e};
+const rise=(o,e,t,dy=420,dx=0)=>{o.ticks.push(lt=>{const p=clamp((lt-t)/.5),q=p<=0?0:back(p);e.style.opacity=clamp(p*5);e.style.translate=`${(1-q)*dx}px ${(1-q)*dy}px`;e.style.scale=.4+.6*q});return e};
+const talk=(o,e,a=0,b=99)=>{const k=e.querySelector('.tk');k&&o.ticks.push(lt=>k.style.transform=`scaleY(${lt>a&&lt<b?.3+.8*Math.abs(Math.sin(lt*11)):.25})`);return e};
+function desk(o,a,b,c){const v=full(o,`<defs><linearGradient id="d${o.sc.i}" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#d${o.sc.i})"/><g class="bb" fill="${c}" opacity=".5"><circle cx="90" cy="300" r="240"/><circle cx="1040" cy="900" r="310"/><circle cx="140" cy="1400" r="260"/></g><rect width="1080" height="72" fill="${INK}"/><circle cx="50" cy="36" r="13" fill="${BAD}"/><circle cx="92" cy="36" r="13" fill="${YEL}"/><circle cx="134" cy="36" r="13" fill="#43d39e"/><g fill="#fff"><rect x="900" y="24" width="70" height="26" rx="7"/><rect x="973" y="31" width="7" height="12"/><path d="M1005 48 v-8 h9 v8z M1019 48 v-16 h9 v16z M1033 48 v-26 h9 v26z"/></g>`+keys());
+ const bb=v.querySelector('.bb').children,ky=v.querySelectorAll('.ky');o.ticks.push(lt=>{[...bb].forEach((e,i)=>e.style.transform=`translate(${Math.sin(lt*.7+i*2)*40}px,${Math.cos(lt*.6+i)*30}px)`);const n=Math.floor(lt*5);ky.forEach((e,i)=>e.setAttribute('fill',(i*7+n*13)%44<2?YEL:'#2b2a52'))})}
+const tile=(o,x,y,w,h,bg,a,aw=Math.min(w,h)*.95)=>{const e=add(o,`<div class="fg" style="position:absolute;left:${(w-14-aw)/2}px;bottom:-14px;transform-origin:50% 100%">${a}</div>`,`left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${bg}`,'tile');e.fg=e.querySelector('.fg');return e};
+const bub=(o,h,x,y,w,bg,c,st='')=>add(o,h,`left:${x}px;top:${y}px;width:${w}px;background:${bg};color:${c};${st}`,'b L');
+const lab=(o,t,bg=YEL)=>{const e=add(o,`<span class="pill L" style="background:${bg};font-size:76px;line-height:1.2">${t}</span>`,'top:280px','c');o.A(e,'left',.05,.4);return e};
+const wave=(o,x,y,n,gap,h,col,f=9)=>{const e=add(o,Array.from({length:n},(_,i)=>`<i style="position:absolute;left:${i*gap}px;top:0;width:${gap*.58}px;height:${h}px;border-radius:20px;background:${col}"></i>`).join(''),`left:${x}px;top:${y}px`);const c=[...e.children];o.ticks.push(lt=>c.forEach((k,i)=>k.style.transform=`scaleY(${.14+.8*Math.abs(Math.sin(lt*f+i*1.7)*Math.sin(i*.6+lt*2))})`));return e};
+const wsp=a=>a.map(l=>l.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ')).join('<br>');
+function kar(o,e,f){const w=[...e.querySelectorAll('.w')];o.ticks.push(lt=>w.forEach((x,i)=>x.style.opacity=.25+.75*clamp((lt-f(i,w.length))/.2)))}
+const at=(o,w,n=0)=>{const l=TL.cues.flatMap(c=>c.w).filter(x=>x[1]>=o.sc.start+n&&x[1]<o.sc.end&&x[0].toLowerCase().startsWith(w));return l[0]?l[0][1]-o.sc.start:0};
+const glove=`<svg width="190" viewBox="0 0 200 180"><path d="M50 170 Q10 130 22 84 Q30 62 46 80 L42 34 Q50 10 68 32 L76 74 L82 18 Q96 -2 108 20 L108 72 L122 26 Q140 10 146 34 L140 84 Q170 60 180 82 Q176 150 130 172Z" fill="#b5652c" stroke="${INK}" stroke-width="7"/><circle cx="102" cy="104" r="32" fill="#fff" stroke="${INK}" stroke-width="6"/><path d="M82 84 Q98 104 84 126 M122 84 Q106 104 120 126" stroke="${BAD}" stroke-width="5" fill="none"/></svg>`;
+const ear=`<svg width="190" viewBox="0 0 200 180"><path d="M60 100 Q40 14 108 12 Q176 16 168 84 Q162 116 136 130 Q134 172 98 168 Q74 164 76 138" fill="#ffcf9f" stroke="${INK}" stroke-width="8" stroke-linecap="round"/><path d="M88 92 Q80 42 114 42 Q146 48 136 84 Q128 100 112 106" fill="none" stroke="${INK}" stroke-width="8" stroke-linecap="round"/><path d="M36 60 Q22 90 36 120 M14 44 Q-8 90 14 136" fill="none" stroke="${OK}" stroke-width="11" stroke-linecap="round"/></svg>`;
+const cal=(d,on)=>`<div style="height:84px;background:${BAD};border-bottom:7px solid ${INK};display:flex;justify-content:space-around;align-items:center">${[0,1,2,3].map(()=>`<i style="width:26px;height:26px;border-radius:50%;background:${INK}"></i>`).join('')}</div><div style="display:flex;height:calc(100% - 84px)">${d.map((t,i)=>`<div class="L" style="flex:1;border-left:${i?6:0}px solid #17153b22;text-align:center;font-size:60px;padding-top:22px;color:${on.includes(i)?BAD:INK};background:${on.includes(i)?'#fff0c2':'#fff'}">${t}</div>`).join('')}</div>`;
+
+B.hook=o=>{const s=o.sc.scene;desk(o,'#7a5cff','#3b1fb8','#a893ff');
+ const T=add(o,`<div class="L" style="font-size:158px;line-height:1.08;color:#fff;text-shadow:8px 9px 0 ${INK}">HỌP BẰNG</div><div class="L" style="font-size:154px;line-height:1.12;margin-top:16px;color:${YEL};text-shadow:8px 9px 0 ${INK}">TIẾNG ANH</div>`,'top:262px','c');flo(o,T,4,2);
+ const a=talk(o,tile(o,50,640,350,310,MIN,av(290,{...ANNA,m:'talk'}))),b=talk(o,tile(o,50,970,350,310,'#ffd9c7',av(290,{...BOSS,m:'talk'})),1);bob(o,a.fg,3,4);bob(o,b.fg,3,3.4,1);
+ [['smile','ok',0,s.lost_at],['flat','dizzy',s.lost_at,s.big_at],['smile','happy',s.big_at,s.stamp_at],['o','wide',s.stamp_at,99]].forEach(([m,e,t0,t1],i)=>{const m1=tile(o,420,640,610,640,'#cfe0ff',av(560,{...MINH,m,e}));vis(o,m1,t0,t1);
+  o.ticks.push(lt=>m1.fg.style.translate=`0 ${i==2?Math.abs(Math.sin((lt-s.big_at)*8))*56:Math.sin(lt*2)*6}px`);if(i==3)m1.fg.style.bottom='130px'});
+ const wv=wave(o,75,880,9,34,60,'#fff',8);vis(o,wv,0,s.stamp_at);const wv2=wave(o,75,1210,9,34,60,'#fff',7);vis(o,wv2,0,s.stamp_at);
+ [[450,690,130],[900,670,170],[930,900,110],[440,880,100]].forEach(([x,y,f],i)=>{const q=add(o,'?',`left:${x}px;top:${y}px;font-size:${f}px;line-height:1.1;color:${VIO}`,'L deco');o.A(q,'pop',s.lost_at+i*.12,.35);vis(o,q,0,s.big_at);bob(o,q,16,5,i)});
+ const y=bub(o,'Yes, yes!',440,655,570,'#fff',INK,'font-size:104px;line-height:1.1;z-index:4');o.A(y,'pop',s.big_at,.3);bob(o,y,3,10);vis(o,y,0,s.stamp_at);
+ const c=add(o,cal(['T5','T6','T7','CN'],[2,3]),'left:50px;top:900px;width:980px;height:380px;z-index:5','win');o.A(c,'up',s.stamp_at-.5,.4);
+ const st=add(o,`<div class="L" style="border:12px solid ${BAD};border-radius:20px;background:#fffffff0;color:${BAD};font-size:92px;line-height:1.1;padding:10px 0 20px;text-align:center;rotate:-3deg">${s.stamp}</div>`,'left:80px;top:1090px;width:920px;z-index:6');o.A(st,'pop',s.stamp_at,.35);shake(o,s.stamp_at+.1);
+};
+B.rescue=o=>{const s=o.sc.scene;desk(o,'#36c5b5','#127a86','#8df0dd');
+ const h=add(o,`<div class="L" style="font-size:110px;line-height:1.14;color:#fff;text-shadow:7px 8px 0 ${INK}">Không nghe kịp?<br><span style="color:${YEL}">Không sao!</span></div>`,'top:270px','c');o.A(h,'pop',s.calm_at-.1,.35);
+ const t=tile(o,50,560,980,720,'#ffe9a8',av(640,{...MINH,e:'happy'}));o.A(t,'up',.1,.4);bob(o,t.fg,2.5,2.6);o.ticks.push(lt=>{const p=eo(clamp((lt-s.big_at+.1)/.35));t.fg.style.scale=1-.42*p;t.fg.style.translate=`0 ${-345*p}px`});
+ const cup=add(o,`<svg width="210" viewBox="0 0 120 130" style="overflow:visible"><g class="s" stroke="${INK}" stroke-width="6" fill="none" stroke-linecap="round" opacity=".5"><path d="M40 40 q-12 -14 0 -26 t0 -24 M66 40 q-12 -14 0 -26 t0 -24"/></g><path d="M14 50 H92 V96 Q92 124 64 124 H42 Q14 124 14 96Z" fill="#fff" stroke="${INK}" stroke-width="6"/><path d="M92 62 Q118 60 114 82 Q110 100 90 98" fill="none" stroke="${INK}" stroke-width="7"/></svg>`,'left:790px;top:960px');flo(o,cup,10,3);vis(o,cup,0,s.big_at);
+ const bn=add(o,`<div class="L" style="background:${VIO};color:#fff;border:8px solid ${INK};border-radius:40px;font-size:108px;line-height:1.1;padding:10px 0 24px">3 CÂU CỨU BẠN</div>`,'left:50px;top:850px;width:980px;text-align:center;z-index:3');o.A(bn,'slam',s.big_at,.35);shake(o,s.big_at+.15);
+ [1,2,3].forEach((n,i)=>{const e=add(o,buoy(238,n),`left:${86+i*335}px;top:${1020+(i%2)*8}px;z-index:4`);o.ticks.push(lt=>{const p=clamp((lt-s.big_at-.1-i*.15)/.5);e.style.opacity=p>0?1:0;e.style.translate=`0 ${(1-back(p))*-900}px`;e.style.rotate=`${Math.sin(lt*3+i)*10}deg`})});
+};
+B.again=o=>{const s=o.sc.scene;desk(o,'#ff9d6e','#f2607a','#ffd0a8');lab(o,s.label);
+ // trước khi có câu: người nói, chữ bay qua tai
+ const a=talk(o,tile(o,50,420,480,470,MIN,av(430,{...ANNA,m:'talk'}))),b=tile(o,550,420,480,470,'#cfe0ff',av(430,{...MINH,m:'flat',e:'wide'}));[a,b].forEach((e,i)=>{o.A(e,i?'right':'left',.15,.4);vis(o,e,0,s.en_at+.1);bob(o,e.fg,3,4,i)});
+ const e1=bub(o,`Sorry, I didn't<br><span id="ct">catch</span> that.`,50,408,900,'#fff',INK,'font-size:98px;line-height:1.12;border-bottom-left-radius:6px;z-index:3');rise(o,e1,s.en_at,300);
+ const ct=e1.querySelector('#ct');ct.style.cssText='border-radius:16px;padding:0 10px';o.ticks.push(lt=>{ct.style.background=lt>s.hl_at?YEL:'';ct.style.color=lt>s.hl_at?OK:''});
+ const e2=bub(o,'Could you say that<br><span style="color:#ffd84d">again</span>, please?',110,680,920,VIO,'#fff','font-size:88px;line-height:1.14;border-bottom-right-radius:6px;z-index:3');rise(o,e2,s.en2_at,300);
+ const m=tile(o,50,930,980,350,'#cfe0ff',av(360,{...MINH,m:'talk'}));talk(o,m,s.en_at);o.A(m,'up',.3,.4);bob(o,m.fg,3,3);vis(o,m,0,s.hl_at);
+ const w1=wave(o,90,1050,6,44,120,VIO),w2=wave(o,750,1050,6,44,120,VIO);[w1,w2].forEach(w=>vis(o,w,.7,s.hl_at));
+ const n=add(o,`<div class="L" style="background:${INK};color:${YEL};font-size:66px;line-height:1.2;text-align:center;padding:4px 0 12px">catch <span style="font:800 56px 'Be Vietnam Pro';letter-spacing:0;color:#fff">/kætʃ/</span></div><div style="display:flex">${[[glove,'✗ bắt',BAD,'#ffe3e6'],[ear,'✓ nghe kịp',OK,'#dcf8ec']].map(([g,t,c,b],i)=>`<div class="hf" style="flex:${i?1.35:1};background:${b};display:flex;flex-direction:column;align-items:center;padding-top:8px;height:258px">${g.replace('190','158')}<div class="L" style="font-size:68px;line-height:1.2;color:${c}">${t}</div></div>`).join('')}</div>`,'left:50px;top:930px;width:980px;height:350px;z-index:4','win');o.A(n,'flip',s.hl_at,.45);
+ const hf=n.querySelectorAll('.hf'),k=at(o,'nghe',s.hl_at);hf.forEach((e,i)=>o.ticks.push(lt=>{e.style.opacity=i?clamp((lt-k)/.25)*.88+.12:1;e.firstChild.style.rotate=`${Math.sin(lt*6+i)*5}deg`}));
+};
+B.slowly=o=>{const s=o.sc.scene;desk(o,'#1b2a6b','#0e1440','#3750b8');lab(o,s.label,'#7af0c8');const T=s.text_at;
+ const p=add(o,'','left:50px;top:410px;width:980px;height:330px;background:#0b1030','win');
+ const g=add(o,Array.from({length:60},(_,i)=>`<i style="position:absolute;top:0;width:12px;height:170px;border-radius:8px;background:${['#7af0c8','#8f7bff',YEL][i%3]}"></i>`).join(''),'left:70px;top:435px;width:940px;height:180px;overflow:hidden');const gc=[...g.children];
+ const sl=k=>eo(clamp((k-T-.9)/1.2));o.ticks.push(lt=>{const q=sl(lt),gap=17+q*22;gc.forEach((e,i)=>{e.style.left=((i*gap-lt*(260-200*q))%(60*gap)+60*gap)%(60*gap)+'px';e.style.transform=`scaleY(${.12+.85*Math.abs(Math.sin(i*1.9)*Math.cos(i*.7))})`})});
+ add(o,'','left:200px;top:672px;width:680px;height:18px;border-radius:10px;background:#fff');const kn=add(o,'','left:0;top:648px;width:66px;height:66px;border-radius:50%;background:#ffd84d;border:7px solid #fff');o.ticks.push(lt=>kn.style.left=800-sl(lt)*580+'px');
+ add(o,'🐢','left:90px;top:630px;font-size:84px;line-height:1.1','deco');add(o,'🐇','left:900px;top:630px;font-size:84px;line-height:1.1;scale:-1 1','deco');
+ const rn=add(o,`<div style="font-size:300px;line-height:1.1">🐇</div>`,'left:0;top:800px','deco');o.ticks.push(lt=>{rn.style.transform=`translate(${1000-lt*900}px,${-Math.abs(Math.sin(lt*12))*90}px)`});vis(o,rn,0,T);
+ const m=tile(o,300,770,480,500,'#cfe0ff',av(440,{...MINH,m:'flat',e:'dizzy'}));vis(o,m,.35,T+.05);bob(o,m.fg,5,6);o.A(m,'pop',.35,.35);
+ const e=bub(o,`Could you repeat<br>that <span style="background:${YEL};border-radius:18px;padding:0 14px">more slowly</span>,<br>please?`,50,765,980,'#fff',INK,'font-size:100px;line-height:1.18');rise(o,e,T,350);
+ const v=add(o,`<div style="background:#7af0c8;border:7px solid ${INK};border-radius:30px;text-align:center;font-size:50px;line-height:1.25;padding:8px 0 14px;white-space:nowrap">Bạn nhắc lại chậm hơn được không?</div>`,'left:50px;top:1175px;width:980px');o.A(v,'up',s.vi_at,.4);
+};
+const opt=(o,i,t,y,fs=94)=>{const e=add(o,`<div style="display:flex;align-items:center;gap:28px;padding:18px 26px 24px"><b class="L" style="flex:none;width:112px;height:112px;border-radius:50%;background:${i?'#ff7a45':VIO};color:#fff;font-size:72px;line-height:106px;text-align:center">${'AB'[i]}</b><span class="L" style="font-size:${fs}px;line-height:1.12">Please speak<br>${t.slice(13)}</span></div>`,`left:50px;top:${y}px;width:980px`,'win');return e};
+B.miniquiz=o=>{const s=o.sc.scene;desk(o,'#ffcf3f','#ff9a3d','#fff0a8');lab(o,'ĐỐ NHANH!','#fff');
+ [[ANNA,MIN],[MINH,'#cfe0ff'],[MAYA,'#ffd3e2']].forEach(([a,bg],i)=>{const t=tile(o,50+i*335,415,310,270,bg,av(250,a));o.A(t,'pop',.15+i*.15,.35);bob(o,t.fg,4,4,i);const h=add(o,'✋',`left:${270+i*335}px;top:430px;font-size:74px;line-height:1.1`,'deco');o.A(h,'pop',1+i*.2,.3);bob(o,h,14,7,i)});
+ const w=bub(o,'Câu nào chuẩn?',50,770,980,VIO,'#fff','font-size:112px;line-height:1.2;padding:120px 0 140px');o.A(w,'up',.4,.4);vis(o,w,0,s.opts_at);
+ const k=at(o,'hay');s.opts.forEach((t,i)=>{const e=opt(o,i,t,715+i*285);o.A(e,i?'right':'left',i?k:s.opts_at,.4);bob(o,e,.6,3,i)});
+};
+B.minianswer=o=>{const s=o.sc.scene,R=s.right_at;desk(o,'#ffcf3f','#ff9a3d','#fff0a8');
+ ['Please speak more slow.','Please speak more slowly.'].forEach((t,i)=>{const e=opt(o,i,t,285+i*255,84);vis(o,e,0,R)});
+ const r=add(o,`<svg width="460" viewBox="0 0 230 230"><circle cx="115" cy="115" r="106" fill="${INK}"/><circle cx="115" cy="115" r="90" fill="none" stroke="#fff3" stroke-width="16"/><circle class="rg" cx="115" cy="115" r="90" fill="none" stroke="${YEL}" stroke-width="16" stroke-linecap="round" pathLength="1" stroke-dasharray="1" transform="rotate(-90 115 115)"/></svg><div class="L nn" style="position:absolute;inset:0;text-align:center;font-size:270px;line-height:440px;color:#fff"></div>`,'left:310px;top:810px');vis(o,r,0,R);const rg=r.querySelector('.rg'),nn=r.querySelector('.nn');
+ o.ticks.push(lt=>{const k=clamp(Math.floor(lt-.4),0,2),f=clamp(lt-.4-k);nn.textContent=3-k;nn.style.scale=1+.45*Math.max(0,1-f*4);rg.setAttribute('stroke-dashoffset',f)});
+ const big=add(o,`<div class="L" style="text-align:center;color:#fff"><div style="font-size:100px;line-height:1.2">speak more</div><div style="font-size:158px;line-height:1.1;color:${YEL}">SLOWLY ✓</div></div>`,`left:50px;top:285px;width:980px;background:${OK};padding:14px 0 30px`,'win');o.A(big,'flip',R,.45);
+ const V=at(o,'speak',R),H=s.hl_at;
+ const pc=(t,l,bg,x,d)=>add(o,`<svg width="520" height="300" viewBox="0 0 520 300" style="position:absolute;left:0;top:0;overflow:visible"><path d="${d}" fill="${bg}" stroke="${INK}" stroke-width="8" stroke-linejoin="round"/></svg><div class="L" style="position:absolute;left:${x<200?0:60}px;top:34px;width:440px;text-align:center;font-size:112px;line-height:1.1;color:#fff">${t}</div><div style="position:absolute;left:${x<200?10:70}px;top:178px;width:430px;text-align:center;font-size:62px;line-height:1.2;color:#fff">${l}</div>`,`left:${x}px;top:690px;width:520px;height:300px`);
+ const p1=pc('speak','động từ',VIO,50,'M4 4 H440 V104 Q500 86 500 150 Q500 214 440 196 V296 H4Z'),p2=pc('slowly','trạng từ','#d9480f',530,'M4 4 H496 V296 H4 V196 Q64 214 64 150 Q64 86 4 104Z');p2.style.left='530px';p2.style.zIndex=0;p1.style.zIndex=1;p1.style.left='46px';p2.style.left='486px';p2.firstChild.style.width='540px';
+ o.A(p1,'left',V,.4);o.ticks.push(lt=>{const q=back(clamp((lt-H)/.4)),p=clamp((lt-V-1.2)/.3);p2.style.opacity=lt<H?p*.95:1;p2.style.translate=`${lt<H?46+Math.sin(lt*6)*6:(1-q)*46}px ${lt<H?30:(1-q)*30}px`;p2.style.rotate=`${lt<H?6:(1-q)*6}deg`});shake(o,H+.2);
+ const tl=tile(o,50,1015,980,265,'#cfe0ff',av(270,{...MINH,m:'talk'}));vis(o,tl,R);o.A(tl,'up',R+.3,.4);talk(o,tl,R);const w1=wave(o,90,1080,7,44,130,VIO,2.5),w2=wave(o,690,1080,7,44,130,VIO,2.5);[w1,w2].forEach(w=>vis(o,w,R+.6));
+ const wy=add(o,'🐢','left:470px;top:720px;font-size:230px;line-height:1.1','deco');vis(o,wy,R+.2,V);flo(o,wy,16,4);
+};
+B.confirm=o=>{const s=o.sc.scene;desk(o,'#6ad7a8','#1c9a8a','#c4ffe0');lab(o,s.label,'#fff');const T=s.text_at;
+ const a=tile(o,50,410,480,420,'#ffd9c7',av(400,{...BOSS,m:'talk'})),b=tile(o,550,410,480,420,'#cfe0ff',av(400,{...MINH,m:'smile'}));talk(o,a);[a,b].forEach((e,i)=>{o.A(e,'pop',.2+i*.15,.35);vis(o,e,0,T+.1);bob(o,e.fg,3,3.5,i)});
+ const e=bub(o,`Do you mean<br>the <span style="color:${VIO}">deadline</span><br>is <span style="color:${BAD}">Friday</span>?`,50,410,980,'#fff',INK,'font-size:108px;line-height:1.14;border-bottom-left-radius:6px;z-index:3');rise(o,e,T,350);
+ const c=add(o,cal(['T2','T3','T4','T5','T6','T7'],[4]),'left:50px;top:850px;width:980px;height:290px','win');o.A(c,'up',.4,.45);const F=at(o,'friday');
+ const rg=add(o,`<svg width="240" height="240" viewBox="0 0 240 240" style="overflow:visible"><path d="M190 40 C110 -4 22 46 24 122 C26 206 130 236 190 190 C240 146 220 40 120 28" fill="none" stroke="${BAD}" stroke-width="15" stroke-linecap="round"/></svg>`,'left:643px;top:920px;z-index:4');o.A(rg.querySelector('path'),'draw',F,.5);
+ const bl=add(o,'⏰','left:718px;top:1032px;font-size:84px;line-height:1.1;z-index:3','deco');o.A(bl,'pop',F+.3,.3);bob(o,bl,14,14);
+ const v=add(o,`<div style="background:${YEL};border:7px solid ${INK};border-radius:30px;text-align:center;font-size:54px;line-height:1.25;padding:10px 0 18px;white-space:nowrap">Ý bạn là hạn chót vào thứ sáu?</div>`,'left:50px;top:1160px;width:980px');o.A(v,'up',s.vi_at,.4);
+};
+B.whattrap=o=>{const s=o.sc.scene;desk(o,'#ff5d6c','#a3123a','#ff9aa0');const G=s.good_at-.35;
+ const t=tile(o,50,285,980,995,'#ffd0d4','');const f1=add(o,av(700,{...BOSS,m:'smile'}),'left:190px;top:560px;height:713px;overflow:hidden'),f2=add(o,av(700,{...BOSS,m:'sad',e:'angry'}),'left:190px;top:560px;height:713px;overflow:hidden');vis(o,f1,0,s.bad_at+.25);vis(o,f2,s.bad_at+.25,G+.3);bob(o,f1,1.5,3);o.ticks.push(lt=>f2.style.translate=`${Math.sin(lt*38)*5}px 0`);
+ const h=add(o,`<span class="pill L" style="background:${YEL};font-size:100px;line-height:1.15">⚠ BẪY NÈ!</span>`,'top:330px;z-index:3','c');o.A(h,'slam',.02,.3);vis(o,h,0,s.bad_at);
+ const w=add(o,`<svg width="940" height="330" viewBox="0 0 940 330" style="position:absolute;left:0;top:0"><path d="M30 60 L120 78 L150 14 L260 62 L340 8 L430 56 L540 6 L610 58 L720 12 L770 72 L910 44 L868 140 L930 190 L856 226 L890 306 L740 268 L660 322 L560 270 L460 324 L380 270 L250 320 L210 264 L60 300 L88 220 L12 170 L84 136Z" fill="${BAD}" stroke="${INK}" stroke-width="9"/></svg><div class="L" style="position:absolute;left:0;right:0;top:66px;text-align:center;font-size:166px;line-height:1.1;color:#fff">✗ What?</div>`,'left:70px;top:290px;width:940px;height:330px;z-index:4');o.A(w,'pop',s.bad_at,.3);shake(o,s.bad_at+.05);shake(o,s.bad_at+.6);
+ const cr=add(o,`<svg width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M540 640 L480 800 L560 900 L430 1060 L500 1200 L400 1440 M480 800 L300 760 L180 860 L40 820 M560 900 L720 860 L820 980 L1060 930 M430 1060 L280 1120 L200 1300 M560 900 L700 1080 L680 1260 L860 1500" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></svg>`,'left:0;top:0;z-index:2');const cp=cr.querySelector('path');vis(o,cr,s.bad_at+.1,G+.4);o.ticks.push(lt=>cp.setAttribute('stroke-dashoffset',1-clamp((lt-s.bad_at-.1)/.35)));
+ const cl=add(o,`<div class="L" style="background:#fff;border:7px solid ${INK};border-radius:30px;color:${BAD};font-size:84px;line-height:1.15;padding:6px 0 20px;text-align:center">nghe cộc lốc</div>`,'left:200px;top:630px;width:680px;z-index:5');o.A(cl,'stamp',at(o,'cộc'),.35);
+ const g=add(o,`<div style="position:absolute;left:-14px;bottom:-10px">${av(430,{...MINH,e:'happy',m:'smile'})}</div>`,`left:50px;top:785px;width:980px;height:495px;background:#c9f5e3;z-index:6`,'tile');o.A(g,'up',G,.4);bob(o,g.firstElementChild,2,3);
+ const so=add(o,`✓ Sorry?`,`left:420px;top:1090px;width:590px;text-align:center;font-size:116px;line-height:1.2;color:${OK};z-index:7`,'L');o.A(so,'pop',s.good_at,.35);
+ const up=add(o,`<svg width="540" height="270" viewBox="0 0 540 270" style="overflow:visible"><path class="u" d="M20 240 Q240 250 340 160 T480 40" fill="none" stroke="${OK}" stroke-width="26" stroke-linecap="round"/><path class="v" d="M400 36 L488 26 L500 116" fill="none" stroke="${OK}" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></svg>`,'left:460px;top:815px;z-index:7');const U=s.up_at-.15;o.A(up.querySelector('.u'),'draw',U,.4);o.A(up.querySelector('.v'),'draw',U+.3,.2);vis(o,up,U);
+};
+const PR=[["Sorry, I didn't",'catch that.'],['Could you say','that again, please?']];
+const pcard=(o,y)=>add(o,`<div class="L" style="font-size:101px;line-height:1.2;text-align:center;padding:22px 0 34px">${wsp(PR[0])}<br><span style="color:${VIO};font-size:96px">${wsp(PR[1])}</span></div>`,`left:50px;top:${y}px;width:980px`,'win');
+const ctrl=(o,y,on)=>{const e=add(o,[[camI(94),'#3b3870'],['',''],[`<svg width="94" viewBox="0 0 100 100"><path d="M10 62 Q50 24 90 62 L76 78 L62 66 V54 Q50 50 38 54 V66 L24 78Z" fill="#fff"/></svg>`,BAD]].map(([h,c],i)=>i==1?'<div class="mc" style="position:relative;width:250px;height:250px;border-radius:50%;border:10px solid #fff"></div>':`<div style="width:160px;height:160px;border-radius:50%;background:${c};padding:33px;margin-top:45px">${h}</div>`).join(''),`left:190px;top:${y}px;width:700px;display:flex;justify-content:space-between`);const m=e.querySelector('.mc');m.innerHTML=`<div style="position:absolute;inset:0;padding:42px">${micI(146,1)}</div><div style="position:absolute;inset:0;padding:42px">${micI(146,0)}</div>`;o.ticks.push(lt=>{const k=lt>on;m.style.background=k?OK:'#55527f';m.children[0].style.opacity=k?0:1;m.children[1].style.opacity=k?1:0;m.style.scale=k?1+.07*Math.sin(lt*8)+.3*Math.max(0,1-(lt-on)*4):1});return e};
+B.practice=o=>{const s=o.sc.scene;desk(o,'#5b3df5','#2a1a86','#8f7bff');
+ const h=add(o,`<span class="pill L" style="background:${YEL};font-size:80px;line-height:1.15">BẬT MIC, ĐỌC THEO!</span>`,'top:285px','c');o.A(h,'down',s.mic_at,.35);
+ const c=pcard(o,435);o.A(c,'pop',.1,.4);const S=at(o,'sorry')+o.sc.start-.03,t=TL.cues.flatMap(c=>c.w).filter(w=>w[1]>=S).map(w=>w[1]-o.sc.start);kar(o,c,i=>t[i]);
+ ctrl(o,1015,.55);
+};
+B.quiz=o=>{const s=o.sc.scene,Z=s.pause_before;desk(o,'#5b3df5','#2a1a86','#8f7bff');
+ const h=add(o,`<span class="pill L" style="background:#7af0c8;font-size:84px;line-height:1.15">ĐẾN LƯỢT BẠN!</span>`,'top:285px','c');vis(o,h,0,Z);bob(o,h,2,5);
+ const c=pcard(o,435);vis(o,c,0,Z);kar(o,c,(i,n)=>.35+i*2.7/n);const cc=ctrl(o,1015,-1);vis(o,cc,0,Z);const wv=wave(o,60,1080,26,38,130,YEL);wv.style.zIndex=0;cc.style.zIndex=1;vis(o,wv,0,Z);[...cc.children].forEach((e,i)=>{if(i!=1)e.style.visibility='hidden'});
+ const k=add(o,`<span class="pill L" style="background:${YEL};font-size:88px;line-height:1.15">CÂU CUỐI</span>`,'top:280px','c');vis(o,k,Z);o.A(k,'slam',Z,.35);
+ const q=bub(o,`Sorry, I didn't<br><span class="gap"></span> that.`,50,430,980,'#fff',INK,'font-size:118px;line-height:1.2;padding:16px 10px 34px');vis(o,q,Z);rise(o,q,Z+.1,400);
+ const m=tile(o,50,790,980,490,'#cfe0ff',av(480,{...MINH,m:'flat'}));vis(o,m,Z,s.opts_at);o.A(m,'up',Z+.1,.4);bob(o,m.fg,4,2.5);
+ [[130,860],[810,850]].forEach(([x,y],i)=>{const e=add(o,'?',`left:${x}px;top:${y}px;font-size:230px;line-height:1.1;color:${VIO}`,'L deco');vis(o,e,Z,s.opts_at);bob(o,e,12,4,i)});
+ s.opts.forEach((t,i)=>{const e=add(o,`<div class="L" style="background:${i?'#d9480f':VIO};color:#fff;border:8px solid ${INK};border-radius:44px;font-size:114px;line-height:1.15;padding:80px 0 98px;text-align:center;box-shadow:9px 11px 0 #17153b66">${t}</div>`,`left:${i?550:50}px;top:790px;width:480px;z-index:3`);o.A(e,'pop',i?at(o,'hay',s.opts_at):s.opts_at,.35);flo(o,e,9,4,i*2)});
+ const b=add(o,`<span class="pill" style="background:#fff;font-size:74px;line-height:1.2">💬 Bình luận đáp án!</span>`,'top:1140px;z-index:4','c');o.A(b,'pop',s.cmt_at-.15,.35);bob(o,b,2,6);
+};
+B.cta=o=>{const s=o.sc.scene;desk(o,'#7a5cff','#3b1fb8','#a893ff');
+ const a=add(o,`<div class="L" style="font-size:112px;line-height:1.14;color:#fff;text-shadow:7px 8px 0 ${INK}">Học Tiếng Anh<br>Không Khó,</div>`,'top:270px','c');o.A(a,'pop',-.2,.4);
+ const b=add(o,`<div class="L" style="font-size:112px;line-height:1.15;text-align:center;padding:16px 0 32px">Chỉ Cần Không<br>Nghe Kịp Thì<br><span style="background:${BAD};color:#fff;border-radius:24px;padding:0 26px 10px">Hỏi Lại!</span></div>`,`left:50px;top:545px;width:980px;background:${YEL};z-index:3`,'win');rise(o,b,s.big_at-.15,400);
+ [[ANNA,MIN],[MINH,'#cfe0ff'],[MAYA,'#ffd3e2']].forEach(([p,bg],i)=>{const t=tile(o,50+i*335,1000,310,280,bg,av(270,{...p,e:'happy'}));o.A(t,'up',.1+i*.12,.35);o.ticks.push(lt=>t.fg.style.translate=`0 ${-Math.abs(Math.sin(lt*5+i))*18}px`);const h=add(o,'👋',`left:${268+i*335}px;top:1010px;font-size:76px;line-height:1.1;z-index:4`,'deco');o.A(h,'pop',.8+i*.15,.3);bob(o,h,18,9,i)});
+ const w=tile(o,50,555,980,425,'#a893ff','');vis(o,w,0,s.big_at);const wv=wave(o,120,640,20,42,250,YEL,7);vis(o,wv,0,s.big_at-.1);
+};
+</script><script src="../../shared/player.js"></script></body></html>

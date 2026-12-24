@@ -1,0 +1,133 @@
+{
+ "id": "2027-01-12",
+ "date": "2027-01-12",
+ "keyword": "cách phát âm th trong tiếng anh",
+ "slug": "cach-phat-am-th-trong-tieng-anh-think-this-short",
+ "title": "Cách phát âm th trong tiếng Anh: three hay tree? #shorts",
+ "topic": "Hai âm th: think không rung, this rung cổ họng, cùng đặt đầu lưỡi giữa hai hàm răng",
+ "covered": "Cách phát âm th: three/tree, think/sink; đặt đầu lưỡi giữa hai hàm răng, thổi hơi; /θ/ vô thanh (think, three), /ð/ hữu thanh (this); đặt tay lên cổ kiểm tra rung; bẫy Thomas đọc âm /t/ (/ˈtɒm.əs/); luyện I think this is three; đố mother rung hay không rung (rung /ð/)",
+ "sources": [
+  "PolyU English Language Centre \"th\": đặt đầu lưỡi giữa hai hàm răng cửa, thổi hơi qua lưỡi; /θ/ không dùng giọng, /ð/ cùng vị trí nhưng có giọng https://elc.polyu.edu.hk/sounds/lesson7-2.htm (đã mở)",
+  "SBS Learn English \"Thực hành phát âm TH\": think, three không rung; this, mother rung cổ họng, đặt tay lên cổ để kiểm tra https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/th-sounds-pronunciation-practice/rximnirll (đã mở)",
+  "Wiktionary: think /θɪŋk/ https://en.wiktionary.org/wiki/think ; three /θriː/ https://en.wiktionary.org/wiki/three ; this /ðɪs/ https://en.wiktionary.org/wiki/this ; Thomas /ˈtɒm.əs/ https://en.wiktionary.org/wiki/Thomas (đã mở)",
+  "7ESL \"Minimal pair /s/ vs /θ/\": sink /sɪŋk/ và think /θɪŋk/ https://7esl.com/minimal-pair-s-vs-%CE%B8/ (đọc qua kết quả tìm kiếm)"
+ ],
+ "visual": {
+  "kit": "dưới đại dương: bong bóng khí = luồng hơi, cá, san hô, hình cắt miệng lưỡi",
+  "hook": "nghe đoán: hai bong bóng to THREE và TREE nổi lên, cá heo nghiêng tai nghe"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Nghe nè: three, tree. Bạn nghe ra khác nhau chưa? Bí mật nằm ở cách phát âm th trong tiếng Anh!",
+   "kw": "CÁCH PHÁT ÂM TH",
+   "a": "three /θriː/",
+   "a_vi": "số ba",
+   "a_at": "three",
+   "b": "tree /triː/",
+   "b_vi": "cái cây",
+   "b_at": "tree",
+   "big_at": "cách phát âm th"
+  },
+  {
+   "t": "mouth",
+   "vo": "Đặt đầu lưỡi nhẹ giữa hai hàm răng, rồi thổi hơi ra như thổi bong bóng. Lưỡi thò ra một chút thôi, đừng cắn nha!",
+   "tongue": "đầu lưỡi giữa hai hàm răng",
+   "tongue_at": "đầu lưỡi",
+   "air": "thổi hơi",
+   "air_at": "thổi hơi",
+   "text_at": "đừng cắn",
+   "src": "PolyU English Language Centre"
+  },
+  {
+   "t": "voiceless",
+   "vo": "Loại một chỉ có hơi, cổ họng không rung: think, three. Nếu lưỡi trốn sau răng, think dễ thành sink, từ suy nghĩ hóa ra bồn rửa!",
+   "ipa": "/θ/",
+   "label": "chỉ có hơi, KHÔNG rung",
+   "label_at": "không rung",
+   "good": "think /θɪŋk/",
+   "good_vi": "suy nghĩ",
+   "good_at": "think",
+   "bad": "sink /sɪŋk/",
+   "bad_vi": "bồn rửa",
+   "bad_at": "sink",
+   "src": "SBS Learn English"
+  },
+  {
+   "t": "voiced",
+   "vo": "Loại hai giữ nguyên lưỡi, nhưng bật giọng lên cho cổ họng rung: this, that, they. Hai loại chỉ khác nhau ở cái rung đó thôi.",
+   "ipa": "/ð/",
+   "label": "có giọng, RUNG",
+   "label_at": "bật giọng",
+   "ex": [
+    "this /ðɪs/",
+    "that",
+    "they"
+   ],
+   "big_at": "this",
+   "src": "SBS Learn English"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Đặt tay lên cổ thử nhé. This và think, từ nào làm tay bạn thấy rung?",
+   "hand_at": "Đặt tay lên cổ",
+   "opts": [
+    "this",
+    "think"
+   ],
+   "opts_at": "This và think",
+   "q_at": "từ nào"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "Là this! This có giọng ngay từ đầu, còn think mở đầu chỉ bằng luồng hơi. Đưa tay ra trước miệng là thấy hơi ngay.",
+   "good": "this",
+   "right_at": "Là this",
+   "why": "/ð/ rung · /θ/ chỉ có hơi",
+   "text_at": "luồng hơi"
+  },
+  {
+   "t": "trap",
+   "vo": "Bất ngờ chưa: không phải chữ th nào cũng đọc như vậy. Tên Thomas đọc âm đầu là t thôi, khỏi thè lưỡi!",
+   "name": "Thomas",
+   "ipa": "/ˈtɒm.əs/",
+   "name_at": "Thomas",
+   "stamp": "TH = T",
+   "stamp_at": "là t thôi",
+   "src": "Wiktionary “Thomas”"
+  },
+  {
+   "t": "practice",
+   "vo": "Giờ đọc chậm theo mình, nhớ đưa lưỡi ra: I think this is three.",
+   "sent": "I think this is three.",
+   "vi": "Mình nghĩ đây là số ba.",
+   "sent_at": "I think",
+   "tag": "think /θ/ · this /ð/ · three /θ/",
+   "tag_at": "this is three"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu đố cuối: chữ th trong mother, nghĩa là mẹ, đọc rung hay không rung? Sờ cổ kiểm tra rồi bình luận đáp án nhé!",
+   "word": "mother",
+   "word_vi": "mẹ",
+   "q_at": "mother",
+   "opts": [
+    "rung",
+    "không rung"
+   ],
+   "opts_at": "rung hay",
+   "cmt_at": "bình luận",
+   "answer": "rung (/ð/)"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Đưa Lưỡi Ra Giữa Hai Hàm Răng!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Đưa Lưỡi Ra Giữa Hai Hàm Răng!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 1.157.430 lượt xem"
+}

@@ -1,0 +1,142 @@
+{
+ "id": "2027-01-08",
+ "date": "2027-01-08",
+ "keyword": "danh từ không đếm được",
+ "slug": "danh-tu-khong-dem-duoc-advice-news-short",
+ "title": "Danh từ không đếm được: vì sao không nói three advices? #shorts",
+ "topic": "Advice, information, homework không thêm s, không dùng a/an; muốn đếm thì mượn a piece of; news là số ít",
+ "covered": "Danh từ không đếm được: lỗi three advices, informations, homeworks, an advice; không thêm s, không dùng a/an; information, advice, homework, furniture, luggage; đếm bằng a piece of advice, three pieces of advice, two pieces of furniture; news có s nhưng số ít (The news is good); luyện Let me give you a piece of advice; đố The information ___ useful (is)",
+ "sources": [
+  "British Council LearnEnglish \"Uncount nouns\": danh sách advice, furniture, homework, luggage, news…; không dùng ở số nhiều, không dùng với a/an; ví dụ \"Let me give you a piece of advice.\"; furniture, luggage đi với động từ số ít https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/uncount-nouns (đã mở)",
+  "British Council LearnEnglish \"Nouns: countable and uncountable\": information, advice, luggage, furniture là danh từ không đếm được https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/nouns-countable-uncountable (đã mở)",
+  "Merriam-Webster \"news\": hình thức số nhiều nhưng dùng như số ít (plural in form but singular in construction) https://www.merriam-webster.com/dictionary/news (đã mở)",
+  "Wiktionary \"advice\": nghĩa lời khuyên là không đếm được, phiên âm /ədˈvaɪs/ https://en.wiktionary.org/wiki/advice (đã mở)"
+ ],
+ "visual": {
+  "kit": "siêu thị: xe đẩy, kệ hàng, máy quét, hóa đơn dài",
+  "hook": "nghịch lý đếm: ba lời khuyên trên băng chuyền, máy quét tít đỏ báo lỗi ở chữ ADVICES"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Danh từ không đếm được lạ lắm: bạn nhận ba lời khuyên, mà nói three advices là sai!",
+   "kw": "DANH TỪ KHÔNG ĐẾM ĐƯỢC",
+   "count": "3 lời khuyên",
+   "big_at": "ba lời khuyên",
+   "bad": "three advices",
+   "bad_at": "three advices",
+   "wrong_at": "là sai"
+  },
+  {
+   "t": "scan",
+   "vo": "Vì trong tiếng Anh, advice, nghĩa là lời khuyên, không có dạng thêm s. Homework và information cũng vậy. Quét thử homeworks, informations: máy báo lỗi hết!",
+   "item": "advice",
+   "ipa": "/ədˈvaɪs/",
+   "vi": "lời khuyên",
+   "item_at": "advice",
+   "items": [
+    {
+     "w": "homework",
+     "vi": "bài tập về nhà",
+     "at": "Homework"
+    },
+    {
+     "w": "information",
+     "vi": "thông tin",
+     "at": "information cũng"
+    }
+   ],
+   "bads": [
+    "homeworks",
+    "informations"
+   ],
+   "wrong_at": "máy báo lỗi",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "no_a",
+   "vo": "Cũng không dùng a hay an. Đừng viết an advice, hãy viết some advice, vài lời khuyên.",
+   "bad": "an advice",
+   "bad_at": "an advice",
+   "good": "some advice",
+   "vi": "vài lời khuyên",
+   "good_at": "some advice",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "piece",
+   "vo": "Vậy muốn đếm thì sao? Mượn cái giỏ a piece of. A piece of advice là một lời khuyên. Ba lời khuyên là three pieces of advice, chữ s nằm ở pieces nhé.",
+   "basket": "a piece of",
+   "basket_at": "a piece of",
+   "one": "a piece of advice",
+   "one_at": "A piece of advice",
+   "three": "three pieces of advice",
+   "text_at": "three pieces",
+   "hl_at": "chữ s"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Đố bạn: hai món đồ nội thất là two furnitures hay two pieces of furniture?",
+   "q": "2 món đồ nội thất = ?",
+   "q_at": "hai món",
+   "opts": [
+    "two furnitures",
+    "two pieces of furniture"
+   ],
+   "opts_at": "two furnitures"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "Là two pieces of furniture! Furniture không đếm được, nên phải nhờ pieces đếm giúp.",
+   "good": "two pieces of furniture",
+   "right_at": "two pieces",
+   "why": "furniture: không thêm s",
+   "text_at": "không đếm được"
+  },
+  {
+   "t": "trap",
+   "vo": "Giờ tới món dễ lừa nhất siêu thị: news, tin tức. Có s ở đuôi hẳn hoi, mà vẫn là số ít. The news is good, không phải the news are good.",
+   "word": "news",
+   "vi": "tin tức",
+   "word_at": "news",
+   "stamp": "SỐ ÍT",
+   "stamp_at": "số ít",
+   "good": "The news is good.",
+   "good_at": "The news is",
+   "bad": "The news are good.",
+   "bad_at": "the news are",
+   "src": "Merriam-Webster “news”"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình nha: Let me give you a piece of advice.",
+   "sent": "Let me give you a piece of advice.",
+   "vi": "Để mình cho bạn một lời khuyên.",
+   "sent_at": "Let me",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Tính tiền câu cuối: The information chỗ trống useful. Điền is hay are? Bình luận đáp án nhé!",
+   "sent": "The information ____ useful.",
+   "q_at": "The information",
+   "opts": [
+    "is",
+    "are"
+   ],
+   "opts_at": "Điền is",
+   "cmt_at": "Bình luận",
+   "answer": "is"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Đếm Advice Bằng A Piece Of!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Đếm Advice Bằng A Piece Of!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 370.256 lượt xem"
+}

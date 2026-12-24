@@ -1,0 +1,16 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="../../node_modules/@fontsource/paytone-one/400.css"><link rel="stylesheet" href="../../node_modules/@fontsource/jetbrains-mono/700.css">
+<style>body{margin:0;width:1080px;height:1920px;position:relative;overflow:hidden;background:linear-gradient(#ffd21f,#fff0a0)}div{position:absolute;white-space:nowrap;box-sizing:border-box}.c{left:0;right:0;text-align:center}</style></head><body><script src="art.js"></script><script>
+const D=(h,s,c)=>document.write(`<div class="${c||''}" style="${s}">${h}</div>`);
+for(let r=0;r<8;r++)D(`<svg width="1500" height="215"><g>${goods(11,r*2).s}</g><rect y="180" width="1500" height="26" fill="#fff"/><rect y="202" width="1500" height="8" fill="${K}"/></svg>`,`left:${-30-r%2*90}px;top:${r*245-20}px;opacity:.22`);
+D('','left:40px;right:40px;top:240px;height:590px;background:#0a7d4b;border:12px solid #17302a;border-radius:40px');
+D('DANH TỪ<br>KHÔNG<br>','top:244px;font:400 162px/1.2 \'Paytone One\';color:#ffd21f','c');
+D('ĐẾM ĐƯỢC','top:634px;font:400 158px/1.15 \'Paytone One\';color:#fff','c');
+[0,1,2].forEach(k=>D(bulb(270,'sad'),`left:${70+k*335}px;top:862px`));
+D('','left:0;right:0;top:1010px;height:14px;background:#ff2a1f;box-shadow:0 0 40px 14px rgba(255,42,31,.7)');
+D('','left:40px;right:40px;top:1210px;height:310px;background:#8c100c;border:14px solid #17302a;border-radius:36px');
+D('3 advice<span style="color:#ffd21f">s</span>','top:1225px;font:700 156px/1.65 \'JetBrains Mono\';color:#fff','c');
+D('','left:90px;right:90px;top:1360px;height:20px;background:#ff5a4f;transform:rotate(-4deg)');
+D('✗','right:0;top:1130px;width:200px;height:200px;border-radius:50%;background:#e02f2a;border:12px solid #fff;color:#fff;font:400 140px/170px \'Paytone One\';text-align:center');
+D('','left:0;right:0;top:1650px;bottom:0;background:#33524a;border-top:14px solid #17302a');D(`<svg width="1500" height="185">${goods(12,3).s}</svg>`,'left:0;top:1540px');
+D('<img src="../../logo.png" style="width:130px;border-radius:50%;box-shadow:0 0 0 7px #fff">','right:60px;top:70px');
+</script></body></html>

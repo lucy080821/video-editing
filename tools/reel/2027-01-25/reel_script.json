@@ -1,0 +1,137 @@
+{
+ "id": "2027-01-25",
+ "date": "2027-01-25",
+ "keyword": "cách dùng used to be used to get used to",
+ "slug": "cach-dung-used-to-be-used-to-get-used-to-short",
+ "title": "Cách dùng used to be used to get used to: thêm một chữ am, đổi hẳn nghĩa",
+ "topic": "Phân biệt used to + V (xưa có, nay hết), be used to + V-ing (đã quen) và get used to + V-ing hoặc danh từ (đang quen dần).",
+ "covered": "used to + V nguyên mẫu = chuyện xưa nay không còn (I used to get up early.); be used to + V-ing/danh từ = đã quen (I'm used to getting up early.); get used to + V-ing/danh từ = quen dần (I'm getting used to the cold.); câu đố giữa bài: chuyện Tết xưa nay không còn, We used to make banh chung (không phải We're used to making); phủ định I didn't use to drink coffee: có didn't thì use bỏ d, use to và used to đọc giống nhau /ˈjuːs tə/; luyện nói I used to hate mornings, but I got used to them.; câu đố cuối I'm used to ___ on the left (drive/driving).",
+ "sources": [
+  "British Council LearnEnglish “Different uses of used to”: used to + infinitive nói tình huống quá khứ nay không còn đúng; be used to = familiar with; get used to = quá trình quen dần; be/get used to đi với danh từ, đại từ hoặc V-ing; ví dụ “I didn't use to sleep very well” https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/different-uses-of-used-to (đã mở)",
+  "Wiktionary “used to”: phiên âm /juːs.tə/, đồng âm với “use to”; didn't used to bị coi là không chuẩn https://en.wiktionary.org/wiki/used_to (đã mở)"
+ ],
+ "visual": {
+  "kit": "album ảnh cũ: ảnh nâu góc dán, bìa vải, ảnh màu hiện tại",
+  "hook": "xưa và nay: lật bìa album, ảnh nâu dậy sớm đặt cạnh ảnh màu hôm nay, chữ am rơi vào giữa câu"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Cách dùng used to, be used to, get used to nằm gọn trong một cuốn album cũ. Chỉ thêm chữ am là chuyện xưa hóa chuyện nay!",
+   "kw": "USED TO · BE USED TO · GET USED TO",
+   "kw_at": "Cách dùng used to",
+   "album_at": "một cuốn album cũ",
+   "am": "+ am",
+   "am_big_at": "thêm chữ am",
+   "flip_at": "chuyện xưa hóa"
+  },
+  {
+   "t": "old_photo",
+   "vo": "Ảnh nâu ngày xưa: I used to get up early. Trước đây tôi hay dậy sớm, còn bây giờ thì hết rồi.",
+   "sent": "I used to get up early.",
+   "vi": "Trước đây tôi hay dậy sớm.",
+   "tag": "XƯA CÓ, NAY HẾT",
+   "photo_at": "Ảnh nâu",
+   "text_at": "I used to get up early",
+   "stamp_at": "hết rồi",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "new_photo",
+   "vo": "Ảnh màu hôm nay: I'm used to getting up early. Tôi quen dậy sớm rồi, chuyện nhỏ!",
+   "sent": "I'm used to getting up early.",
+   "vi": "Tôi quen dậy sớm rồi.",
+   "tag": "ĐÃ QUEN",
+   "photo_at": "Ảnh màu",
+   "text_at": "I'm used to getting",
+   "stamp_at": "quen dậy sớm rồi",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "tail",
+   "vo": "Giờ soi động từ đằng sau. Used to đứng một mình thì theo sau là get. Có be đứng trước thì theo sau là getting.",
+   "left": "used to + get",
+   "right": "be used to + getting",
+   "scan_at": "soi động từ",
+   "left_at": "Used to đứng một mình",
+   "right_hl_at": "Có be đứng trước"
+  },
+  {
+   "t": "getting",
+   "vo": "Còn đang tập cho quen thì dùng get used to: I'm getting used to the cold. Tôi đang quen dần với cái lạnh.",
+   "sent": "I'm getting used to the cold.",
+   "vi": "Tôi đang quen dần với cái lạnh.",
+   "tag": "ĐANG QUEN DẦN",
+   "tag_at": "đang tập cho quen",
+   "text_at": "I'm getting used to",
+   "vi_at": "Tôi đang quen dần",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "mini_quiz",
+   "vo": "Đố nhanh: Tết xưa nhà gói bánh chưng, giờ thôi rồi. We used to make, hay We're used to making?",
+   "scene": "Tết xưa gói bánh chưng, giờ thôi rồi",
+   "opts": [
+    "We used to make",
+    "We're used to making"
+   ],
+   "q_at": "Đố nhanh",
+   "a_at": "We used to make",
+   "b_at": "We're used to making",
+   "answer": "We used to make"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "We used to make! Chuyện từng có, nay không còn, nên make giữ nguyên.",
+   "sent": "We used to make banh chung.",
+   "right_at": "We used to make",
+   "why": "xưa có, nay không còn",
+   "why_at": "nay không còn",
+   "hl_at": "make giữ nguyên"
+  },
+  {
+   "t": "trap",
+   "vo": "Bẫy đây: I didn't use to drink coffee. Có didn't thì use bỏ chữ d, dù nghe lên giống hệt nhau!",
+   "sent": "I didn't use to drink coffee.",
+   "ipa": "/ˈjuːs tə/",
+   "vi": "Trước đây tôi không uống cà phê.",
+   "text_at": "I didn't use to",
+   "d_big_at": "bỏ chữ d",
+   "ear_at": "nghe lên giống hệt",
+   "src": "British Council · Wiktionary “used to”"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo nào: I used to hate mornings, but I got used to them.",
+   "sent": "I used to hate mornings, but I got used to them.",
+   "vi": "Trước đây tôi ghét buổi sáng, nhưng rồi tôi quen.",
+   "sent_at": "I used to hate",
+   "sent2_at": "but I got used"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: I'm used to chỗ trống on the left. Điền drive hay driving? Bình luận nha!",
+   "sent": "I'm used to ____ on the left.",
+   "vi": "Tôi quen lái xe bên trái.",
+   "opts": [
+    "drive",
+    "driving"
+   ],
+   "answer": "driving",
+   "q_at": "Câu cuối",
+   "opts_at": "Điền drive",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Thấy Be Hoặc Get Thì Thêm Đuôi Ing!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Thấy Be Hoặc Get Thì Thêm Đuôi Ing!",
+   "end_at": "Học Tiếng Anh Không Khó",
+   "big_at": "Thấy Be Hoặc Get"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 179.593 lượt xem"
+}

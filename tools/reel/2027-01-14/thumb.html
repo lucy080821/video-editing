@@ -1,0 +1,15 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../node_modules/@fontsource/sigmar-one/400.css">
+<style>*{box-sizing:border-box}body{margin:0;width:1080px;height:1920px;position:relative;overflow:hidden;font:400 60px 'Sigmar One';color:#241046}.a{position:absolute}.f{display:inline-block;white-space:nowrap;line-height:1.12}
+.cd{border-radius:50px;text-align:center;box-shadow:0 0 0 16px #d8233f,0 0 0 28px #ffc93c,0 40px 30px rgba(0,0,0,.4)}</style></head><body>
+<div class="a" id="bg" style="left:0;top:0"></div>
+<div class="a" id="m1" style="left:40px;top:1210px"></div><div class="a" id="m2" style="left:560px;top:1250px"></div>
+<div class="a cd" style="left:66px;width:948px;top:280px;background:#3a1773;color:#fff;padding:16px 0 24px"><span class="f" data-w="900" style="font-size:150px">TÍNH TỪ ĐUÔI</span><br><span class="f" data-w="900" style="font-size:230px;color:#ffc93c">ING<span style="font-size:.5em;color:#fff"> hay </span>ED</span></div>
+<div class="a cd" style="left:66px;width:948px;top:790px;background:#fff4d9;padding:10px 0 24px;rotate:-3deg"><span class="f" data-w="900" style="font-size:210px">I'm</span><br><span class="f" data-w="900" style="font-size:250px;color:#d8233f;position:relative">boring?<i style="position:absolute;left:-10px;right:-10px;top:52%;height:24px;border-radius:12px;background:#241046;rotate:-5deg"></i></span></div>
+<img src="../../logo.png" class="a" style="right:50px;top:84px;width:130px;border-radius:50%;box-shadow:0 0 0 6px #fff">
+<script src="kit.js"></script><script src="art.js"></script><script>
+bg.innerHTML=SVG(1080,1920,'0 0 1080 1920',`<rect width="1080" height="1920" fill="${CR}"/>`+tentStripes(RD,CR)+`<path d="M0 1700 Q540 1600 1080 1700 V1920 H0Z" fill="#e2a457"/>`);
+m1.innerHTML=SVG(560,460,'-165 -135 330 270',mask('bored'));
+m2.innerHTML=SVG(440,660,'0 0 400 600',doll({f:'laugh',hat:'none',hair:'girl',c:'#7a3bd0',L:[60,420],R:[330,300]}));
+document.fonts.load('400 50px "Sigmar One"','Aăế').then(()=>fit(document));
+</script></body></html>

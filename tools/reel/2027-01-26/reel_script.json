@@ -1,0 +1,137 @@
+{
+ "id": "2027-01-26",
+ "date": "2027-01-26",
+ "keyword": "cấu trúc prefer",
+ "slug": "cau-truc-prefer-to-hay-than-short",
+ "title": "Cấu trúc prefer đi với to hay than? Trận đấu có thẻ đỏ",
+ "topic": "Prefer A to B (không than); hai hành động thì V-ing to V-ing; than đi với would rather + V nguyên mẫu.",
+ "covered": "prefer A to B = thích A hơn B: I prefer tea to coffee (sai: I prefer tea than coffee); so sánh hai hành động: I prefer staying home to going out; câu đố giữa bài He prefers walking to cycling (to là giới từ nên + V-ing); would rather + V nguyên mẫu + than: I'd rather drink tea than coffee; bẫy: I prefer to walk vẫn đúng vì to đi với động từ, chưa có vế so sánh; luyện nói I prefer cooking at home to eating out; câu đố cuối I'd rather stay home ___ go out (to/than).",
+ "sources": [
+  "VOA Learning English “How to Talk About Preferences”: prefer dùng giới từ to hoặc over (I prefer tea to coffee / over coffee); would rather dùng than, sau would rather là động từ nguyên mẫu (I would rather go out than stay home) https://learningenglish.voanews.com/a/how-to-talk-about-preferences/4605975.html (đã mở)",
+  "Longman Dictionary “prefer”: /prɪˈfɜː/, mẫu prefer somebody/something to somebody/something; “I prefer to walk” https://www.ldoceonline.com/dictionary/prefer (đã mở)",
+  "Test-English “Would rather, would prefer”: to là giới từ nên động từ sau to thêm -ing, ví dụ “He prefers walking to cycling.” https://test-english.com/grammar-points/b1-b2/would-rather-would-prefer/ (đã mở)"
+ ],
+ "visual": {
+  "kit": "sân bóng đá: bảng tỉ số TO - THAN, trọng tài, thẻ đỏ, khán đài",
+  "hook": "trận đấu: bảng tỉ số TO - THAN, câu sai lao vào sân và ăn thẻ đỏ"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Cấu trúc prefer có một trận kinh điển: to gặp than. Vừa vào sân, than phạm lỗi: I prefer tea than coffee. Thẻ đỏ!",
+   "kw": "CẤU TRÚC PREFER",
+   "left": "TO",
+   "right": "THAN",
+   "kw_at": "Cấu trúc prefer",
+   "board_at": "to gặp than",
+   "bad": "I prefer tea than coffee.",
+   "bad_at": "I prefer tea than",
+   "card_big_at": "Thẻ đỏ"
+  },
+  {
+   "t": "rule",
+   "vo": "Trọng tài giải thích: thích A hơn B là prefer A to B. Nói đúng phải là: I prefer tea to coffee.",
+   "formula": "prefer A TO B",
+   "ipa": "/prɪˈfɜːr/",
+   "sent": "I prefer tea to coffee.",
+   "vi": "Tôi thích trà hơn cà phê.",
+   "ref_at": "Trọng tài",
+   "formula_at": "prefer A to B",
+   "right_at": "I prefer tea to",
+   "src": "VOA Learning English"
+  },
+  {
+   "t": "why",
+   "vo": "Lỗi này do đâu? Ta nghe chữ hơn là bật ra than. Nhưng prefer đã mang sẵn nghĩa thích hơn rồi.",
+   "eq": "prefer = thích HƠN",
+   "wrong_at": "bật ra than",
+   "hl_at": "thích hơn rồi",
+   "src": "Longman Dictionary “prefer”"
+  },
+  {
+   "t": "actions",
+   "vo": "Hiệp hai, so sánh hai việc thì cả hai thêm đuôi ing: I prefer staying home to going out.",
+   "sent": "I prefer staying home to going out.",
+   "vi": "Tôi thích ở nhà hơn ra ngoài.",
+   "half_at": "Hiệp hai",
+   "a_at": "staying home",
+   "b_at": "going out"
+  },
+  {
+   "t": "mini_quiz",
+   "vo": "Đố bạn: He prefers walking to chỗ trống. Điền cycle hay cycling?",
+   "sent": "He prefers walking to ____.",
+   "opts": [
+    "cycle",
+    "cycling"
+   ],
+   "q_at": "Đố bạn",
+   "opts_at": "Điền cycle",
+   "answer": "cycling"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "Cycling! Chữ to ở đây là giới từ, nên động từ theo sau phải thêm đuôi ing.",
+   "sent": "He prefers walking to cycling.",
+   "vi": "Anh ấy thích đi bộ hơn đạp xe.",
+   "right_at": "Cycling",
+   "hl_at": "giới từ",
+   "ing_at": "thêm đuôi ing",
+   "src": "Test-English"
+  },
+  {
+   "t": "comeback",
+   "vo": "Vậy than thua trắng à? Chưa đâu! Than đá cặp với would rather: I'd rather drink tea than coffee. Drink để nguyên mẫu.",
+   "formula": "would rather + V ... THAN",
+   "sent": "I'd rather drink tea than coffee.",
+   "vi": "Tôi thà uống trà hơn là cà phê.",
+   "turn_big_at": "Chưa đâu",
+   "pair_at": "would rather",
+   "text_at": "I'd rather drink",
+   "src": "VOA Learning English"
+  },
+  {
+   "t": "var",
+   "vo": "Phút bù giờ, một pha dễ nhầm: I prefer to walk vẫn đúng nha. Câu này chỉ nói thích đi bộ, chưa có đội thứ hai.",
+   "sent": "I prefer to walk.",
+   "vi": "Tôi thích đi bộ hơn.",
+   "clock_at": "Phút bù giờ",
+   "right_at": "vẫn đúng",
+   "one_at": "chưa có đội thứ hai",
+   "src": "Longman Dictionary “prefer”"
+  },
+  {
+   "t": "practice",
+   "vo": "Nói theo mình nào: I prefer cooking at home to eating out.",
+   "sent": "I prefer cooking at home to eating out.",
+   "vi": "Tôi thích nấu ở nhà hơn đi ăn ngoài.",
+   "sent_at": "I prefer cooking",
+   "to_at": "to eating out"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Sút luân lưu: I'd rather stay home chỗ trống go out. Điền to hay than? Bình luận đáp án nha!",
+   "sent": "I'd rather stay home ____ go out.",
+   "vi": "Tôi thà ở nhà hơn là ra ngoài.",
+   "opts": [
+    "to",
+    "than"
+   ],
+   "answer": "than",
+   "q_at": "Sút luân lưu",
+   "opts_at": "Điền to",
+   "cmt_at": "Bình luận"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Prefer Đi Với To, Rather Đi Với Than!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Prefer Đi Với To, Rather Đi Với Than!",
+   "end_at": "Học Tiếng Anh Không Khó",
+   "big_at": "Prefer Đi Với To"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 64.414 lượt xem"
+}

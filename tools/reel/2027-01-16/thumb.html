@@ -1,0 +1,15 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../node_modules/@fontsource/be-vietnam-pro/800.css">
+<link rel="stylesheet" href="../../node_modules/@fontsource/lobster/400.css">
+<link rel="stylesheet" href="../../node_modules/@fontsource/paytone-one/400.css">
+<link rel="stylesheet" href="../../shared/base.css"><link rel="stylesheet" href="style.css"></head>
+<body style="width:1080px;height:1920px;position:relative;background:linear-gradient(#1a1244 0,#5a2468 50%,#e8763c 82%,#2c1a3a 82.2%)">
+<div id="bg"></div>
+<div class="abs sign" style="left:50px;top:255px;width:980px;height:360px"><div style="font-size:196px;line-height:1">Gọi Món</div><div style="font-size:142px;line-height:1.05">Bằng Tiếng Anh</div></div>
+<div class="abs say bad" style="left:50px;top:665px;width:980px;height:380px"><div class="en" style="font-size:176px;line-height:1.02;color:#e0282e;text-decoration:line-through;text-decoration-thickness:16px">Give me</div><div class="en" style="font-size:150px;line-height:1.05;color:#2a1030">a coffee!</div><svg class="tail" style="left:760px" viewBox="0 0 110 72"><path d="M8 0 Q20 50 100 68 Q66 40 74 0Z" fill="#fffaf0" stroke="#e0282e" stroke-width="9"/><rect x="2" y="-9" width="82" height="13" fill="#fffaf0"/></svg></div>
+<div id="a"></div>
+<img src="../../logo.png" style="position:absolute;right:44px;top:76px;width:130px;border-radius:50%;box-shadow:0 0 0 6px #fff">
+<script src="art.js"></script><script>
+bg.innerHTML=SVG(1080,240,'0 0 1080 240',[...Array(11)].map((_,i)=>{const x=i*108,y=50+Math.sin(i/10*Math.PI)*90;return `<circle cx="${x}" cy="${y}" r="46" fill="#ffd23f" opacity=".35"/><circle cx="${x}" cy="${y}" r="21" fill="#fff0a0"/>`}).join(''),'position:absolute;left:0;top:0');
+a.innerHTML=`<div class="abs" style="left:10px;top:1090px">${SVG(760,557,'0 0 900 660',cart('o','wide'))}</div><div class="abs" style="left:640px;top:1200px">${SVG(420,490,'0 0 300 350',ty('shout','mad',crown))}</div>`;
+</script></body></html>

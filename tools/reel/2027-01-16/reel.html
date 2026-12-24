@@ -1,0 +1,166 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../node_modules/@fontsource/be-vietnam-pro/700.css">
+<link rel="stylesheet" href="../../node_modules/@fontsource/be-vietnam-pro/800.css">
+<link rel="stylesheet" href="../../node_modules/@fontsource/lobster/400.css">
+<link rel="stylesheet" href="../../node_modules/@fontsource/paytone-one/400.css">
+<link rel="stylesheet" href="../../shared/base.css"><link rel="stylesheet" href="style.css"></head>
+<body><div id="stage"><div id="layers"></div><img id="logo" src="../../logo.png"><div id="src" style="display:none"></div><div id="sub"></div></div>
+<script src="../../shared/engine.js"></script><script src="art.js"></script><script>
+window.TR=['bat','xe','den'];
+window.TRX={bat:(s,e)=>{const y=e*108,p=['0% 0%','100% 0%'];for(let i=60;i>=0;i--)p.push(`${(i/60*100).toFixed(1)}% ${(y-6+6*Math.abs(Math.sin(i/60*Math.PI*6))).toFixed(2)}%`);s.clipPath=`polygon(${p.join(',')})`},
+ xe:(s,e)=>{const x=e*140;s.clipPath=`polygon(0 0,${x}% 0,${x-38}% 100%,0 100%)`},
+ den:(s,e)=>{s.clipPath=`circle(${e*1500}px at 540px 120px)`;s.filter=`brightness(${1+.9*(1-e)})`}};
+const box=(o,cls,x,y,w,h,html,st='')=>add(o,html,`left:${x}px;top:${y}px;width:${w}px;height:${h}px;${st}`,cls);
+const out=(o,e,t)=>o.ticks.push(lt=>{const q=clamp((lt-t)/.2);e.style.visibility=q>=1?'hidden':'';e.style.filter=q?`opacity(${1-q})`:''});
+const bob=(o,e,a=8,f=2.4,ph=0)=>o.ticks.push(lt=>{e.style.translate=`0 ${Math.sin(lt*f+ph)*a}px`});
+const sway=(o,e,a=2,f=2,ph=0)=>o.ticks.push(lt=>{e.style.rotate=`${Math.sin(lt*f+ph)*a}deg`});
+const live=(o,e,a=0,b=99)=>{const m=e.querySelectorAll('.mo'),y=e.querySelectorAll('.ey'),s=e.querySelectorAll('.st path');o.ticks.push(lt=>{m.forEach(q=>q.style.transform=`scaleY(${lt>a&&lt<b?.6+.45*Math.abs(Math.sin(lt*11)):.35})`);y.forEach(q=>q.style.transform=`scaleY(${(lt+1)%2.9>2.75?.12:1})`);s.forEach((q,i)=>q.setAttribute('transform',`translate(${Math.sin(lt*2.4+i)*9} ${-((lt*30+i*13)%34)+14})`))});return e};
+const ease=(lt,a,b)=>eo(clamp((lt-a)/(b-a)));
+const punch=(o,e,t,k=.2)=>o.ticks.push(lt=>{e.style.scale=1+k*Math.sin(clamp((lt-t)/.45)*Math.PI)});
+const kar=ls=>ls.map(l=>l.split(' ').map(w=>`<span class="w">${esc(w)}</span>`).join(' ')).join('<br>');
+const lit=(o,e,ts)=>{const w=[...e.querySelectorAll('.w')];o.ticks.push(lt=>w.forEach((s,i)=>s.className=lt>=(ts[i]??1e9)?'w on':'w'))};
+const wordTimes=(o,a)=>TL.cues.flatMap(c=>c.w).map(w=>w[1]-o.sc.start).filter(t=>t>=a-.05&&t<=o.dur);
+const tail=(x,c='#2a1030',flip=0)=>`<svg class="tail" style="left:${x}px;${flip?'transform:scaleX(-1)':''}" viewBox="0 0 110 72"><path d="M8 0 Q20 50 100 68 Q66 40 74 0Z" fill="#fffaf0" stroke="${c}" stroke-width="9" stroke-linejoin="round"/><rect x="2" y="-9" width="82" height="13" fill="#fffaf0"/></svg>`;
+
+function night(o,h1='#1a1244',h2='#5a2468',h3='#e8763c'){o.cam.style.background=`linear-gradient(${h1} 0,${h2} 48%,${h3} 74%,#2c1a3a 74.2%)`;
+ const bl=[[-10,360,250],[230,520,190],[410,300,230],[630,470,210],[830,250,280]];
+ box(o,'',0,0,1080,1430,SVG(1080,1430,'0 0 1080 1430',bl.map(([x,y,w],i)=>`<path d="M${x} 1430 V${y} h${w} V1430Z" fill="${i%2?'#2a1850':'#231345'}"/><path d="M${x+20} ${y} v-46 h60 v46" fill="${i%2?'#2a1850':'#231345'}"/>${[...Array(18)].map((_,k)=>(k*7+i*5)%4?`<rect x="${x+26+(k%3)*(w-50)/3}" y="${y+50+Math.floor(k/3)*150}" width="40" height="58" rx="4" fill="${(k+i)%3?'#ffcf5a':'#ff9b57'}" opacity="${.22+(k*3+i)%4*.13}"/>`:'').join('')}`).join('')+`<circle cx="150" cy="150" r="58" fill="#fff3c4"/><path d="M0 214 Q540 330 1080 196 M0 236 Q500 380 1080 226" stroke="#0d0824" stroke-width="7" fill="none"/>`));
+ // dây đèn
+ const pt=[...Array(11)].map((_,i)=>[i*108,56+Math.sin(i/10*Math.PI)*78]);
+ const g=box(o,'',0,0,1080,240,SVG(1080,240,'0 0 1080 240',`<path d="M${pt.map(p=>p.join(' ')).join(' L')}" stroke="#0d0824" stroke-width="7" fill="none"/>`+pt.map(([x,y],i)=>`<circle class="gl" cx="${x}" cy="${y+30}" r="40" fill="#ffd23f" opacity=".3"/><rect x="${x-9}" y="${y-2}" width="18" height="18" fill="#0d0824"/><circle class="bu" cx="${x}" cy="${y+30}" r="19" fill="#ffe98a"/>`).join('')));
+ const gl=[...g.querySelectorAll('.gl')],bu=[...g.querySelectorAll('.bu')];o.ticks.push(lt=>gl.forEach((e,i)=>{const v=.5+.5*Math.sin(lt*4+i*1.9);e.setAttribute('r',32+v*20);e.setAttribute('opacity',.18+v*.3);bu[i].setAttribute('fill',v>.35?'#fff0a0':'#f0a93a')}));
+ // vỉa hè, ánh đèn hắt, xe máy chạy ngang
+ box(o,'',-20,1290,1120,640,'','background:radial-gradient(ellipse 620px 260px at 50% 12%,rgba(255,200,90,.5),transparent),repeating-linear-gradient(100deg,rgba(255,255,255,.07) 0 5px,transparent 5px 130px),repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 5px,transparent 5px 90px),linear-gradient(#5b3a63,#1f1233)');
+ box(o,'',-20,1700,1120,240,'','background:#171026;border-top:16px solid #ffd23f');
+ [[30,1560],[850,1560]].forEach(([x,y],i)=>box(o,'',x,y,200,150,SVG(200,150,'0 0 200 150',`<path d="M40 40 L20 146 H180 L160 40Z" fill="${i?'#2f7de0':'#e0282e'}" ${L(7)}/><rect x="24" y="12" width="152" height="34" rx="12" fill="${i?'#5b9ff0':'#ff5a52'}" ${L(7)}/>`)));
+ const sc=box(o,'',0,1560,440,280,SVG(440,280,'0 0 520 330',`<g transform="translate(110 -118) scale(.8)">${ty('smile','ok')}</g>${scooter}`));
+ o.ticks.push(lt=>{const T=lt+o.sc.start;sc.style.translate=`${(T*330)%1900-460}px ${Math.sin(lt*16)*4}px`})}
+const stat=(o,k,x,y,w,m,e,ex)=>{const h=w*350/300;return live(o,box(o,'',x,y,w,h,SVG(w,h,'0 0 300 350',(k=='co'?co:ty)(m,e,ex))),0)};
+// đồng hồ độ lịch sự
+const gauge=(o,x,y,w,f)=>{const g=box(o,'',x,y,w,w*.72,SVG(w,w*.72,'0 0 400 288',`<rect x="6" y="6" width="388" height="276" rx="40" fill="#fffaf0" ${L(9)}/><g fill="none" stroke-width="36"><path d="M64 188 A136 136 0 0 1 124 76" stroke="#e0282e"/><path d="M140 66 A136 136 0 0 1 260 66" stroke="#ffb12e"/><path d="M276 76 A136 136 0 0 1 336 188" stroke="#23a455"/></g><g class="nn"><path d="M200 190 V88" ${L(13)}/></g><circle cx="200" cy="190" r="18" fill="#2a1030"/><text x="200" y="262" text-anchor="middle" font-family="Be Vietnam Pro" font-weight="800" font-size="46" fill="#2a1030">độ lịch sự</text>`));const n=g.querySelector('.nn');o.ticks.push(lt=>n.setAttribute('transform',`rotate(${-72+144*f(lt)+Math.sin(lt*13)*2.5} 200 190)`));return g};
+const hearts=(o,x,y,t)=>[0,1,2,3].forEach(i=>{const e=box(o,'deco',x+i*56,y,70,70,'♥','font-size:78px;line-height:70px;color:#ff4f7f');o.ticks.push(lt=>{const q=(lt-t-i*.22)/1.6;const p=q<0?-1:q%1;e.style.opacity=p<0?0:1-p;e.style.translate=`${Math.sin(lt*4+i)*16}px ${-Math.max(p,0)*190}px`})});
+
+B.hook=o=>{const s=o.sc.scene;night(o);
+ const c=live(o,box(o,'',20,770,730,535,SVG(730,535,'0 0 900 660',cart('smile','ok'))),9);out(o,c,s.freeze_at);
+ const f=box(o,'',20,770,730,535,SVG(730,535,'0 0 900 660',cart('o','wide',`<rect x="4" y="-20" width="292" height="250" rx="30" fill="#8fe0ff" opacity=".55" stroke="#fff" stroke-width="9"/><path d="M30 20 l50 -20 M34 60 l110 -50 M240 200 l40 -30" stroke="#fff" stroke-width="12" stroke-linecap="round"/>`)));f.style.opacity=0;o.ticks.push(lt=>f.style.opacity=lt>=s.freeze_at?1:0);
+ const sn=box(o,'deco',330,800,120,120,'❄️','font-size:100px');o.A(sn,'pop',s.freeze_at,.3);
+ const t0=box(o,'',720,900,330,385,SVG(330,385,'0 0 300 350',ty('smile','ok')));live(o,t0,0,1.9);bob(o,t0,7,5);out(o,t0,s.wrong_at-.2);
+ const t1=box(o,'',720,900,330,385,SVG(330,385,'0 0 300 350',ty('shout','mad',`<g class="cw">${crown}</g>`)));live(o,t1,s.wrong_at,3.3);o.ticks.push(lt=>{t1.style.opacity=lt>=s.wrong_at-.2?1:0;const q=ease(lt,s.big_at,s.big_at+.35);const w=t1.querySelector('.cw');w.style.opacity=lt>=s.big_at?1:0;w.setAttribute('transform',`translate(0 ${-140*(1-q)})`);t1.style.rotate=lt>s.wrong_at&&lt<3.4?`${Math.sin(lt*22)*3}deg`:''});
+ const ti=box(o,'sign',50,285,980,270,'<div style="font-size:120px;line-height:1.04">Gọi Món</div><div style="font-size:98px;line-height:1.12">Bằng Tiếng Anh</div>');out(o,ti,s.big_at-.25);o.ticks.push(lt=>ti.style.scale=1+.012*Math.sin(lt*5));
+ const b=box(o,'say bad',50,600,980,180,`<div class="en" style="font-size:98px;color:#e0282e">Give me a coffee!</div>${tail(800,'#e0282e')}`);o.A(b,'slam',s.wrong_at,.3);shake(o,s.wrong_at+.1);
+ const r=box(o,'sign',50,285,980,270,`<div style="font-size:70px;line-height:1">nghe như</div><div class="en" style="font-size:112px;line-height:1.25">RA LỆNH!</div>`,'background:#e0282e;color:#fff;border-color:#fff3b0');o.A(r,'stamp',s.big_at-.1,.4);shake(o,s.freeze_at);
+};
+B.please=o=>{const s=o.sc.scene;night(o,'#1a1244','#43205f','#b8503c');
+ const b=box(o,'say bad',50,285,980,320,`<div class="en" style="font-size:98px">${X}<span class="gm">Give me</span> a coffee</div><div class="en pl" style="font-size:116px;background:#ffd23f;border:7px dashed #2a1030;border-radius:24px;padding:0 40px 8px">+ please</div>${tail(780,'#e0282e')}`);
+ const p=b.querySelector('.pl');o.ticks.push(lt=>{const e=ease(lt,s.try_at,1.1);p.style.translate=`${700*(1-e)}px ${260*(1-e)}px`;p.style.rotate=`${-4+40*(1-e)+(lt>1.1?Math.sin(lt*6)*1.5:0)}deg`;p.style.opacity=lt>=s.try_at?1:0});
+ const x=b.querySelector('.x');o.ticks.push(lt=>x.style.scale=ease(lt,s.bad_at,s.bad_at+.3));
+ const gm=b.querySelector('.gm');o.ticks.push(lt=>{const on=lt>=3;gm.style.cssText=`display:inline-block;border-radius:18px;padding:0 12px;background:${on?'#e0282e':'transparent'};color:${on?'#fff':'#2a1030'};scale:${1+.14*Math.sin(clamp((lt-3)/.4)*Math.PI)}`});
+ const v=box(o,'sign',110,680,860,170,'<div style="font-size:122px">Vẫn chưa êm!</div>');o.A(v,'stamp',s.bad_at,.35);out(o,v,3.75);shake(o,s.bad_at+.1);
+ const k=box(o,'sign',60,680,960,170,`<div class="en" style="font-size:92px">Give me = SAI BẢO</div>`,'background:#e0282e;color:#fff;border-color:#fff3b0');o.A(k,'left',3.95,.35);out(o,k,4.95);
+ const d=box(o,'sign',60,670,960,200,`<div style="font-size:150px">Đổi cả câu!</div>`,'background:#138a4e;color:#fff;border-color:#fff3b0');o.A(d,'slam',s.text_at-.1,.35);
+ const c1=stat(o,'co',20,900,350,'flat','side');o.ticks.push(lt=>c1.style.rotate=lt>s.bad_at?`${Math.sin(lt*7)*4}deg`:'');
+ const t1=stat(o,'ty',710,900,350,'wavy','ok',sweat);o.ticks.push(lt=>t1.style.translate=`${Math.sin(lt*14)*4}px 0`);
+ gauge(o,365,960,350,lt=>.04+.34*ease(lt,.9,1.4)-.2*ease(lt,2.1,2.5)+.03*Math.sin(lt*9));
+};
+B.canihave=o=>{const s=o.sc.scene;night(o,'#10264a','#2b4d72','#f0a04a');
+ const q=box(o,'sign',50,300,980,260,'<div style="font-size:92px">Đổi thành</div><div style="font-size:134px;line-height:1">Câu Hỏi?</div>');o.A(q,'flip',0,.35);out(o,q,s.right_at-.2);
+ const b=box(o,'say good',50,285,980,380,`<div class="en" style="font-size:92px"><span class="h a1">Can I have</span> a coffee,</div><div class="en" style="font-size:104px"><span class="h a2" style="background:#8fe6b0">please?</span></div><div class="vi" style="margin-top:6px;color:#138a4e">${s.vi}</div>${tail(800,'#138a4e')}`);o.A(b,'pop',s.right_at-.1,.4);punch(o,b.querySelector('.a1'),1.2);punch(o,b.querySelector('.a2'),2.2,.3);o.A(b.querySelector('.vi'),'up',s.vi_at,.35);
+ const c=box(o,'',20,790,730,535,SVG(730,535,'0 0 900 660',cart('laugh','glad')));live(o,c);
+ const cg=c.querySelector('.co');o.ticks.push(lt=>cg.setAttribute('transform',`translate(290 ${72+Math.sin(lt*5)*5}) scale(1.02)`));
+ const t=stat(o,'ty',730,920,325,'smile','glad');bob(o,t,6,4);
+ const l=box(o,'sign',60,690,700,130,`<div style="font-size:92px">Lịch sự liền!</div>`,'background:#138a4e;color:#fff;border-color:#fff3b0;z-index:3');o.A(l,'stamp',s.vi_at+1.5,.35);
+ const f=box(o,'',0,1040,190,245,SVG(190,245,'0 0 220 275',coffee));o.ticks.push(lt=>{const e=ease(lt,3.1,4.1);f.style.translate=`${430+e*225}px ${-Math.sin(e*Math.PI)*150+e*30}px`;f.style.rotate=`${Math.sin(e*Math.PI)*14}deg`;f.style.scale=ease(lt,.5,.9)});
+ hearts(o,790,900,4.2);
+};
+B.idlike=o=>{const s=o.sc.scene;night(o,'#2a1040','#6b2456','#f08a3c');
+ const h=box(o,'sign',150,330,780,230,'<div style="font-size:160px">Hoặc nói</div>');o.A(h,'pop',0,.3);out(o,h,s.ex_at-.2);
+ const b=box(o,'say good',50,285,980,330,`<div class="en" style="font-size:100px"><span class="h a1">I’d like</span> a sandwich,</div><div class="en" style="font-size:92px;line-height:1.05">please.</div><div class="vi" style="color:#138a4e">${s.vi}</div>`);b.innerHTML=b.innerHTML.replace('font-size:100px','font-size:86px');o.A(b,'slam',s.ex_at-.05,.35);punch(o,b.querySelector('.a1'),.9);o.A(b.querySelector('.vi'),'up',2.5,.35);
+ const a=box(o,'say bad',50,655,440,190,`<div class="en" style="font-size:84px;color:#e0282e">${X}I want…</div><div class="vi" style="color:#e0282e">nghe cộc</div>`);const g=box(o,'say good',520,655,510,190,`<div class="en" style="font-size:84px;color:#138a4e">${OK}I’d like…</div><div class="vi" style="color:#138a4e">êm tai hơn ♪</div>`);
+ o.A(g,'right',s.hl_at-.1,.35);o.A(a,'left',4.55,.35);sway(o,g,1.2,5);
+ const m=box(o,'',90,870,900,400,SVG(900,400,'0 0 900 400',steam.replace('class="st"','class="st" transform="translate(120 20)"')+steam.replace('class="st"','class="st" transform="translate(540 20)"')+sandwich));live(o,m);o.ticks.push(lt=>m.style.scale=`${1+.02*Math.sin(lt*4)} ${1-.03*Math.sin(lt*4)}`);o.A(m,'up',-.2,.4);
+ // nguyên liệu rơi vào ổ bánh
+ [['<circle cx="50" cy="50" r="44" fill="#d8f0a5" stroke="#2a1030" stroke-width="7"/><circle cx="50" cy="50" r="26" fill="#eefbd0"/>',250,1.2],['<path d="M6 60 Q50 -10 96 40 Q60 80 6 60Z" fill="#e0282e" stroke="#2a1030" stroke-width="7"/>',470,1.7],['<path d="M50 96 V44 M50 60 Q10 60 14 22 Q50 20 50 60 Q52 10 88 14 Q92 56 50 60" fill="#23a455" stroke="#2a1030" stroke-width="6"/>',690,2.2],['<path d="M6 34 Q50 4 94 34 V66 Q50 92 6 66Z" fill="#ef8a8a" stroke="#2a1030" stroke-width="7"/>',360,2.7],['<circle cx="50" cy="50" r="44" fill="#d8f0a5" stroke="#2a1030" stroke-width="7"/><circle cx="50" cy="50" r="26" fill="#eefbd0"/>',600,3.1]].forEach(([p,x,t])=>{const e=box(o,'',x,0,110,110,SVG(110,110,'0 0 100 100',p));o.ticks.push(lt=>{const q=clamp((lt-t)/.65);e.style.opacity=q>0&&q<1?1:0;e.style.translate=`0 ${620+q*q*360}px`;e.style.rotate=`${q*300}deg`})});
+};
+const quizCard=(o,x,y,w,l,t,ic,on)=>{const e=box(o,'say',x,y,w,200,`<div style="display:flex;align-items:center;gap:22px;width:100%;padding:0 26px"><span class="en" style="font-size:96px;color:#fff;background:#7a4be0;border-radius:22px;padding:0 26px;line-height:1.3">${l}</span><span class="tx" style="font:800 54px/1.2 'Be Vietnam Pro';text-align:left">${t}</span></div><div class="ic abs" style="right:-14px;top:-40px">${ic}</div>`,'border-radius:34px');const tx=e.querySelector('.tx'),ic2=e.querySelector('.ic');o.ticks.push(lt=>{const v=clamp((lt-on)*5);tx.style.opacity=v;ic2.style.opacity=v;ic2.style.scale=v;e.style.filter=v?'':'brightness(.62)'});punch(o,e,on,.07);return e};
+B.miniquiz=o=>{const s=o.sc.scene;night(o,'#0e1a48','#3a2a7a','#c9559a');
+ const h=box(o,'sign',190,285,700,165,'<div style="font-size:128px">Đố nhanh!</div>');o.A(h,'slam',0,.35);sway(o,h,1.2,5);
+ const b=box(o,'say',50,490,980,265,`<div class="en" style="font-size:102px">To <span class="h">eat in</span></div><div class="en" style="font-size:102px">or <span class="h" style="background:#8fd0ff">take away?</span></div>${tail(170,'#2a1030',1)}`);o.A(b,'pop',s.q_at-.1,.4);
+ const p=box(o,'deco lo c',0,500,1080,260,'? ? ?','font-size:230px;line-height:240px;color:#ffd23f');out(o,p,s.q_at-.2);sway(o,p,3,6);
+ const c=stat(o,'co',-10,850,420,'talk','ok');bob(o,c,6,3);
+ quizCard(o,400,825,630,'A','ăn ở đây<br>hay mang đi',SVG(130,160,'0 0 220 275',bag),s.a_at);
+ quizCard(o,400,1070,630,'B','tiền mặt<br>hay thẻ',SVG(170,115,'0 0 190 125',cardz),s.b_at);
+};
+B.reveal=o=>{const s=o.sc.scene;night(o,'#0e1a48','#3a2a7a','#c9559a');
+ const q=box(o,'say',50,285,980,150,`<div class="en" style="font-size:78px">To eat in or take away?</div>`);
+ // đếm ngược bằng ba bóng đèn
+ [3,2,1].forEach((n,k)=>{const e=box(o,'',60+k*325,470,310,470,SVG(310,470,'0 0 310 470',`<path d="M155 -40 V60" ${L(12)}/><circle class="gg" cx="155" cy="260" r="190" fill="#ffd23f" opacity="0"/><path d="M115 50 H195 V116 H115Z" fill="#8a7a99" ${L(8)}/><path d="M115 116 Q20 170 20 270 Q24 400 155 404 Q286 400 290 270 Q290 170 195 116Z" class="bb" ${L(10)}/><text x="155" y="348" text-anchor="middle" font-family="Paytone One" font-size="230" fill="#2a1030">${n}</text>`));const bb=e.querySelector('.bb'),gg=e.querySelector('.gg');
+  o.ticks.push(lt=>{const a=.3+k*1.05,on=lt>=a&&lt<a+1.05||k==0&&lt<a;bb.setAttribute('fill',on?'#ffe45c':'#6b5a86');gg.setAttribute('opacity',on?.35:0);e.style.scale=on?1.02+.12*(1-eo(clamp((lt-a)/.4))):.86;e.style.rotate=`${Math.sin(lt*3+k)*3}deg`});out(o,e,3.4)});
+ [['A','ăn ở đây / mang đi'],['B','tiền mặt / thẻ']].forEach(([l,t],i)=>{const e=box(o,'say',60,975+i*145,960,125,`<div style="font:800 58px/1.2 'Be Vietnam Pro'"><span style="background:#7a4be0;color:#fff;border-radius:16px;padding:0 24px;margin-right:22px">${l}</span>${t}</div>`,'border-radius:34px');o.ticks.push(lt=>{const v=lt%1.05;e.style.scale=1+.02*Math.sin(lt*6+i*3)});out(o,e,i?3.4:3.45)});
+ // đáp án A: hai lựa chọn
+ const pn=(x,en,vi,ic,t,c)=>{const e=box(o,'say good',x,470,480,430,`<div style="height:220px;display:flex;align-items:flex-end;justify-content:center">${ic}</div><div class="en" style="font-size:80px;line-height:1.1"><span class="h" style="background:${c}">${en}</span></div><div class="vi" style="font-size:54px;color:#138a4e">${vi}</div>`,'border-radius:40px');o.A(e,'flip',t,.4);out(o,e,s.ans_at-.1);return e};
+ pn(50,'eat in','ăn ở đây',SVG(290,212,'-45 0 450 275',tableSet),3.6,'#ffd23f');pn(550,'take away','mang đi',SVG(175,215,'0 0 220 275',bag),4.65,'#8fd0ff');
+ const st=box(o,'c',0,925,1080,120,`<span class="pill" style="background:#138a4e;color:#fff;font-size:76px;border-color:#fff3b0">✓ Đáp án A</span>`);o.A(st,'stamp',s.right_at,.35);out(o,st,s.ans_at-.3);
+ const c=stat(o,'co',60,1070,260,'laugh','glad');o.A(c,'left',3.7,.35);
+ const t=box(o,'',0,1040,430,278,SVG(430,278,'0 0 520 336',`<g transform="translate(100 -104) scale(.8)">${ty('laugh','glad')}</g>${scooter}<g transform="translate(12 24) scale(.44)">${bag}</g>`));o.ticks.push(lt=>{const e=ease(lt,5.4,6.3);t.style.translate=`${1100-520*e}px ${Math.sin(lt*20)*3}px`;t.style.opacity=lt>5.3?1:0});
+ const an=box(o,'say good',50,470,980,430,`<div class="en" style="font-size:98px">${OK}<span class="h" style="background:#8fd0ff">Take away</span>,</div><div class="en" style="font-size:120px">please.</div><div class="vi" style="font-size:60px;color:#138a4e">${s.vi}</div>${tail(640,'#138a4e')}`);o.A(an,'slam',s.ans_at,.35);
+};
+B.short=o=>{const s=o.sc.scene;night(o,'#3a0d3c','#8d1f4a','#ff9b3c');
+ const r=box(o,'',-560,-300,2200,2200,'','background:repeating-conic-gradient(rgba(255,210,63,.26) 0 9deg,transparent 9deg 18deg);border-radius:50%');o.cam.insertBefore(r,o.cam.children[1]);o.ticks.push(lt=>r.style.rotate=`${lt*11}deg`);
+ const a=box(o,'sign',50,285,980,200,'<div style="font-size:142px">Bất ngờ nè!</div>');o.A(a,'slam',0,.3);shake(o,.2);out(o,a,s.big_at-.2);
+ const h=box(o,'sign',50,285,980,200,'<div style="font-size:134px">Gọi cụt vẫn ổn!</div>','background:#138a4e;color:#fff;border-color:#fff3b0');o.A(h,'stamp',s.big_at-.05,.35);
+ // băng giấy bị kéo cắt "Can I have"
+ const p1=box(o,'say',50,540,440,150,'<div class="en" style="font-size:60px;color:#7a6a80">Can I have</div>','border-radius:20px 0 0 20px;padding-right:44px;border-right:7px dashed #2a1030');
+ const p2=box(o,'say',490,540,540,150,'<div class="en" style="font-size:48px">a mint tea, <span class="h pz">please</span></div>','border-radius:0 20px 20px 0;padding-left:44px;border-left:0');
+ o.ticks.push(lt=>{const q=clamp((lt-2.25)/.9);p1.style.translate=`${-q*120}px ${q*q*800}px`;p1.style.rotate=`${-q*50}deg`;p1.style.opacity=1-clamp((q-.75)*4)});punch(o,p2.querySelector('.pz'),3.35,.35);o.A(p1,'down',-.4,.3);out(o,p2,s.ex_at-.15);
+ const k=box(o,'',430,0,130,220,SVG(130,220,'0 0 130 220',`<g class="s1"><path d="M65 110 L42 8 Q70 40 74 110Z" fill="#dfe5ee" ${L(5)}/><circle cx="92" cy="172" r="28" fill="none" stroke="#e0282e" stroke-width="16"/><path d="M68 110 L82 148" stroke="#e0282e" stroke-width="15"/></g><g class="s2"><path d="M65 110 L88 8 Q60 40 56 110Z" fill="#fff" ${L(5)}/><circle cx="38" cy="172" r="28" fill="none" stroke="#e0282e" stroke-width="16"/><path d="M62 110 L48 148" stroke="#e0282e" stroke-width="15"/></g><circle cx="65" cy="110" r="8" fill="#2a1030"/>`));
+ o.ticks.push(lt=>{const e=ease(lt,.9,1.7),g=ease(lt,2.35,2.8),w=lt<2.3?10+12*Math.abs(Math.sin(lt*9)):0;k.querySelector('.s1').setAttribute('transform',`rotate(${-w} 65 110)`);k.querySelector('.s2').setAttribute('transform',`rotate(${w} 65 110)`);k.style.translate=`0 ${1000-400*e+g*700}px`;k.style.opacity=lt>.85&&lt<2.8?1:0});
+ const b=box(o,'say good',50,540,980,330,`<div class="en" style="font-size:94px;line-height:1.1">A mint tea,</div><div class="en" style="font-size:94px;line-height:1.12"><span class="h" style="background:#8fe6b0">please!</span></div><div class="vi" style="color:#138a4e">${s.vi}</div>${tail(620,'#138a4e')}`);o.A(b,'slam',s.ex_at-.05,.35);
+ const mp=box(o,'c',0,740,1080,120,'<span class="pill" style="font-size:66px">miễn là có <span style="color:#e0282e">please</span></span>');o.A(mp,'pop',2.85,.35);out(o,mp,s.ex_at-.15);
+ const t=box(o,'',60,890,300,375,SVG(300,375,'0 0 220 275',tea));o.A(t,'up',.2,.4);bob(o,t,6,4);
+ // quán đông
+ [['co','talk','ok',330,1010,250],['ty','laugh','glad',800,1010,270],['ty','talk','ok',540,960,320]].forEach(([k,m,e,x,y,w],i)=>{const c=stat(o,k,x,y,w,m,e);o.A(c,'up',.75+i*.18,.35);bob(o,c,10,6,i*2)});
+};
+B.bill=o=>{const s=o.sc.scene;night(o,'#0f2440','#28506a','#f09a4a');
+ const h=box(o,'sign',50,290,980,300,'<div style="font-size:112px">Ăn xong,</div><div style="font-size:142px;line-height:1">Tính Tiền!</div>');o.A(h,'pop',-.1,.3);out(o,h,s.ex_at-.2);
+ const b=box(o,'say good',50,285,980,345,`<div class="en" style="font-size:98px"><span class="h">Can I have</span></div><div class="en" style="font-size:98px"><span class="tb" style="display:inline-block">the bill</span>, please?</div><div class="vi" style="color:#138a4e">${s.vi}</div>${tail(800,'#138a4e')}`);o.A(b,'pop',s.ex_at-.05,.4);const tb=b.querySelector('.tb');o.ticks.push(lt=>{tb.style.color=lt>1.8?'#c21f26':'';tb.style.borderBottom=lt>1.8?'9px solid #c21f26':'9px solid transparent'});
+ const tg=(x,w,t,sb,at,cl,k)=>{const e=box(o,'say',x,690,w,190,`<div class="en" style="font-size:88px;color:${cl}">${t}</div><div class="vi">${sb}</div>`,'border-radius:34px');o.A(e,k,at,.35);return e};
+ tg(50,410,'the bill','Anh',3,'#c21f26','left');tg(580,450,'the check','Mỹ 🗽',s.text_at-.05,'#1b57b8','right');
+ const ar=box(o,'',470,735,100,90,SVG(100,90,'0 0 100 90',`<path d="M6 30 H54 V6 L96 45 L54 84 V60 H6Z" fill="#ffd23f" ${L(7)}/>`));o.A(ar,'pop',3.9,.3);
+ // máy bay sang Mỹ
+ const pl=box(o,'',0,650,260,130,SVG(260,130,'0 0 240 120',`<path d="M10 62 Q30 44 80 44 H190 Q226 48 232 62 Q222 76 180 76 H60 Q20 78 10 62Z" fill="#fff" ${L()}/><path d="M16 56 L2 14 H30 L58 46Z M92 62 L70 112 H100 L150 64Z" fill="#e0282e" ${L()}/>`),'z-index:4');o.ticks.push(lt=>{const e=clamp((lt-3)/1.7);pl.style.translate=`${-280+e*1450}px ${Math.sin(e*Math.PI)*-40+20}px`;pl.style.rotate='-6deg'});
+ const c=stat(o,'co',30,930,330,'smile','glad');bob(o,c,5,3);const t=stat(o,'ty',730,930,330,'talk','glad');bob(o,t,5,3,2);
+ // hoá đơn in dần
+ const rc=box(o,'deco',375,905,330,385,`<div style="background:#fffaf0;border:7px solid #2a1030;border-radius:10px 10px 0 0;height:385px;padding:18px 22px;font:700 34px/1.5 'Be Vietnam Pro';overflow:hidden"><div class="lo" style="font-size:56px;text-align:center;color:#e0282e">Hóa đơn</div><div style="border-top:5px dashed #2a1030;margin:8px 0"></div>☕ × 1<br>🥖 × 1<br>🍵 × 1<div style="border-top:5px dashed #2a1030;margin:10px 0"></div><b style="font-size:40px">Tổng ✓</b></div>`);o.ticks.push(lt=>{const e=.45+.55*ease(lt,.3,2.4);rc.style.clipPath=`inset(0 0 ${(1-e)*100}% 0)`;rc.style.rotate=`${Math.sin(lt*3)*1.5}deg`});
+};
+const S3=['Can I have','a sandwich and','a mint tea, please?'];
+const pcard=o=>box(o,'say',50,470,980,410,`<div class="en" style="font-size:88px;line-height:1.24">${kar(S3)}</div>`);
+const tray=(o,y)=>{const e=box(o,'',150,y,780,380,SVG(780,380,'0 0 780 380',`<ellipse cx="390" cy="330" rx="390" ry="44" fill="#c9ced8" ${L(9)}/><ellipse cx="390" cy="318" rx="350" ry="30" fill="#e8ecf2"/><g transform="translate(10 60) scale(.62)">${steam.replace('class="st"','class="st" transform="translate(300 10)"')}${sandwich}</g><g transform="translate(550 40)">${tea}</g>`));live(o,e);return e};
+B.practice=o=>{const s=o.sc.scene;night(o,'#3a1040','#7a2a5a','#ffa24a');
+ const h=box(o,'sign',80,285,920,150,'<div class="en" style="font-size:86px">Đọc to theo mình</div>');o.A(h,'down',0,.35);sway(o,h,1,5);
+ const c=pcard(o);o.A(c,'up',.2,.4);lit(o,c,wordTimes(o,s.sent_at));
+ const t=tray(o,905);o.A(t,'up',.35,.4);bob(o,t,8,4);
+};
+B.quiz=o=>{const s=o.sc.scene;night(o,'#0c2a3c','#1f5a66','#ffb04a');
+ const A=box(o,'sign',80,285,920,150,'<div style="font-size:108px">🎤 Đến lượt bạn!</div>');const c=pcard(o);lit(o,c,[.3,.5,.7,1,1.25,1.7,2,2.2,2.5,2.85]);
+ const rs=[0,1,2].map(()=>box(o,'',340,900,400,400,'','border-radius:50%;border:14px solid #ffd23f'));o.ticks.push(lt=>rs.forEach((e,i)=>{const q=(lt*.8+i/3)%1;e.style.scale=.5+q*1.2;e.style.opacity=lt>3.4?0:1-q}));
+ const y=stat(o,'ty',345,920,390,'shout','glad');o.ticks.push(lt=>y.style.scale=1+.02*Math.sin(lt*9));[A,c,y].forEach(e=>out(o,e,3.4));
+ // câu đố cuối
+ const h=box(o,'sign',210,285,660,140,'<div style="font-size:112px">Câu cuối</div>');o.A(h,'slam',3.5,.3);
+ const q=box(o,'say',50,460,980,300,`<div class="en" style="font-size:88px"><span class="bl"></span> a bowl of</div><div class="en" style="font-size:88px">noodle soup, please.</div><div class="vi" style="margin-top:4px"><span style="display:inline-block;width:110px;border-bottom:7px solid #7a3a16"></span> một tô mì nước ạ.</div>`);o.A(q,'up',3.75,.4);const bl=q.querySelector('.bl');o.ticks.push(lt=>bl.style.cssText=`display:inline-block;width:300px;height:88px;vertical-align:middle;border:8px dashed #e0282e;border-radius:20px;background:rgba(255,210,63,${.35+.35*Math.sin(lt*7)})`);
+ [['I’d like','#1b57b8',8.15],['I like','#c0461a',9.15]].forEach(([w,cl,t],i)=>{const e=box(o,'say',50+i*505,800,475,150,`<div class="en" style="font-size:98px;color:#fff">${w}</div>`,`background:${cl};border-color:#fff3b0;border-radius:34px`);o.ticks.push(lt=>{const v=clamp((lt-s.opts_at)*5);e.style.opacity=lt>=s.opts_at-.05?1:0;e.firstChild.style.opacity=clamp((lt-t)*8);e.style.scale=.8+.2*v+.1*Math.sin(clamp((lt-t)/.4)*Math.PI);e.style.rotate=`${Math.sin(lt*4+i*3)*1.2}deg`})});
+ const b=box(o,'',290,960,500,335,SVG(500,335,'0 0 500 335',steam.replace('class="st"','class="st" transform="translate(140 0)"')+noodle));live(o,b);o.A(b,'up',3.6,.4);o.ticks.push(lt=>{const e=1-ease(lt,7.4,7.8);b.style.translate=`${Math.sin(lt*3)*8}px ${-110*e+40}px`;b.style.scale=.86+.2*e});
+ const c2=stat(o,'co',10,1010,270,'talk','ok');o.A(c2,'left',3.65,.35);const t2=stat(o,'ty',800,1010,270,'talk','wide');o.A(t2,'right',3.75,.35);bob(o,t2,6,4);
+ const cm=box(o,'c',0,1180,1080,110,'<span class="pill">💬 Bình luận đáp án!</span>','z-index:5');o.A(cm,'pop',s.cmt_at,.35);
+};
+B.cta=o=>{const s=o.sc.scene;night(o,'#1a1244','#5a2468','#ff9b4a');
+ const g=box(o,'sign',70,310,940,420,'<div style="font-size:170px;line-height:1.05">Lưu lại!</div><div style="font-size:88px;color:#2a1030">cho chuyến du lịch tới</div>');o.A(g,'pop',-.1,.3);out(o,g,s.end_at-.2);
+ const bm=box(o,'',860,270,120,190,SVG(120,190,'0 0 120 190',`<path d="M10 6 H110 V180 L60 136 L10 180Z" fill="#e0282e" ${L(8)}/><path d="M60 40 l12 26 28 3 -21 19 6 28 -25 -14 -25 14 6 -28 -21 -19 28 -3Z" fill="#ffd23f"/>`));o.A(bm,'down',.35,.35);out(o,bm,s.end_at-.2);
+ const a=box(o,'sign',50,285,980,290,'<div style="font-size:134px;line-height:1.04">Học Tiếng Anh</div><div style="font-size:134px;line-height:1.04">Không Khó,</div>');o.A(a,'slam',s.end_at,.35);
+ const b=box(o,'say good',50,620,980,350,`<div class="en" style="font-size:98px;line-height:1.1">Chỉ Cần</div><div class="en" style="font-size:104px;line-height:1.12"><span class="h t1">Can I Have</span></div><div class="en" style="font-size:104px;line-height:1.12">Và <span class="h t2" style="background:#8fe6b0">Please!</span></div>`);o.A(b,'up',3,.35);punch(o,b.querySelector('.t1'),3.7);punch(o,b.querySelector('.t2'),4.7,.28);
+ const c=box(o,'',150,985,560,411,SVG(560,411,'0 0 900 660',cart('laugh','glad')));live(o,c);const t=stat(o,'ty',730,1000,290,'laugh','glad');bob(o,t,10,6);
+ // vali du lịch chờ sẵn trong lúc nhắc lưu
+ const v=box(o,'',60,760,300,220,SVG(300,220,'0 0 300 220',`<path d="M100 40 V8 H200 V40" fill="none" ${L(13)}/><rect x="10" y="40" width="280" height="172" rx="24" fill="#2f7de0" ${L(9)}/><path d="M70 40 V212 M230 40 V212" stroke="#ffd23f" stroke-width="20"/>`));out(o,v,2.8);sway(o,v,3,6);
+ const pl=box(o,'',0,760,300,150,SVG(300,150,'0 0 240 120',`<path d="M10 62 Q30 44 80 44 H190 Q226 48 232 62 Q222 76 180 76 H60 Q20 78 10 62Z" fill="#fff" ${L()}/><path d="M16 56 L2 14 H30 L58 46Z M92 62 L70 112 H100 L150 64Z" fill="#e0282e" ${L()}/>`));o.ticks.push(lt=>{const e=clamp(lt/2.6);pl.style.translate=`${380+e*760}px ${60-e*120}px`;pl.style.rotate='-10deg';pl.style.visibility=e>=1?'hidden':''});
+ hearts(o,760,940,2.2);
+};
+</script><script src="../../shared/player.js"></script></body></html>

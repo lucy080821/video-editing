@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-25",
+ "date": "2026-12-25",
+ "keyword": "cách khen bằng tiếng anh",
+ "slug": "cach-khen-bang-tieng-anh-great-job-well-done-short",
+ "title": "Cách khen bằng tiếng Anh: đừng dừng ở \"Very good\" #shorts",
+ "topic": "Khen đồng nghiệp cụ thể bằng Great job on / Well done on / Nice work on + việc, thêm một câu lý do.",
+ "covered": "Khen đồng nghiệp cụ thể thay cho Very good: Great job on that presentation; Well done on your report; Nice work on the slides (đi với on); thêm lý do It was easy to follow (dễ hiểu); bẫy well done trong quán bít tết = chín kỹ; câu luyện Great job on that presentation. It was easy to follow!; câu đố It was easy ___ (follow / to follow); hình ảnh lời khen chung chung như hộp quà rỗng.",
+ "sources": [
+  "British Council LearnEnglish “An email to congratulate a colleague”: \"I'm just writing to say well done on your presentation this morning.\", \"The content was relevant and easy to follow.\"; lời khuyên nêu cụ thể điều đã làm tốt https://learnenglish.britishcouncil.org/free-resources/writing/a1/email-congratulate-colleague (đã mở)",
+  "Mind Tools “Top Tips for Praising Others”: mục Be Specific khuyên tránh lời khen chung chung, nên khen chi tiết https://www.mindtools.com/akqplff/top-tips-for-praising-others/ (đã mở)",
+  "Indeed “Compliments for coworkers”: \"Great job on that presentation.\" https://www.indeed.com/hire/c/info/compliments-for-coworkers (đọc qua kết quả tìm kiếm)",
+  "Wiktionary “well done”: lời khen thành tích; với thịt là \"Cooked through to the center\" https://en.wiktionary.org/wiki/well_done (đã mở)"
+ ],
+ "visual": {
+  "kit": "xưởng gói quà Giáng sinh: tường gỗ ấm, hộp quà thắt nơ, dây đèn, câu khen chui ra từ hộp",
+  "hook": "tình huống: đồng nghiệp vừa thuyết trình xong, bạn tặng hộp quà ghi Very good, mở ra thấy rỗng"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Cách khen bằng tiếng Anh của bạn chỉ có Very good? Đồng nghiệp vừa thuyết trình xong, nghe vậy chẳng biết mình hay chỗ nào!",
+   "kw": "CÁCH KHEN BẰNG TIẾNG ANH",
+   "bad": "Very good.",
+   "bad_at": "Very good",
+   "who": "Đồng nghiệp vừa thuyết trình",
+   "who_at": "Đồng nghiệp",
+   "big": "Hay ở chỗ nào? 🤔",
+   "big_at": "chẳng biết"
+  },
+  {
+   "t": "emptybox",
+   "vo": "Very good không sai, nhưng giống hộp quà rỗng. Muốn có quà bên trong, hãy gọi tên đúng việc họ làm tốt.",
+   "ok": "Very good = không sai",
+   "ok_at": "Very good không sai",
+   "box": "hộp quà rỗng",
+   "box_at": "hộp quà rỗng",
+   "big": "GỌI TÊN VIỆC HỌ LÀM TỐT",
+   "big_at": "gọi tên",
+   "src": "Mind Tools: khen cụ thể"
+  },
+  {
+   "t": "greatjob",
+   "vo": "Câu một: Great job on, rồi tới tên việc. Great job on that presentation! Bài thuyết trình đó bạn làm tuyệt lắm!",
+   "form": "Great job on + việc",
+   "text_at": "Great job on",
+   "en": "Great job on that presentation!",
+   "en_at": "Great job on that",
+   "vi": "Bài thuyết trình đó bạn làm tuyệt lắm!",
+   "vi_at": "Bài thuyết trình"
+  },
+  {
+   "t": "welldone",
+   "vo": "Câu hai: Well done on your report! Báo cáo bạn làm tốt lắm!",
+   "form": "Well done on + việc",
+   "en": "Well done on your report!",
+   "text_at": "Well done",
+   "vi": "Báo cáo bạn làm tốt lắm!",
+   "vi_at": "Báo cáo",
+   "src": "British Council: “well done on your presentation”"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Đố nhanh, khen slide đẹp: Nice work chỗ trống the slides! Điền in hay on?",
+   "sent": "Nice work ____ the slides!",
+   "q_at": "Nice work",
+   "opts": [
+    "in",
+    "on"
+   ],
+   "opts_at": "Điền in",
+   "countdown": 3
+  },
+  {
+   "t": "minianswer",
+   "pause_before": 3.5,
+   "vo": "Là on! Nice work on the slides. Cả ba câu đều có on đứng trước việc được khen.",
+   "sent": "Nice work ON the slides!",
+   "right_at": "Là on",
+   "list": [
+    "Great job on…",
+    "Well done on…",
+    "Nice work on…"
+   ],
+   "hl_at": "Cả ba câu"
+  },
+  {
+   "t": "steaktrap",
+   "vo": "Coi chừng bẫy: trong quán bít tết, phục vụ hỏi mà bạn đáp Well done, họ sẽ mang ra miếng thịt chín kỹ!",
+   "place": "Quán bít tết 🥩",
+   "place_at": "trong quán",
+   "stamp": "WELL DONE",
+   "stamp_at": "Well done",
+   "mean": "= chín kỹ",
+   "big_at": "chín kỹ",
+   "src": "Wiktionary “well done”"
+  },
+  {
+   "t": "reason",
+   "vo": "Muốn lời khen ấm hơn, thêm lý do: It was easy to follow. Nghĩa là: phần trình bày rất dễ hiểu.",
+   "add": "+ lý do",
+   "text_at": "thêm lý do",
+   "en": "It was easy to follow.",
+   "en_at": "It was easy",
+   "vi": "Rất dễ hiểu",
+   "vi_at": "rất dễ hiểu",
+   "src": "Phỏng theo ví dụ của British Council"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình nhé: Great job on that presentation. It was easy to follow!",
+   "sent": "Great job on that presentation. It was easy to follow!",
+   "vi": "Bài thuyết trình đó tuyệt lắm. Rất dễ hiểu!",
+   "sent_at": "Great job",
+   "hl_at": "It was easy"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: Nice work on the report. It was easy chỗ trống! Điền follow hay to follow? Bình luận đáp án nha!",
+   "sent": "Nice work on the report. It was easy ____!",
+   "q_at": "Câu cuối",
+   "opts": [
+    "follow",
+    "to follow"
+   ],
+   "opts_at": "Điền follow",
+   "cmt_at": "Bình luận",
+   "answer": "to follow"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Khen Đúng Việc Vừa Làm!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Khen Đúng Việc Vừa Làm!",
+   "end_at": "Học Tiếng Anh Không Khó",
+   "big_at": "Chỉ Cần"
+  }
+ ],
+ "demand": "Có trong gợi ý Google (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 12.746 lượt xem"
+}

@@ -1,0 +1,133 @@
+{
+ "id": "2027-01-18",
+ "date": "2027-01-18",
+ "keyword": "giới thiệu bản thân bằng tiếng anh khi phỏng vấn",
+ "slug": "gioi-thieu-ban-than-bang-tieng-anh-khi-phong-van-short",
+ "title": "Giới thiệu bản thân bằng tiếng Anh khi phỏng vấn: 3 câu là đủ",
+ "topic": "Trả lời Tell me about yourself bằng khung 3 câu hiện tại, kinh nghiệm, mục tiêu; experience in + lĩnh vực; graduated from + trường.",
+ "covered": "I have experience about marketing sai → experience in marketing; khung 3 tầng: I'm a sales assistant (người mới: I'm a final-year student), I have two years of experience in sales, I'd like to use my skills in this role; câu đố graduated from Hue University; experience không thêm s, years có s; luyện nói I have three years of experience in marketing; câu đố cuối five years of ___ (experience / experiences)",
+ "sources": [
+  "Longman Dictionary “experience”: nghĩa kiến thức/kỹ năng là danh từ không đếm được, đi với of/in/with; \"I had some experience in fashion design.\" https://www.ldoceonline.com/dictionary/experience (đã mở)",
+  "British Council LearnEnglish “A CV”: \"I have five years' experience in various digital marketing roles.\" https://learnenglish.britishcouncil.org/free-resources/writing/b2/cv (đã mở)",
+  "Merriam-Webster “graduate”: \"I graduated from college\" là cách nói phổ biến nhất; \"I graduated college\" cũng được coi là chuẩn nhưng có người vẫn cho là sai https://www.merriam-webster.com/dictionary/graduate (đã mở)",
+  "Tufts University “How to Answer the ‘Tell Me About Yourself’ Interview Question”: khung Past, Present, Future; phần Future nối với vị trí đang tuyển https://alumniandfriends.tufts.edu/news/how-answer-tell-me-about-yourself-interview-question (đã mở)"
+ ],
+ "visual": {
+  "kit": "thang máy tòa nhà văn phòng: mỗi tầng một câu, bảng số tầng",
+  "hook": "đảo ngược: người xem ngồi ghế nhà tuyển dụng, cửa thang máy mở ra ứng viên với bong bóng thoại sai chữ about"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Bạn là nhà tuyển dụng! Ứng viên giới thiệu bản thân bằng tiếng Anh khi phỏng vấn: I have experience about marketing. Sai chữ nào?",
+   "kw": "GIỚI THIỆU BẢN THÂN KHI PHỎNG VẤN",
+   "role_at": "Bạn là nhà tuyển dụng",
+   "line": "I have experience about marketing.",
+   "line_at": "I have experience",
+   "big_at": "Sai chữ nào"
+  },
+  {
+   "t": "fix",
+   "vo": "Chữ about! Kinh nghiệm trong ngành nào thì dùng in: experience in marketing. Vào thang máy, mỗi tầng một câu.",
+   "wrong_at": "Chữ about",
+   "ex": "experience IN marketing",
+   "right_at": "experience in marketing",
+   "vi": "kinh nghiệm trong ngành marketing",
+   "lift_at": "Vào thang máy",
+   "src": "Longman Dictionary “experience”"
+  },
+  {
+   "t": "floor1",
+   "vo": "Tầng một, hiện tại: I'm a sales assistant. Còn đi học thì: I'm a final-year student.",
+   "label": "1 · HIỆN TẠI",
+   "label_at": "Tầng một",
+   "ex": "I'm a sales assistant.",
+   "vi": "Tôi là nhân viên bán hàng.",
+   "ex_at": "I'm a sales",
+   "ex2": "I'm a final-year student.",
+   "vi2": "Tôi là sinh viên năm cuối.",
+   "ex2_at": "I'm a final",
+   "src": "Tufts University"
+  },
+  {
+   "t": "floor2",
+   "vo": "Tầng hai, kinh nghiệm: I have two years of experience in sales.",
+   "label": "2 · KINH NGHIỆM",
+   "label_at": "Tầng hai",
+   "ex": "I have two years of experience in sales.",
+   "vi": "Tôi có hai năm kinh nghiệm bán hàng.",
+   "ex_at": "I have two"
+  },
+  {
+   "t": "floor3",
+   "vo": "Tầng ba, mục tiêu: I'd like to use my skills in this role. Nhắm đúng vị trí đang tuyển.",
+   "label": "3 · MỤC TIÊU",
+   "label_at": "Tầng ba",
+   "ex": "I'd like to use my skills in this role.",
+   "vi": "Tôi muốn dùng kỹ năng của mình ở vị trí này.",
+   "ex_at": "I'd like",
+   "hl_at": "đúng vị trí",
+   "src": "Tufts University"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Thang máy kẹt, đố nhanh! I graduated Hue University, hay I graduated from Hue University?",
+   "jam_at": "Thang máy kẹt",
+   "a": "I graduated Hue University.",
+   "a_at": "I graduated Hue",
+   "b": "I graduated from Hue University.",
+   "b_at": "I graduated from"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "Chọn câu có from cho chắc! Đây là cách nói phổ biến nhất. Bỏ from thì có người coi là sai.",
+   "ans": "graduated FROM + trường",
+   "right_at": "có from",
+   "text_at": "phổ biến nhất",
+   "bad_at": "Bỏ from",
+   "src": "Merriam-Webster “graduate”"
+  },
+  {
+   "t": "trap",
+   "vo": "Bẫy nè: experience ở đây không thêm s. Chữ s nằm ở years!",
+   "big_at": "Bẫy nè",
+   "no": "experiences",
+   "no_at": "không thêm s",
+   "ok": "two yearS of experience",
+   "ok_at": "Chữ s",
+   "src": "Longman Dictionary “experience”"
+  },
+  {
+   "t": "practice",
+   "vo": "Chỉnh cà vạt, đọc theo mình: I have three years of experience in marketing.",
+   "sent": "I have three years of experience in marketing.",
+   "vi": "Tôi có ba năm kinh nghiệm trong ngành marketing.",
+   "sent_at": "I have three"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: I have five years of chỗ trống in teaching. Điền experience hay experiences? Bình luận đáp án nha!",
+   "sent": "I have five years of ____ in teaching.",
+   "vi": "Tôi có năm năm ____ giảng dạy.",
+   "q_at": "I have five",
+   "opts": [
+    "experience",
+    "experiences"
+   ],
+   "opts_at": "Điền experience",
+   "cmt_at": "Bình luận",
+   "answer": "experience"
+  },
+  {
+   "t": "cta",
+   "vo": "Chúc bạn đậu phỏng vấn! Học Tiếng Anh Không Khó, Chỉ Cần Experience In Và Graduated From!",
+   "luck_at": "Chúc bạn",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Experience In Và Graduated From!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 1.110.846 lượt xem"
+}

@@ -1,0 +1,129 @@
+{
+ "id": "2027-01-16",
+ "date": "2027-01-16",
+ "keyword": "gọi món bằng tiếng anh",
+ "slug": "goi-mon-bang-tieng-anh-can-i-have-short",
+ "title": "Gọi món bằng tiếng Anh: đừng nói Give me a coffee",
+ "topic": "Gọi món lịch sự: Can I have …, please? / I'd like …, please / Can I have the bill, please?",
+ "covered": "Give me a coffee nghe như ra lệnh, thêm please vẫn chưa êm; Can I have a coffee, please?; I'd like a sandwich, please thay I want; To eat in or take away? → Take away, please; gọi ngắn A mint tea, please; tính tiền Can I have the bill, please?, Mỹ dùng the check; luyện nói Can I have a sandwich and a mint tea, please?; câu đố cuối ___ a bowl of noodle soup, please (I'd like / I like)",
+ "sources": [
+  "British Council LearnEnglish “Ordering in a café”: \"Can I have an orange juice, please?\"; \"A mint tea and a slice of lemon cake, please.\"; \"To eat in or take away?\" https://learnenglish.britishcouncil.org/free-resources/listening/a1/ordering-cafe (đã mở)",
+  "EF English Live “Polite English”: nói \"I want\" khi yêu cầu thường bị coi là bất lịch sự, gợi ý \"I'd like a cup of coffee, please\"; đổi mệnh lệnh \"Give me the newspaper\" thành câu hỏi https://englishlive.ef.com/blog/english-in-the-real-world/polite-english-2/ (đã mở)",
+  "Longman Dictionary “bill”: \"Could we have the bill, please?\", đồng nghĩa check trong tiếng Anh Mỹ; \"Can I have the check, please?\" https://www.ldoceonline.com/dictionary/bill (đã mở)",
+  "Learnercraft “politeness: using questions”: \"Give me …, please and I want …, please are not normally considered polite\" https://learnercraft.github.io/docugrammar/english-grammar/peu/peu_entries/grammar/speech-and-spoken-exchanges/politeness-using-questions (đã mở; chỉ dùng để đối chiếu, không ghi lên hình)"
+ ],
+ "visual": {
+  "kit": "xe bánh mì phố đêm Sài Gòn: đèn vàng, bảng hiệu, mái bạt sọc",
+  "hook": "tình huống: Tý đứng trước xe bánh mì, bong bóng thoại GIVE ME A COFFEE! to đỏ, cô bán hàng khựng lại"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Gọi món bằng tiếng Anh mà nói Give me a coffee, là nghe như ra lệnh đó! Cô bán hàng đứng hình luôn.",
+   "kw": "GỌI MÓN BẰNG TIẾNG ANH",
+   "bad": "Give me a coffee!",
+   "wrong_at": "Give me a coffee",
+   "big": "nghe như RA LỆNH",
+   "big_at": "ra lệnh",
+   "freeze_at": "đứng hình",
+   "src": "EF English Live"
+  },
+  {
+   "t": "please",
+   "vo": "Tý vội thêm please vào sau. Vẫn chưa êm! Give me là kiểu sai bảo, phải đổi cả câu.",
+   "try_": "Give me a coffee, please.",
+   "try_at": "thêm please",
+   "bad_at": "Vẫn chưa êm",
+   "text_at": "đổi cả câu"
+  },
+  {
+   "t": "canihave",
+   "vo": "Đổi thành câu hỏi: Can I have a coffee, please? Cho mình xin một ly cà phê nhé. Lịch sự liền!",
+   "ex": "Can I have a coffee, please?",
+   "right_at": "Can I have",
+   "vi": "Cho mình xin một ly cà phê nhé.",
+   "vi_at": "Cho mình xin",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "idlike",
+   "vo": "Hoặc nói: I'd like a sandwich, please. Nghĩa là mình muốn, mà êm tai hơn I want.",
+   "ex": "I'd like a sandwich, please.",
+   "ex_at": "I'd like a",
+   "vi": "Mình muốn một phần bánh mì kẹp.",
+   "hl_at": "êm tai hơn",
+   "no": "I want…",
+   "src": "EF English Live"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Đố nhanh! Cô bán hàng hỏi lại: To eat in or take away? Cô hỏi ăn ở đây hay mang đi, hay hỏi tiền mặt hay thẻ?",
+   "q": "To eat in or take away?",
+   "q_at": "To eat in",
+   "a": "ăn ở đây hay mang đi",
+   "a_at": "ăn ở đây",
+   "b": "tiền mặt hay thẻ",
+   "b_at": "tiền mặt"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "Là ăn ở đây hay mang đi! Muốn mang đi thì đáp gọn: Take away, please.",
+   "right_at": "ăn ở đây",
+   "ans": "Take away, please.",
+   "ans_at": "Take away",
+   "vi": "Mang đi ạ.",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "short",
+   "vo": "Bất ngờ nè: quán đông thì gọi cụt vẫn ổn, miễn là có please. A mint tea, please!",
+   "big_at": "gọi cụt vẫn ổn",
+   "ex": "A mint tea, please.",
+   "ex_at": "A mint tea",
+   "vi": "Một trà bạc hà ạ.",
+   "src": "British Council LearnEnglish"
+  },
+  {
+   "t": "bill",
+   "vo": "Ăn xong, tính tiền: Can I have the bill, please? Sang Mỹ thì đổi the bill thành the check.",
+   "ex": "Can I have the bill, please?",
+   "ex_at": "Can I have",
+   "vi": "Cho mình tính tiền nhé.",
+   "us": "the check (Mỹ)",
+   "text_at": "the check",
+   "src": "Longman Dictionary “bill”"
+  },
+  {
+   "t": "practice",
+   "vo": "Tới lượt bạn, đọc to theo mình: Can I have a sandwich and a mint tea, please?",
+   "sent": "Can I have a sandwich and a mint tea, please?",
+   "vi": "Cho mình một bánh mì kẹp và một trà bạc hà nhé.",
+   "sent_at": "Can I have"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: chỗ trống a bowl of noodle soup, please. Điền I'd like hay I like? Bình luận đáp án nha!",
+   "sent": "____ a bowl of noodle soup, please.",
+   "vi": "____ một tô mì nước ạ.",
+   "q_at": "chỗ trống",
+   "opts": [
+    "I'd like",
+    "I like"
+   ],
+   "opts_at": "Điền I'd like",
+   "cmt_at": "Bình luận",
+   "answer": "I'd like"
+  },
+  {
+   "t": "cta",
+   "vo": "Lưu lại cho chuyến du lịch tới nha! Học Tiếng Anh Không Khó, Chỉ Cần Can I Have Và Please!",
+   "save_at": "Lưu lại",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Can I Have Và Please!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 612.413 lượt xem"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-26",
+ "date": "2026-12-26",
+ "keyword": "họp bằng tiếng anh",
+ "slug": "hop-bang-tieng-anh-khong-nghe-kip-3-cau-short",
+ "title": "Họp bằng tiếng Anh mà không nghe kịp? 3 câu cứu bạn #shorts",
+ "topic": "Ba câu dùng khi không nghe kịp trong cuộc họp: nhờ nhắc lại, nhờ nói chậm, xác nhận lại ý.",
+ "covered": "Cuộc họp tiếng Anh, không nghe kịp: (1) Sorry, I didn't catch that. Could you say that again, please? (catch = nghe kịp); (2) Could you repeat that more slowly, please? (speak more slowly, không phải speak more slow); (3) Do you mean the deadline is Friday?; bẫy: What? cụt lủn nghe cộc, thay bằng Sorry? lên giọng; câu đố I didn't ___ that (catch / caught); câu chuyện Minh gật đầu Yes, yes rồi lỡ nhận việc cuối tuần.",
+ "sources": [
+  "British Council LearnEnglish “Checking understanding”: \"Could you say that again, please?\", \"Can you repeat that more slowly, please?\", \"Do you mean the hammer?\", \"I'm sorry?\" https://learnenglish.britishcouncil.org/skills/speaking/a1-speaking/checking-understanding (đã mở)",
+  "Merriam-Webster “catch”: \"to grasp by the senses or the mind\", ví dụ \"didn't catch the name\"; mục trẻ em \"didn't catch what she said\" https://www.merriam-webster.com/dictionary/catch (đã mở)",
+  "Transparent Language, MosaLingua, italki: nói What? trống không dễ bị nghe là bất lịch sự, nên dùng Sorry? hoặc Pardon? https://blogs.transparent.com/english/what-did-you-say/ (đọc qua kết quả tìm kiếm)"
+ ],
+ "visual": {
+  "kit": "cửa sổ họp trực tuyến trên màn hình máy tính: ô video nhân vật, sóng âm, nút mic (không nhái thương hiệu)",
+  "hook": "kể chuyện mở: Minh gật đầu lia lịa trong ô video, bong bóng Yes, yes; lịch cuối tuần bị đóng dấu CÓ VIỆC"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Lần đầu họp bằng tiếng Anh, Minh không nghe kịp mà cứ gật đầu: Yes, yes! Họp xong mới biết mình vừa nhận việc cuối tuần!",
+   "kw": "HỌP BẰNG TIẾNG ANH",
+   "lost_at": "không nghe kịp",
+   "say": "Yes, yes!",
+   "big_at": "Yes, yes",
+   "stamp": "VIỆC CUỐI TUẦN",
+   "stamp_at": "vừa nhận việc"
+  },
+  {
+   "t": "rescue",
+   "vo": "Không nghe kịp thì chẳng có gì phải ngại. Lưu ngay ba câu cứu bạn.",
+   "calm": "Không nghe kịp? Không sao!",
+   "calm_at": "Không nghe kịp",
+   "big": "3 CÂU CỨU BẠN",
+   "big_at": "ba câu"
+  },
+  {
+   "t": "again",
+   "vo": "Một, nhờ nhắc lại: Sorry, I didn't catch that. Could you say that again, please? Catch ở đây không phải là bắt, mà là nghe kịp.",
+   "label": "1. Nhờ nhắc lại",
+   "en": "Sorry, I didn't catch that.",
+   "en_at": "Sorry",
+   "en2": "Could you say that again, please?",
+   "en2_at": "Could you",
+   "note": "catch /kætʃ/ = nghe kịp",
+   "hl_at": "Catch ở đây",
+   "src": "British Council · Merriam-Webster “catch”"
+  },
+  {
+   "t": "slowly",
+   "vo": "Hai, nhờ nói chậm: Could you repeat that more slowly, please? Bạn nhắc lại chậm hơn được không?",
+   "label": "2. Nhờ nói chậm",
+   "en": "Could you repeat that more slowly, please?",
+   "text_at": "Could you",
+   "vi": "Bạn nhắc lại chậm hơn được không?",
+   "vi_at": "Bạn nhắc lại",
+   "src": "British Council “Checking understanding”"
+  },
+  {
+   "t": "miniquiz",
+   "vo": "Đố nhanh, câu nào chuẩn: Please speak more slow, hay Please speak more slowly?",
+   "opts": [
+    "Please speak more slow.",
+    "Please speak more slowly."
+   ],
+   "q_at": "Đố nhanh",
+   "opts_at": "Please speak",
+   "countdown": 3
+  },
+  {
+   "t": "minianswer",
+   "pause_before": 3.5,
+   "vo": "Slowly! Speak là động từ, nên chữ tả cách nói phải là trạng từ: slowly.",
+   "right": "speak more SLOWLY ✓",
+   "right_at": "Slowly",
+   "why": "động từ + trạng từ",
+   "hl_at": "trạng từ"
+  },
+  {
+   "t": "confirm",
+   "vo": "Ba, xác nhận lại ý: Do you mean the deadline is Friday? Ý bạn là hạn chót vào thứ sáu, đúng không?",
+   "label": "3. Xác nhận lại ý",
+   "en": "Do you mean the deadline is Friday?",
+   "text_at": "Do you mean",
+   "vi": "Ý bạn là hạn chót vào thứ sáu?",
+   "vi_at": "Ý bạn là",
+   "src": "Mẫu “Do you mean…?”: British Council"
+  },
+  {
+   "t": "whattrap",
+   "vo": "Bẫy nè: hỏi cụt lủn What? dễ bị nghe là cộc lốc. Hãy nói Sorry? và lên giọng ở cuối.",
+   "bad": "What?",
+   "bad_at": "What",
+   "good": "Sorry? ↗",
+   "good_at": "Sorry",
+   "up_at": "lên giọng"
+  },
+  {
+   "t": "practice",
+   "vo": "Bật mic, đọc theo mình: Sorry, I didn't catch that. Could you say that again, please?",
+   "sent": "Sorry, I didn't catch that. Could you say that again, please?",
+   "mic_at": "Bật mic",
+   "sent_at": "Sorry",
+   "hl_at": "Could you"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: Sorry, I didn't chỗ trống that. Điền catch hay caught? Bình luận đáp án nha!",
+   "sent": "Sorry, I didn't ____ that.",
+   "q_at": "Sorry",
+   "opts": [
+    "catch",
+    "caught"
+   ],
+   "opts_at": "Điền catch",
+   "cmt_at": "Bình luận",
+   "answer": "catch"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Không Nghe Kịp Thì Hỏi Lại!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Không Nghe Kịp Thì Hỏi Lại!",
+   "end_at": "Học Tiếng Anh Không Khó",
+   "big_at": "Chỉ Cần"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 74.590 lượt xem"
+}

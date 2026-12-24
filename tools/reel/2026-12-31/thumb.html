@@ -1,0 +1,15 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../node_modules/@fontsource/be-vietnam-pro/700.css"><link rel="stylesheet" href="../../node_modules/@fontsource/be-vietnam-pro/800.css">
+<link rel="stylesheet" href="../../node_modules/@fontsource/phudu/800.css"><link rel="stylesheet" href="../../node_modules/@fontsource/baloo-2/800.css"><link rel="stylesheet" href="../../node_modules/@fontsource/chakra-petch/700.css">
+<link rel="stylesheet" href="../../shared/base.css"><link rel="stylesheet" href="kit.css"></head>
+<body><div id="stage"><div id="layers" style="position:absolute;inset:0"></div><img id="logo" src="../../logo.png" style="width:130px;height:130px;top:90px"></div>
+<script src="../../shared/engine.js"></script><script src="kit.js"></script><script>
+const o={cam:document.getElementById('layers'),ticks:[],sc:{i:0}};bg(o,'river');
+fw(o,[{x:260,y:900,r:430,c:'#ffd35a',t:.2},{x:830,y:900,r:430,c:'#5fe3ff',t:.3},{x:540,y:200,r:300,c:'#ff5fa2',t:.1},{x:130,y:330,r:200,c:'#a98bff',t:.4}]);
+C(o,'HAPPY<br>NEW',235,'font-size:270px;line-height:.92','T glow');
+E(o,'YEAR',30,800,500,'text-align:center;font-size:216px;text-shadow:0 0 20px #ff8a4d,0 10px 0 '+N,'T y');
+E(o,'YEAR<span style="color:#ff4d5e">S</span>',535,800,520,'text-align:center;font-size:190px;padding-top:14px;color:#5fe3ff;text-shadow:0 0 20px #3f7bff,0 10px 0 '+N,'T');
+clock(o,540,1205,170,()=>['?',1,-20]);
+E(o,'<div class="T" style="background:var(--gold);color:'+N+';border-radius:30px;border:10px solid #fff;font-size:132px;line-height:1.05;text-align:center;padding:4px 0 26px;white-space:nowrap">CÓ S HAY KHÔNG?</div>',25,1390,1030,'rotate:-2deg');
+o.ticks.forEach(f=>f(1));
+</script></body></html>

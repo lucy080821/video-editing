@@ -1,0 +1,134 @@
+{
+ "id": "2027-01-20",
+ "date": "2027-01-20",
+ "keyword": "cách dùng in on at chỉ nơi chốn",
+ "slug": "cach-dung-in-on-at-chi-noi-chon-short",
+ "title": "Cách dùng in on at chỉ nơi chốn: in the sky hay on the sky? #shorts",
+ "topic": "Giới từ in, on, at chỉ nơi chốn, bẫy chữ \"trên\" và cặp on the bus, in a taxi.",
+ "covered": "in the sky (không phải on the sky); The sun is high in the sky; in = bên trong không gian lớn hơn (in the box, in Hanoi, in Vietnam); on = trên bề mặt và trên đường phố (on the table, on the wall, on Hue Street); at = điểm hoặc địa chỉ chính xác (at the entrance, at 15 Hue Street); on the bus / on a plane / on the train nhưng in a car / in a taxi; câu luyện I'm on the bus. See you at the station in Hanoi; đố She's waiting ___ the bus stop (in/at)",
+ "sources": [
+  "British Council LearnEnglish “Prepositions of place”: in cho nơi nằm trong không gian lớn hơn (box, house, city, country) và in a car, in a taxi; on cho bề mặt, đường phố (\"There's a market on James Street\") và một số phương tiện công cộng (\"He's on the bus now\", on a plane, on the train); at cho địa chỉ và vị trí chính xác (\"I live at 15 Craig Street\", \"He's waiting at the entrance\", \"See you at the train station!\"). https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/prepositions-place (đã mở)",
+  "Merriam-Webster “sky”: ví dụ \"The sun was high in the sky\", \"There wasn't a cloud in the sky\". https://www.merriam-webster.com/dictionary/sky (đã mở)"
+ ],
+ "visual": {
+  "kit": "bản đồ thành phố isometric: nhà, xe buýt, taxi, mây, ghim vị trí",
+  "hook": "đố nơi chốn: đám mây trôi trên thành phố isometric, hai ghim IN và ON tranh nhau cắm vào"
+ },
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "In the sky hay on the sky? Cách dùng in, on, at chỉ nơi chốn hay gài bẫy bạn ở đúng chữ trên, như là trên trời!",
+   "kw": "CÁCH DÙNG IN ON AT CHỈ NƠI CHỐN",
+   "a": "in the sky",
+   "a_at": "In the sky",
+   "b": "on the sky",
+   "b_at": "on the sky",
+   "vi": "trên trời?",
+   "big_at": "trên trời"
+  },
+  {
+   "t": "sky_answer",
+   "vo": "Đáp án: in the sky! Cứ hình dung mặt trời nằm trong bầu trời: The sun is high in the sky.",
+   "wrong": "on the sky",
+   "right": "in the sky",
+   "right_at": "in the sky",
+   "sent": "The sun is high in the sky.",
+   "vi": "Mặt trời ở trên cao.",
+   "text_at": "The sun",
+   "src": "Merriam-Webster “sky”"
+  },
+  {
+   "t": "in_zone",
+   "vo": "In là ở trong một không gian lớn hơn: in the box, trong hộp. In Hanoi, ở Hà Nội. In Vietnam, ở Việt Nam.",
+   "word": "IN = bên trong",
+   "big_at": "In là",
+   "ex1": "in the box",
+   "ex1_at": "in the box",
+   "ex2": "in Hanoi",
+   "ex2_at": "In Hanoi",
+   "ex3": "in Vietnam",
+   "ex3_at": "In Vietnam",
+   "src": "British Council “Prepositions of place”"
+  },
+  {
+   "t": "on_surface",
+   "vo": "On là ở trên bề mặt: on the table, on the wall. Đường phố cũng đi với on: on Hue Street.",
+   "word": "ON = trên bề mặt, trên phố",
+   "big_at": "On là",
+   "ex1": "on the table",
+   "ex1_at": "on the table",
+   "ex2": "on the wall",
+   "ex2_at": "on the wall",
+   "ex3": "on Hue Street",
+   "ex3_at": "on Hue",
+   "src": "British Council “Prepositions of place”"
+  },
+  {
+   "t": "at_pin",
+   "vo": "At là một điểm chính xác, như ghim trên bản đồ: at the entrance, ở lối vào. Có số nhà cũng dùng at: at fifteen Hue Street.",
+   "word": "AT = đúng một điểm",
+   "big_at": "At là",
+   "ex1": "at the entrance",
+   "ex1_at": "at the entrance",
+   "ex2": "at 15 Hue Street",
+   "ex2_at": "at fifteen",
+   "src": "British Council “Prepositions of place”"
+  },
+  {
+   "t": "mini_quiz",
+   "vo": "Đố nhanh: đi xe buýt và đi taxi. Cái nào dùng on, cái nào dùng in?",
+   "left": "___ the bus",
+   "left_at": "đi xe buýt",
+   "right_txt": "___ a taxi",
+   "taxi_at": "đi taxi",
+   "opts": [
+    "on",
+    "in"
+   ],
+   "opts_at": "Cái nào"
+  },
+  {
+   "t": "mini_answer",
+   "pause_before": 3.5,
+   "vo": "On the bus, nhưng in a taxi! Xe buýt, tàu hỏa, máy bay đi với on. Còn ô tô con và taxi thì dùng in.",
+   "ans1": "on the bus",
+   "right_at": "On the bus",
+   "ans2": "in a taxi",
+   "good_at": "in a taxi",
+   "note": "on: bus, train, plane · in: car, taxi",
+   "hl_at": "Xe buýt",
+   "src": "British Council “Prepositions of place”"
+  },
+  {
+   "t": "practice",
+   "vo": "Đọc theo mình nhé: I'm on the bus. See you at the station in Hanoi!",
+   "sent": "I'm on the bus. See you at the station in Hanoi!",
+   "vi": "Mình đang trên xe buýt. Hẹn gặp ở nhà ga tại Hà Nội!",
+   "text_at": "I'm on",
+   "hl_at": "See you"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Câu cuối: She's waiting chỗ trống the bus stop. Cô ấy đang đợi ở trạm xe buýt. In hay at? Bình luận đáp án nha!",
+   "sent": "She's waiting ____ the bus stop.",
+   "vi": "Cô ấy đang đợi ở trạm xe buýt.",
+   "q_at": "She's waiting",
+   "opts": [
+    "in",
+    "at"
+   ],
+   "opts_at": "In hay at",
+   "cmt_at": "Bình luận",
+   "answer": "at (vị trí chính xác, một điểm)"
+  },
+  {
+   "t": "cta",
+   "vo": "Ghim ba chữ này lên bản đồ của bạn nhé! Học Tiếng Anh Không Khó, Chỉ Cần Trong Là In, Trên Mặt Là On, Đúng Điểm Là At!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Trong Là In, Trên Mặt Là On, Đúng Điểm Là At!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 340.324 lượt xem"
+}

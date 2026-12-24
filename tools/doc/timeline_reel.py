@@ -66,6 +66,7 @@ for i, s in enumerate(scenes):
     if i:
         sfx.append((t0, 'riser' if s['t'] in ('chapter',) else TR[i % len(TR)], 0.55 if s['t'] != 'chapter' else 0.5))
     if s['t'] == 'chapter': sfx.append((t0 + 0.9, 'stamp', 0.45)); sfx.append((t0 + 1.4, 'marker', 0.5))
+    for n in range(int(pauses[i])): sfx.append((t0 + 0.4 + n, 'tick', 0.45))  # đếm ngược cho người xem trả lời
     if s['t'] == 'stat': sfx.append((t0 + 0.6, 'count', 0.35))
     kmap = {'stamp_at': 'stamp', 'wrong_at': 'buzz', 'right_at': 'ding', 'hl_at': 'marker', 'big_at': 'pop', 'check_at': 'ding', 'guess_at': 'scribble', 'clue_at': 'marker', 'timer_at': 'tick', 'chunk_at': 'ding', 'good_at': 'ding', 'bad_at': 'buzz', 'join_at': 'ding', 'text_at': 'marker', 'climb_at': 'pop'}
     last = -9

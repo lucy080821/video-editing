@@ -1,0 +1,12 @@
+/* Khung chung; mỗi reel tự đặt :root{--subbg;--subfg;--subon;--srcbg;--srcfg} và font qua @import */
+*{box-sizing:border-box}html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000}
+.scene{position:absolute;inset:0;overflow:hidden;display:none}
+.cam{position:absolute;inset:0;transform-origin:50% 45%}
+.abs{position:absolute}
+#logo{position:absolute;right:40px;top:150px;width:100px;height:100px;z-index:60;border-radius:50%;box-shadow:0 0 0 5px #fff}
+#src{position:absolute;left:60px;top:1290px;z-index:60;max-width:960px;font:700 24px 'Be Vietnam Pro';background:var(--srcbg,#0d3b66);color:var(--srcfg,#fff);padding:8px 18px;border-radius:30px}
+#src b{color:var(--subon,#ffc93c);margin-right:8px}
+#sub{position:absolute;left:60px;right:60px;bottom:400px;z-index:70;text-align:center}
+#sub span.box{display:inline-block;font:800 56px/1.22 'Be Vietnam Pro';color:var(--subfg,#fff);background:var(--subbg,rgba(10,20,40,.94));padding:12px 28px 16px;border-radius:12px}
+#sub i{font-style:normal}#sub i.on{color:var(--subon,#ffc93c)}

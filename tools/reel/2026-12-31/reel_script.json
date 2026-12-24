@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-31",
+ "keyword": "chúc mừng năm mới tiếng anh",
+ "slug": "chuc-mung-nam-moi-tieng-anh-short",
+ "title": "Chúc mừng năm mới tiếng Anh: Happy New Year hay Happy New Years? #shorts",
+ "topic": "Chúc mừng năm mới bằng tiếng Anh cho đúng: Happy New Year không thêm s, I wish you thì phải có a, New Year's Eve là ngày 31/12",
+ "covered": "Chúc mừng năm mới tiếng Anh: Happy New Year (không thêm s, vì chỉ chúc MỘT năm mới; Happy New Years là sai khi chúc năm mới); đứng một mình thì không cần a, đứng sau I wish you thì phải có a: I wish you a happy new year; New Year's Eve = ngày/tối 31/12, New Year's Day = 1/1, có 's; đáp lại The same to you!; câu luyện I wish you a happy and healthy new year; câu đố Have ___ happy new year! (a hay không điền gì)",
+ "sources": [
+  "Merriam-Webster “New Year's Eve”: \"December 31\", \"the last day of the year\", nhất là buổi tối 31/12. https://www.merriam-webster.com/dictionary/New%20Year%27s%20Eve (đã mở)",
+  "Longman (LDOCE) “New Year's Eve”: ngày cuối năm dương lịch, 31 December; dấu nhấn ˌNew Year's ˈEve. https://www.ldoceonline.com/dictionary/new-year-s-eve (đã mở)",
+  "The Editor's Manual “Happy New Year”: lời chúc là \"Happy New Year\", không phải \"Happy New Year's\" hay \"Happy New Years\"; ví dụ \"I wished Lulu a happy new year.\"; New Year's Day, New Year's Eve có dấu sở hữu. https://editorsmanual.com/articles/happy-new-year/ (đã mở)",
+  "YourDictionary “Is It Happy New Year or Years?”: chúc đầu năm thì nói \"Happy New Year!\"; \"Happy New Years!\" thành ra chúc nhiều năm. https://www.yourdictionary.com/articles/happy-new-year-or-years (đã mở)",
+  "Merriam-Webster “the same to you”: \"used to return a greeting or insult\". https://www.merriam-webster.com/dictionary/same%20to%20you (đã mở)"
+ ],
+ "visual": {
+  "kit": "đêm pháo hoa trên thành phố, đồng hồ đếm ngược",
+  "hook": "câu hỏi: hai chùm pháo hoa nổ ra hai chữ YEAR và YEARS, đồng hồ đếm ngược ở giữa"
+ },
+ "music_prompt": "Festive New Year countdown background music, sparkling synth bells, light four on the floor beat, warm bass, hopeful, 112 BPM, no vocals, quiet background",
+ "scenes": [
+  {
+   "t": "hook",
+   "vo": "Chúc mừng năm mới tiếng Anh là Happy New Year, hay Happy New Years có chữ s? Chọn nhanh trước khi pháo hoa nổ nhé!",
+   "kw": "CHÚC MỪNG NĂM MỚI TIẾNG ANH",
+   "a": "Happy New Year",
+   "a_at": "Happy New Year",
+   "b": "Happy New Years",
+   "b_at": "Happy New Years",
+   "big": "CHỌN NHANH!",
+   "big_at": "Chọn nhanh"
+  },
+  {
+   "t": "firework",
+   "vo": "Đáp án là Happy New Year, không có s. Bạn đang chúc một năm mới thôi. Thêm s vào là thành nhiều năm mất rồi.",
+   "right": "Happy New Year!",
+   "right_at": "Happy New Year",
+   "one": "1 năm mới",
+   "one_at": "một năm mới",
+   "wrong": "Happy New Years",
+   "wrong_at": "Thêm s vào",
+   "src": "The Editor's Manual “Happy New Year”"
+  },
+  {
+   "t": "sentence",
+   "vo": "Muốn nói dài hơn, ấm áp hơn, thì thêm I wish you, nghĩa là mình chúc bạn.",
+   "text": "I wish you …",
+   "vi": "Mình chúc bạn …",
+   "text_at": "I wish you",
+   "vi_at": "mình chúc bạn"
+  },
+  {
+   "t": "midquiz",
+   "vo": "Nhưng câu này đang thiếu một chữ: I wish you happy new year. Bạn thấy thiếu chữ gì?",
+   "sent": "I wish you ▢ happy new year.",
+   "sent_at": "I wish you happy",
+   "q": "Thiếu chữ gì?",
+   "q_at": "thiếu chữ gì",
+   "answer": "a"
+  },
+  {
+   "t": "reveal",
+   "pause_before": 3.5,
+   "vo": "Thiếu chữ a! I wish you a happy new year. Trong câu, year là danh từ đếm được số ít, nên cần a. Còn Happy New Year đứng một mình thì khỏi cần.",
+   "good": "I wish you a happy new year.",
+   "good_at": "Thiếu chữ a",
+   "hl": "a",
+   "hl_at": "a happy new year",
+   "why": "year: đếm được, số ít → cần a",
+   "why_at": "danh từ đếm được",
+   "alone": "Happy New Year! (đứng một mình: không cần a)",
+   "alone_at": "đứng một mình",
+   "src": "The Editor's Manual: “I wished Lulu a happy new year.”"
+  },
+  {
+   "t": "calendar",
+   "vo": "Bất ngờ nhỏ: New Year ở hai chỗ này lại có s. Ba mươi mốt tháng mười hai là New Year's Eve, mùng một tháng một là New Year's Day.",
+   "eve": "New Year's Eve",
+   "eve_date": "31/12",
+   "eve_at": "Ba mươi mốt",
+   "day": "New Year's Day",
+   "day_date": "1/1",
+   "day_at": "mùng một tháng một",
+   "note": "'s = của năm mới",
+   "text_at": "lại có s",
+   "src": "Merriam-Webster “New Year's Eve”"
+  },
+  {
+   "t": "reply",
+   "vo": "Được chúc rồi thì đáp lại sao? Bạn nói: The same to you! Nghĩa là: bạn cũng vậy nhé!",
+   "ask": "Happy New Year!",
+   "ask_at": "Được chúc rồi",
+   "ans": "The same to you!",
+   "ans_at": "The same to you",
+   "vi": "Bạn cũng vậy nhé!",
+   "vi_at": "bạn cũng vậy",
+   "src": "Merriam-Webster “the same to you”"
+  },
+  {
+   "t": "practice",
+   "vo": "Giờ đọc theo mình nào: I wish you a happy and healthy new year.",
+   "sent": "I wish you a happy and healthy new year.",
+   "vi": "Chúc bạn một năm mới vui vẻ, khỏe mạnh.",
+   "sent_at": "I wish you"
+  },
+  {
+   "t": "quiz",
+   "pause_before": 3.5,
+   "vo": "Đố bạn: Have chỗ trống happy new year! Điền a, hay không điền gì? Bình luận đáp án nha!",
+   "sent": "Have ____ happy new year!",
+   "q_at": "Đố bạn",
+   "opts": [
+    "a",
+    "không điền gì"
+   ],
+   "opts_at": "Điền a",
+   "cmt_at": "Bình luận",
+   "answer": "a"
+  },
+  {
+   "t": "cta",
+   "vo": "Học Tiếng Anh Không Khó, Chỉ Cần Chúc Một Năm Thì Bỏ Chữ S!",
+   "end1": "Học Tiếng Anh Không Khó,",
+   "end2": "Chỉ Cần Chúc Một Năm Thì Bỏ Chữ S!",
+   "end_at": "Học Tiếng Anh Không Khó"
+  }
+ ],
+ "date": "2026-12-31",
+ "demand": "Có trong gợi ý Google và YouTube (đo 23-24/12/2026)"
+}
