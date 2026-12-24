@@ -37,8 +37,12 @@ Cả hai lịch đều chạy ngay trong phiên này.
 
 **Mọi video dài và reel từ nay làm y chang phong cách video 26/12/2026 "Nguyên lý Tam Giác Đều".** Mẫu và công cụ ở `tools/doc/tamgiac/`, đọc `README.md` trong đó trước khi làm. Mục này thay mọi quy định cũ về nền, bộ hình, bảng màu trong `data/videostyle.json` và `data/reelstyle.json`.
 
-- **Vox cắt giấy hiện đại:** nền giấy màu tươi phẳng (vàng, xanh trời, đỏ cam, xanh lá, hồng, xanh dương, trắng, đen), đổi màu theo từng cảnh.
-- **Không** dùng giấy kraft, giấy da, giấy báo cũ, tông nâu hay kiểu hồ sơ lịch sử.
+- **Khung chung là Vox cắt giấy:** giấy cắt dán nhiều lớp, đổi nền theo từng cảnh.
+- **Nền giấy, màu đồ vật và kiểu chữ thay đổi nhẹ theo nội dung** (anh Tuấn chốt 24/12/2026), khung chung và chuyển động vẫn giữ:
+  - Giảng bài, mẹo học, từ vựng, ngữ pháp: giấy màu tươi phẳng như video mẫu (vàng, xanh trời, đỏ cam, xanh lá, hồng, xanh dương). Không dùng giấy kraft hay kiểu cổ.
+  - Lịch sử, nguồn gốc từ: cũ kỹ hơn một chút, ví dụ giấy ngả vàng, màu trầm, chữ có chân, ảnh tư liệu. Vẫn sáng, dễ đọc.
+  - Tài liệu, nghiên cứu, số liệu: ví dụ giấy trắng kẻ ô, trang in, bút tô dòng, ít màu.
+  - Nội dung khác: tự chọn chất giấy và màu cho hợp, ghi vào `visual.kit` của `data/catalog.json`.
 - Đồ vật là ảnh thật dạng chấm halftone đen trắng, viền trắng, bóng cứng. Chữ nằm trên miếng giấy cắt lệch.
 - **Hạn chế vẽ người.** Nhân vật thể hiện bằng đồ vật (ví dụ Nam là mũ bảo hộ).
 - **Motion graphic chuyển động liên tục:** mảnh giấy luôn trôi, máy quay luôn lia, mỗi ý trong lời đọc có một miếng giấy bay vào đúng nhịp. Không cảnh nào mở đầu trống quá 0,9 giây (kiểm tra bằng `gap.js`).

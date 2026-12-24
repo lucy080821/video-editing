@@ -8,7 +8,7 @@ cd ~/doc && npm init -y && npm i @fontsource/anton @fontsource/be-vietnam-pro @f
 mkdir -p ~/doc/tamgiac/out ~/doc/tamgiac/v ~/doc/tamgiac/raw && echo '[]' > ~/doc/tamgiac/v/chunks.json
 ```
 
-Video mới: chép thư mục này sang tên khác, viết lại `vo.py`, `canh1.js`, `canh2.js` và bảng nhạc trong `mix.py`. Giữ nguyên `eng.js`, `base.css`, `st/`.
+Video mới: chép thư mục này sang tên khác, viết lại `vo.py`, `canh1.js`, `canh2.js` và bảng nhạc trong `mix.py`. Giữ nguyên phần chuyển động trong `eng.js`. Đổi chất giấy, màu, chữ theo nội dung (xem `CLAUDE.md`) thì sửa bản chép: bảng màu ở đầu `eng.js`, font trong `base.css`, vân giấy `st/giay.png`.
 
 ## Reel khổ dọc 1080×1920
 
