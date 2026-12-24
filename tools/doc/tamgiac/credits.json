@@ -1,0 +1,276 @@
+{
+ "cup": {
+  "f": "breakfast_0",
+  "page": "https://pixabay.com/vectors/drink-coffee-tea-beverage-156144/",
+  "type": "vector/svg",
+  "tr": 0.33,
+  "big": "https://pixabay.com/get/g8b01e3ad69476839801a106d7bc7e8b4a342ccaebedd2083e6ca38da7596c49846b6fb313b63bec65bca893437e57c2766f25111b0abf154055069734cab5da2_1280.png",
+  "user": "OpenClipart-Vectors"
+ },
+ "mug": {
+  "f": "coffee_1",
+  "page": "https://pixabay.com/vectors/coffee-cup-drink-hot-drink-34251/",
+  "type": "vector/svg",
+  "tr": 0.41,
+  "big": "https://pixabay.com/get/g5b46fa75a5e14558e99e6aa8fe265fc91e6322ba378f19f578c7d3bc52e26988a53008681b64c64ec0fb1ba0c0a38a92_1280.png",
+  "user": "Clker-Free-Vector-Images"
+ },
+ "palm": {
+  "f": "island_1",
+  "page": "https://pixabay.com/vectors/coconut-tree-palm-tree-dune-tree-1892861/",
+  "type": "vector/svg",
+  "tr": 0.62,
+  "big": "https://pixabay.com/get/g78b8d062d763d628dbf34621884eb50cc6c6dd3b92772b3075c16a42b49ce2d90818c6bb1a460dba31f7fbc913f8225f47ea6617ee3646fca88c1537660ef685_1280.png",
+  "user": "95C"
+ },
+ "bags": {
+  "f": "suitcase_0",
+  "page": "https://pixabay.com/photos/suitcase-stack-old-antique-2708829/",
+  "type": "photo",
+  "tr": 0.34,
+  "big": "https://pixabay.com/get/g401cc26dbe1881fcf6b938cd5f56d27d6769880a5df7d8879969bef0d2b4349300f424b26dc0d0eee71157a4a07ca5341e99f89e8729236d7ebedceb5fa5715c_1280.png",
+  "user": "Alexas_Fotos"
+ },
+ "book": {
+  "f": "dictionary_0",
+  "page": "https://pixabay.com/photos/bibel-heart-christianity-jesus-2615221/",
+  "type": "photo",
+  "tr": 0.56,
+  "big": "https://pixabay.com/get/g8ec5e46717087dd360760c2a46db4eeb1377ba170d3b4c6e6f10f812eb125461ddbbec70687dd4751099cbde6e090c8f6e4da7ed0601a135b0b2a8eb68d153cc_1280.png",
+  "user": "DreamPixer"
+ },
+ "mic": {
+  "f": "mic_2",
+  "page": "https://pixabay.com/illustrations/microphone-radio-audio-record-1018787/",
+  "type": "illustration",
+  "tr": 0.79,
+  "big": "https://pixabay.com/get/g196b267d311f44466e9a7f290a35b38cf413c954ef10dd3696b571ea645bc5a53b6d7b937a4942b54558b351ada96840d0cf99df7e9538b286d13950110dcabf_1280.png",
+  "user": "Alemon"
+ },
+ "phone": {
+  "f": "phone_2",
+  "page": "https://pixabay.com/photos/phone-smart-phone-android-black-2435642/",
+  "type": "photo",
+  "tr": 0.75,
+  "big": "https://pixabay.com/get/g70b8eb88618ecf75d65cd67e30b8ec09470cc2ed021ee1ef5af0a627785a5f43baa91363c66c861382964534484c24b4a393d22086110733fe208fb0206ce9cc_1280.png",
+  "user": "thommas68"
+ },
+ "clock": {
+  "f": "clock_0",
+  "page": "https://pixabay.com/photos/clock-alarm-clock-time-time-display-2545142/",
+  "type": "photo",
+  "tr": 0.49,
+  "big": "https://pixabay.com/get/g0858fb8ab2688d8715f6e77ca1dd70f326d808226bd4a0843ffe93e44e1cd2f3d32cf205339c77fe190dfbb134cc7405be125dfd5074227a481af47423f8c3ff_1280.png",
+  "user": "Momentmal"
+ },
+ "key": {
+  "f": "key_0",
+  "page": "https://pixabay.com/photos/antique-key-vintage-key-key-2706188/",
+  "type": "photo",
+  "tr": 0.69,
+  "big": "https://pixabay.com/get/g3d27272cf0739b9b0bdad72e66d4fd002fe5bcb425080d81c08067fa079ca2d09813467d3f27a3cd078bc8655c2a9d08ea4badf711094b03bf5d231b30627a02_1280.png",
+  "user": "Momentmal"
+ },
+ "door": {
+  "f": "door_1",
+  "page": "https://pixabay.com/photos/door-old-blue-old-door-2788439/",
+  "type": "photo",
+  "tr": 0.37,
+  "big": "https://pixabay.com/get/g3bababbc132d5f2781fcd561c264a84eb997bae1cd2afed9ad75c3ba1f7a009bb03eab5d4bc389a7a8754499d78ce8c566a88395d17d67f88b0d8fc9388556f4_1280.png",
+  "user": "Momentmal"
+ },
+ "hand": {
+  "f": "hand_0",
+  "page": "https://pixabay.com/photos/pointing-hand-hand-gesture-10465452/",
+  "type": "photo",
+  "tr": 0.64,
+  "big": "https://pixabay.com/get/gb0f8c5ca02b69477b3a5c8d5c2b32f4375ffdccfe6cc7ac64e028f815404d0073c912b84b539ae12b9dd0e5fe144860a92bf122cc68e097f7c462831c4bb7779_1280.png",
+  "user": "Picsbix"
+ },
+ "bread": {
+  "f": "bread_0",
+  "page": "https://pixabay.com/photos/roll-star-roll-kaiser-roll-bun-2735125/",
+  "type": "photo",
+  "tr": 0.61,
+  "big": "https://pixabay.com/get/g8df134de4f84b18ae90475b83c202eccb8de210fe6681713dd3610bda4970957c3ae057cbc2ed2615c66ed705a0d41e12352aa8e9666b5d32b8dbc5c9b9b0968_1280.png",
+  "user": "Ralphs_Fotos"
+ },
+ "meat": {
+  "f": "meat_0",
+  "page": "https://pixabay.com/photos/steak-beef-food-dinner-asparagus-10412247/",
+  "type": "photo",
+  "tr": 0.38,
+  "big": "https://pixabay.com/get/g2909d63da85834dd0cc269158096f2cb1fae8f50ec8b1105860cc25101c20101a3f900d23d9362e5a73551db74d9c7e196d2bc7d1e248b13d6c1eaa12f01e312_1280.png",
+  "user": "flutie8211"
+ },
+ "trophy": {
+  "f": "star_2",
+  "page": "https://pixabay.com/illustrations/cup-champion-nr1-winner-award-1614530/",
+  "type": "illustration",
+  "tr": 0.72,
+  "big": "https://pixabay.com/get/g4cf567b8a2c185c666d50c7c1fd07e0a2622ce9da9efdd9e8d8072315d3a2d3272decd42a5ab18100fcafd92877b4abd055f3d9c7965054d108e5d72c2244cde_1280.png",
+  "user": "qimono"
+ },
+ "crane": {
+  "f": "crane_2",
+  "page": "https://pixabay.com/photos/loads-chains-crane-hanger-hook-2495144/",
+  "type": "photo",
+  "tr": 0.7,
+  "big": "https://pixabay.com/get/gcca27775d42df0316bf0c118328859fa0c36739df9d5c6bd71fa402fc09b184bec380bff023f5535f47da2ba15aa8bc7ec76963d46f2b3e0bf31b3c5992c2e32_1280.png",
+  "user": "Momentmal"
+ },
+ "hook": {
+  "f": "crane_1",
+  "page": "https://pixabay.com/photos/crane-construction-crane-boom-2537934/",
+  "type": "photo",
+  "tr": 0.78,
+  "big": "https://pixabay.com/get/g2bdfca534f3382126b76d43d9d45feb9cb70eb99f73d945bdeab52bd13226b6bf9ed3afc7b9869c17f35a576a594b16aee471fbe4aac146dadf8b0b0063e6c49_1280.png",
+  "user": "Momentmal"
+ },
+ "radio": {
+  "f": "radio_1",
+  "page": "https://pixabay.com/illustrations/ai-generated-radio-sound-audio-9489475/",
+  "type": "illustration",
+  "tr": 0.48,
+  "big": "https://pixabay.com/get/g134827c8ac29afa086e27478cb4642af00b9a8977288a2b78e285d41501d0d847b5f73c445af79e90e820618a1a5e1b8b60f93ac4cd76cca495f4077360cc80e_1280.png",
+  "user": "olenchic"
+ },
+ "speaker": {
+  "f": "speaker_2",
+  "page": "https://pixabay.com/vectors/loudspeaker-speaker-audio-music-148969/",
+  "type": "vector/svg",
+  "tr": 0.21,
+  "big": "https://pixabay.com/get/g4d983f14daa636317734119b720fd1feb90dabcfb208217a2fb2dba80b8f2d010ea8c9072156648168a22df559151ae0630abdb11f512b333df74f46c46d0a4f_1280.png",
+  "user": "OpenClipart-Vectors"
+ },
+ "pencil": {
+  "f": "pencil_0",
+  "page": "https://pixabay.com/photos/colored-pencils-wooden-pencils-2553343/",
+  "type": "photo",
+  "tr": 0.77,
+  "big": "https://pixabay.com/get/g244d058bedb84065c4d7c09228734341bd74e7bcd8b5f6971a9f345bab31b45f3048eb5ba4acfc24e9424eb1771b3de0ca22a620d45ee62ae62ebd7fe0c25aeb_1280.png",
+  "user": "Angeleses"
+ },
+ "glass": {
+  "f": "magnifier_0",
+  "page": "https://pixabay.com/photos/magnifying-glass-detective-lens-2681173/",
+  "type": "photo",
+  "tr": 0.85,
+  "big": "https://pixabay.com/get/g2f6ff6371de0c11209b117ca9fc9f8d39cc18ed6fc171fb5cb51717991bf2a84baa2ae214cc327ea7e2b1f12d31426ac3b8a4e79e4b6e21cd8973aa6a5fb0fc8_1280.png",
+  "user": "bluebudgie"
+ },
+ "eiffel": {
+  "f": "eiffel_2",
+  "page": "https://pixabay.com/vectors/eiffel-tower-paris-silhouette-307022/",
+  "type": "vector/svg",
+  "tr": 0.85,
+  "big": "https://pixabay.com/get/gd9a1db0230e76bad638121ea805d9d4485ecb07a1f3476c308b3268759e365a221ec84f50ba444a3273a0befed8ebfa18138ed4d5e88ff172f5aaa2481a90bab_1280.png",
+  "user": "Clker-Free-Vector-Images"
+ },
+ "gift": {
+  "f": "gift_0",
+  "page": "https://pixabay.com/vectors/gift-box-gift-box-birthday-4536515/",
+  "type": "vector/ai",
+  "tr": 0.0,
+  "big": "https://pixabay.com/get/gea74e3fa6783381b73f43cdc4660285672e8dc9fabc342785ec47cd0e928fd663fb1b50c0bb33e54153689ef60599036497256be54575453a1730326c42b7d00_1280.png",
+  "user": "dapple-designers"
+ },
+ "camera": {
+  "f": "camera_0",
+  "page": "https://pixabay.com/photos/polaroid-camera-photo-vintage-1933642/",
+  "type": "photo",
+  "tr": 0.61,
+  "big": "https://pixabay.com/get/gf66776a64b6b10cfcfb9eddbf139a450b3f6930ff49f50feab8d8c37377eba173d1385894ce80d2a968f4297e435ea0e20986ad97735fd5d11e12787bad50899_1280.png",
+  "user": "bijutoha"
+ },
+ "trowel": {
+  "f": "trowel_3",
+  "page": "https://pixabay.com/vectors/trowel-tool-digging-dirt-gardening-24259/",
+  "type": "vector/svg",
+  "tr": 0.72,
+  "big": "https://pixabay.com/get/gf17f6faa5e83f3fea6004d96388713b8a095701ca4eaae1fd05343c78735bf0ad6132a06943d2bb14122621c690d5304_1280.png",
+  "user": "Clker-Free-Vector-Images"
+ },
+ "paint": {
+  "f": "bucket_3",
+  "page": "https://pixabay.com/vectors/paint-paintbrush-wall-paint-117599/",
+  "type": "vector/svg",
+  "tr": 0.29,
+  "big": "https://pixabay.com/get/g9366a8b4c4e4e0192961878e653aba21c10c4d40cd43e333408186441b6de9f5f76b090cb40dded6aa47545e39982b02443296a82ba1f9aad7a87a92d142678b_1280.png",
+  "user": "OpenClipart-Vectors"
+ },
+ "ruin": {
+  "f": "brick_0",
+  "page": "https://pixabay.com/photos/ruin-leftovers-stone-wall-expired-2933741/",
+  "type": "photo",
+  "tr": 0.57,
+  "big": "https://pixabay.com/get/g533f1d14f6454f76d90d477b46d536a78af174cb6bdb40536aacbea108707ac5711377bca600f7b4983e54b9dc421f100b5218d8a8ec03bb1fba0a01b7feebd1_1280.png",
+  "user": "Momentmal"
+ },
+ "egg": {
+  "f": "breakfast_1",
+  "page": "https://pixabay.com/vectors/egg-broken-cracked-yolk-raw-32115/",
+  "type": "vector/svg",
+  "tr": 0.46,
+  "big": "https://pixabay.com/get/gd42ebace05f62d4325349550bdc2dd0cd7836a4c285216cef004e8c962e76a77a828a399ddaa75e087342087d790ef83_1280.png",
+  "user": "Clker-Free-Vector-Images"
+ },
+ "scissors": {
+  "f": "scissors_0",
+  "page": "https://pixabay.com/photos/scissors-cut-sharp-office-supply-9676387/",
+  "type": "photo",
+  "tr": 0.77,
+  "big": "https://pixabay.com/get/g9c21c7ec6bf23403bfe3ae4217c4852ed2f227a59ca46c061f12a6e4ae500ca8514f16f8981ae08cf57d5d261e2e6cc8f5687ad4553a92772ac6b6b03d80c162_1280.png",
+  "user": "BrickBard"
+ },
+ "hammer": {
+  "f": "hammer_2",
+  "page": "https://pixabay.com/photos/hammer-pound-tool-equipment-work-2662985/",
+  "type": "photo",
+  "tr": 0.6,
+  "big": "https://pixabay.com/get/gf887e92d0fb213e161a41b099fb5d31891b023019213095d9bf950d47ffc4652fdf5c44f982b9a420249dc574ad00c57f2df144e1971ff759866f263ddb3b6e7_1280.png",
+  "user": "bluebudgie"
+ },
+ "helmet": {
+  "f": "helmet_0",
+  "page": "https://pixabay.com/vectors/safety-helmet-construction-hard-hat-296519/",
+  "type": "vector/svg",
+  "tr": 0.31,
+  "big": "https://pixabay.com/get/g6b092acd1d311a2d68a3d98754918ce29aa8ace47f1437d272fe72698b79b5d0f2b2e7b755b2deca280b2a64cebd2e222ff934a131c80f5359135a261c12cae2_1280.png",
+  "user": "Clker-Free-Vector-Images"
+ },
+ "tv": {
+  "f": "tv_2",
+  "page": "https://pixabay.com/vectors/icon-shannon-television-tube-tv-1293234/",
+  "type": "vector/svg",
+  "tr": 0.53,
+  "big": "https://pixabay.com/get/gde304276fde83a072bf73b5bcb836aeaf80edcac5b0ae540fb4e54b5effffc42bbc0683f3f980e6eaf1317ef555c076e5811fae9b3b516f91800fd9627ece9d2_1280.png",
+  "user": "OpenClipart-Vectors"
+ },
+ "sneak": {},
+ "sbell": {
+  "f": "sbell_0",
+  "page": "https://pixabay.com/vectors/christmas-ball-decoration-cozy-red-9796489/",
+  "user": "NilufaYeasmin"
+ },
+ "cloud": {
+  "f": "cloud_0",
+  "page": "https://pixabay.com/illustrations/clouds-sky-cumulus-air-atmosphere-7081496/",
+  "user": "AlieniZed"
+ },
+ "lamp": {
+  "f": "lamp_0",
+  "page": "https://pixabay.com/vectors/lamp-light-table-vector-2561267/",
+  "user": "simisi1"
+ },
+ "chair": {
+  "f": "chair_0",
+  "page": "https://pixabay.com/vectors/woman-laptop-notebook-sitting-1459220/",
+  "user": "GraphicMama-team"
+ },
+ "sailboat": {
+  "f": "sailboat_0",
+  "page": "https://pixabay.com/illustrations/colorful-boat-tugboat-vessel-9682655/",
+  "user": "Mollyroselee"
+ }
+}

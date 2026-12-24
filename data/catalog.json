@@ -1122,5 +1122,25 @@
   "demand": "Có trong gợi ý Google (đo 23-24/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 774 lượt xem",
   "file": "li-xi-tieng-anh-la-gi-lucky-money-red-envelope-short.mp4",
   "duration": 79.3
+ },
+ {
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "kind": "video",
+  "variant": "vox-cat-giay",
+  "topic": "Mất gốc tiếng Anh bắt đầu từ đâu: nguyên lý Tam Giác Đều (phát âm là nền móng, từ vựng là gạch, ngữ pháp là vữa); IPA nhập môn, thẻ từ 5 phần, 3 loại vữa ngữ pháp, tự giới thiệu 5 câu",
+  "keyword": "mất gốc tiếng anh bắt đầu từ đâu",
+  "title": "Mất gốc tiếng Anh bắt đầu từ đâu? Nguyên lý Tam Giác Đều",
+  "motherVideo": null,
+  "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Vững Đủ Ba Đỉnh!",
+  "visual": {
+   "kit": "Vox cắt giấy màu tươi: đồ vật halftone viền trắng, gạch giấy, tam giác; nhân vật Nam là mũ bảo hộ",
+   "hook": "kể chuyện: viên gạch thứ 100 làm sập căn nhà tiếng Anh của Nam",
+   "music": "pizz_1, jazz_2, funk_2, lofi_1, ukulele_2, funk_3, acoustic_1, pizz_3, ukulele_4"
+  },
+  "demand": "Có trong gợi ý Google và YouTube (đo 24/12/2026)",
+  "reward": "Lịch 30 ngày Tam Giác Đều, 15 phút/ngày",
+  "file": "mat-goc-tieng-anh-bat-dau-tu-dau.mp4",
+  "duration": 1223.0
  }
 ]
