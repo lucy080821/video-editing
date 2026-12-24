@@ -47,6 +47,59 @@
    "reportedAt": "2026-10-31T09:45:00+07:00",
    "topic": "Series Người Việt Hay Sai #1 (đuôi s/es), #2 (i ngắn/i dài), #3 (câu hỏi đuôi)",
    "verdict": "flop"
+  },
+  {
+   "docId": "2026-12-19",
+   "kind": "video",
+   "verdict": "flop",
+   "reportedAt": "2026-12-20",
+   "topic": "Các ngày trong tuần và các tháng tiếng Anh: nguồn gốc tên gọi (Vox giấy, tài liệu, 14 phút)",
+   "primaryKeyword": "các ngày trong tuần tiếng anh",
+   "views": {
+    "youtube": 1,
+    "hoursAfterPost": 20.8,
+    "ctr": "0%",
+    "avgViewDuration": "0:00",
+    "rankByViews": "8/10",
+    "impressions": 136,
+    "uniqueViewers": 0,
+    "source": "100% Suggested videos",
+    "retention": "không có dữ liệu",
+    "checkedAt": "2026-12-20T19:07+07:00"
+   },
+   "lessons": [
+    "136 impressions sau ~21h, gần như toàn từ Suggested, CTR 0%, 0 người xem duy nhất, không có retention: YouTube chỉ thử video trên nhóm rất nhỏ và nhóm đó không bấm. Mẫu quá nhỏ để kết luận nội dung; lỗi nằm ở gói (tiêu đề, thumbnail) và đối tượng được thử, không có impressions từ Search.",
+    "Tiêu đề dài, bị cắt ở 'Nguồn gốc ngày…'; gộp 2 chủ đề (ngày + tháng) nên không rõ hứa hẹn gì.",
+    "Từ khóa 'các ngày trong tuần tiếng anh' là truy vấn của trẻ em/người mới học, nhiều video đã có; người xem đó không đến để nghe 14 phút lịch sử.",
+    "Chưa có dữ liệu giữ chân (retention) vì chưa có người xem: cần lấy retention của video 12/12 và 24/12 trước khi sửa dựng."
+   ]
+  },
+  {
+   "docId": "2026-12-12",
+   "kind": "video",
+   "verdict": "thap-nhung-giu-chan-tot",
+   "reportedAt": "2026-12-20",
+   "topic": "Lịch sử tiếng Anh (Vox giấy, tài liệu, 11:57)",
+   "primaryKeyword": "lịch sử tiếng anh",
+   "views": {
+    "views": 14,
+    "impressions": 44,
+    "ctr": "4.6%",
+    "uniqueViewers": 4,
+    "avgViewDuration": "4:17 (35%)",
+    "avgViewDurationFromImpressions": "8:30",
+    "watchHours": 0.5,
+    "subscribers": 0,
+    "likes": 0,
+    "sources": "Browse 64%, Playlists 14%, Related Shorts 14%, Channel pages 7%, không có Search",
+    "daysSincePost": 8,
+    "checkedAt": "2026-12-20T19:12+07:00"
+   },
+   "lessons": [
+    "Chỉ 44 impressions trong 8 ngày: kênh thiếu phân phối, không phải thiếu giữ chân. Người đã xem thì xem 4:17/11:57 (35%), nằm ngưỡng 35–50% các blog coi là tốt (mẫu 4 người, chỉ tham khảo).",
+    "CTR 4.6% với thumbnail '1.500 NĂM / TỪ ĐÂY… ĐẾN ĐÂY?' cao hơn 0% của video 19/12 (mẫu rất nhỏ); lượt xem đến từ Browse, Playlists, Related Shorts, kênh, không từ Search.",
+    "Định dạng tài liệu không bị bác bỏ. Điểm nghẽn là số impressions: cần đẩy người vào video từ ngoài (reel, playlist, chia sẻ), và chọn chủ đề/từ khóa có Search."
+   ]
   }
  ],
  "note": "Kết quả thực tế anh Tuấn báo lại sau khi đăng. Mỗi lần chạy phải đọc để rút kinh nghiệm: tránh lặp kiểu chủ đề/hook/từ khóa đã flop, ưu tiên kiểu đã chạy tốt."

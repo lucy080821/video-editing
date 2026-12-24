@@ -1,0 +1,5 @@
+{"scenes":[{"id":"t1","top2":"Đề 1101 · Câu 1","segs":[
+{"vo":"Câu một, điền vào chỗ trống, câu có đánh dấu sao.","blocks":[{"c":"h","h":"Câu 1 <span class='star'>★</span> <small>điền vào chỗ trống</small>"}]},
+{"vo":"All holidays involve some element of risk, whether in the form of illness, bad weather, being unable to get what we want if we delay booking, or blank one.","blocks":[{"c":"en s","h":"All holidays involve some element of risk, whether in the form of illness, bad weather, being <u>unable to get what we want</u> if we delay booking, or <b>(1) ______</b>."}]},
+{"vo":"Nghĩa là: mọi kỳ nghỉ đều có rủi ro, như bệnh, thời tiết xấu, không mua được thứ mình muốn nếu đặt chậm, hoặc chỗ trống số một.","blocks":[{"c":"vi","h":"Mọi kỳ nghỉ đều có rủi ro: bệnh, thời tiết xấu, không mua được thứ mình muốn nếu đặt chậm, hoặc (1) ______."}]},
+{"vo":"Đáp án A là sai. Đáp án D, being uncertain about the product, mới đúng.","blocks":[{"c":"opt no","h":"<span class='m'>A.</span> for a certain product to be seen directly"},{"c":"opt ok","h":"<span class='m'>D.</span> being uncertain about the product until seeing it directly ✔"}]}]}]}
