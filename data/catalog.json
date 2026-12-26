@@ -1143,5 +1143,26 @@
   "file": "mat-goc-tieng-anh-bat-dau-tu-dau.mp4",
   "duration": 1210.0,
   "note": "Không ghép intro 13s theo anh Tuấn (24/12)."
+ },
+ {
+  "id": "2026-12-29-video",
+  "date": "2026-12-29",
+  "kind": "video",
+  "variant": "vox-cat-giay",
+  "topic": "Bảng IPA 44 âm cho người mất gốc: vì sao học phát âm trước từ vựng, 7 nguyên âm ngắn, 5 dài, 8 đôi, 24 phụ âm, 6 lỗi người Việt hay gặp, tự đọc từ mới",
+  "keyword": "bảng ipa tiếng anh",
+  "title": "Bảng IPA tiếng Anh cho người mất gốc: Đọc đúng 44 âm",
+  "motherVideo": "2026-12-26",
+  "outro": "Học Tiếng Anh Không Khó, Chỉ Cần Đọc Đúng Từng Âm!",
+  "visual": {
+   "kit": "Vox cắt giấy màu tươi: bản đồ biển đảo 4 vùng âm, khinh khí cầu, khẩu hình giấy cắt, cầu trượt, đầm lầy với ếch và ủng",
+   "hook": "đố nghe: bed, bad là một từ hay hai từ",
+   "music": "synth_2, lofi_3, acoustic_3, ukulele_1, jazz_3, pizz_2, funk_1, lofi_2, chiptune_2, acoustic_4"
+  },
+  "demand": "Có trong gợi ý YouTube và Google (đo 26/12/2026); video YouTube cùng chủ đề cao nhất đã thấy: 7.885.301 lượt xem",
+  "reward": "Lộ trình 7 ngày, 10 phút/ngày, và bảng 44 âm để chụp màn hình",
+  "file": "bang-ipa-tieng-anh-cho-nguoi-mat-goc.mp4",
+  "duration": 860.2,
+  "note": "Đăng tối thứ 3. Không ghép intro 13s theo anh Tuấn (26/12)."
  }
 ]

@@ -1,9 +1,11 @@
-# Video phát âm, bảng IPA (đăng 29/12/2026), bản nháp
+# Video bảng IPA 44 âm (đăng 29/12/2026)
 
-Chưa thu giọng: ngày 26/12 lúc 16h30 quota ElevenLabs còn khoảng 7.460 ký tự, trong khi bản trên 20 phút cần khoảng 12.000 đến 14.000.
+Nối tiếp video Tam Giác Đều, cùng phong cách Vox cắt giấy, cách kể "tấm bản đồ" 9 chặng. Dài 14,3 phút.
 
-- `vo.py`: kịch bản, 9 chặng, 8.991 ký tự, ước tính 13,4 phút. Cần viết thêm nếu làm trên 20 phút.
-- `tu.py`: tra IPA và bản thu giọng Anh trên Wiktionary và Wikimedia Commons.
-- Từ khóa (gợi ý YouTube, Google): bảng ipa tiếng anh; học phát âm tiếng anh cho người mất gốc; cách đọc phiên âm tiếng anh; 44 âm ipa.
-- Nguồn: Johnson và cộng sự 2018, Frontiers in Communication (PMC7837602). Dherbey Chapuis và Berthele 2024, Language Teaching Research (127 học sinh, tiếng Pháp, 6 tuần, hai cách dạy không khác nhau rõ). Tran và Nguyen 2022, CTU Journal (39 người học Việt Nam, cụm phụ âm).
-- Thu thử 44 từ mẫu: máy nghe đúng 40, cần kiểm lại tea, pen, ten, van.
+- Dùng chung `base.css`, `stage.html`, `render.js`, `gap.js` và sticker còn lại của `../tamgiac/`. Chép về một thư mục rồi chạy như README bên đó.
+- `vo.py`: kịch bản cuối. Phần tử thứ 4 là danh sách từ được **phát lại** từ bản thu (không tốn quota) kèm khoảng lặng để người xem đọc theo.
+- `canh1.js`: bảng dữ liệu 44 âm (Anh, Mỹ), `mieng()` là khẩu hình giấy cắt chuyển động theo từ, `chang()` là thẻ chặng.
+- `canh2.js`: các cảnh còn lại. `cau()` là cầu trượt nguyên âm đôi, `cap()` là cặp phụ âm vô thanh và hữu thanh.
+- `mix.py`: hiệu ứng nhỏ hơn video trước khoảng 6 đến 7 dB (hệ số 0,24 thay vì 0,42, lọc tần số cao).
+- Giọng đọc là giọng Mỹ, bảng 44 âm là giọng Anh, nên chỗ khác nhau ghi cả hai. Phiên âm Mỹ đã đối chiếu với CMU Pronouncing Dictionary.
+- Nguồn: Johnson và cộng sự 2018; Dherbey Chapuis và Berthele 2024; Tran và Nguyen 2022; British Council. Ảnh Pixabay, xem `st/credits.json`.
